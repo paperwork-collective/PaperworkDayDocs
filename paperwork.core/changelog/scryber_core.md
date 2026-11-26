@@ -29,6 +29,36 @@ render_with_liquid: false
 
 ## Version 9
 
+### 9.12.0-beta.1 - 26 November 2026
+
+A beta of table rows that split across pages. Templates with tall table rows will look different: read the changes below before moving a template to it.
+
+#### Breaking changes
+
+- **Table rows split across pages** - a row taller than the space left on its page is no longer cut off at the bottom of the page. A row is still kept together by default (`break-inside: avoid`): if it fits on the next page it moves there whole, as before. If it is taller than a whole page it moves once and then splits, each cell carrying on down the following pages below the repeated header rows, and the next row starts after the tallest cell. A row with `break-inside: auto` (or `page-break-inside: auto`) splits where it is. A document whose rows were cut off will now have more pages, with all of its content.
+- **Text runs at their full width** (with Scryber.Core.OpenType 9.12.0-beta.1) - each run of text was measured short by the left side bearing of its first glyph, so the space before a bound value, a `<span>` or a change of font all but disappeared ("Period up to30 September"). Runs now take their full width, as in a browser. Lines are about 0.5 to 2 points wider, so a line can now break one word earlier than before.
+
+#### Changes
+
+- **Split rows everywhere** - rows split the same way in a `<table>`, a `display: table` made of divs, and a grid. A grid row splits where it is only when every item in it has `break-inside: auto`; one item left to avoid keeps the row together. A rowspan group moves to the next page whole, then splits, with the spanning cell running alongside its rows. Tables inside cells split inside the rows that hold them.
+- **Cells that end early** - in a split row, a cell that ends before the others carries its borders and background on down the row's later pages, as in a browser.
+- **Lost content is always reported** - anything cut off or not laid out is now written to the trace log, once, as a warning under the category `Layout Lost Content`, naming the element - and for a table row its number and table. Before, most of it was dropped without a word.
+- **`break-inside: initial`** - is now `auto`, as in css. It was read as `avoid`.
+
+#### New
+
+- **Images taller than the page** - an image taller than the page it starts at the top of is made smaller to fit the page, keeping its proportions, when it has no height set. One whose height is set keeps it and is clipped at the bottom of the page, with a warning - as is one that would be made smaller than the minimum scale reduction (`Scryber:Imaging:MinimumScaleReduction`, 0.249 by default). An image is never split across pages.
+- **`<caption>`** - a table's caption is now laid out, as a block above the table, as wide as the table and centred by default. It can hold any content. A table with no set width is made at least as wide as the content of its caption. `caption-side` is not supported yet, and a caption stays behind if the table's first row moves to the next page.
+- **Tables in an inline-block** - an inline-block that holds a table and is alone on its line is laid out as a block, so its table can split across pages.
+- **Scryber.Core.OpenType 9.12.0-beta.1** - the font library moves with Scryber.Core, with the full-width fix above.
+
+#### Fixes
+
+- **Avoid blocks taller than a page** - a block with `break-inside: avoid` that is taller than a page was moved on again at every page, leaving blank pages. It now moves once, then splits.
+- **Avoid tables taller than a page** - a table with `break-inside: avoid` that is taller than a page stopped at the bottom of the page and lost its remaining rows. It now moves once, then splits between its rows.
+- **Tables in an avoid block** - a table inside a block with `break-inside: avoid` lost a row, with a "no open region" error, when the block moved to the next page. It now moves with the block.
+- **The bottom of a moved block** - a block moved to a new page used its own bottom padding as room for content, so a line could run into the page's bottom margin.
+
 ### 9.11.0 - 24 November 2026
 
 #### Breaking changes
