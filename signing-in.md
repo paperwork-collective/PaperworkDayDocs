@@ -34,18 +34,27 @@ Use the account with the email address your organisation invited. If you are not
 
 **1. Open the email and choose Open your invite.** Use the link in the email, not the Paperwork home page. A personal Microsoft account may only be able to accept through that link.
 
-**2. Sign in and accept.** The invite is accepted in one of two ways:
+Where the link goes depends on the role you were invited to:
 
-The email address you sign in with must be the address the invite was sent to. A different address is refused, even with the code. Then:
+- **A Writer invite** opens the invite page in the [Viewer](/paperwork.view/).
+- **An Editor or Publisher invite** opens the invite page in the Designer. If you open one of these in the Viewer, you are sent on to the Designer.
 
-- If that address is verified by Microsoft, Google or GitHub, the invite is accepted.
-- If it is not, the one-time code in the invite link accepts the invite instead.
+**2. Sign in with the email address your invite was sent to.** Choose Microsoft, Google or GitHub. The address you sign in with must be the address the invite was sent to. A different address is refused, even with the code. If you are new to Paperwork, you set up your profile first, in the panel at the top right.
+
+**3. Accept or decline.** Your invites are listed, each with **Accept** and **Decline**.
+
+- If your address is verified by Microsoft, Google or GitHub, choosing Accept accepts the invite.
+- If it is not, or you did not arrive from the link in the email, the invite page offers **Send it again** instead. The new email has a one-time code in its link, which accepts the invite.
+
+If you choose **Decline**, whoever invited you is told.
 
 If the email is lost, the invite page has **Send it again**, up to three times a day.
 
+An older invite email still works. Its link goes to the Designer's accept page.
+
 ## Check it worked
 
-You are signed in and can open what you were invited to. A new member sees nothing in a collection until a Publisher has added templates to it. See [Roles and access](/roles/).
+You are signed in and can open what you were invited to. After you accept a Writer invite you land on the Viewer home, and your organisation's collections are in your library. A new member sees nothing in a collection until a Publisher has added templates to it. See [Roles and access](/roles/).
 
 ## Next
 
