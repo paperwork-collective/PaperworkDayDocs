@@ -77,6 +77,7 @@ Tables should contain one or more of these structural elements:
 
 | Element | Description |
 |---------|-------------|
+| `<caption>` | Title or description of the table - laid out above it |
 | `<thead>` | Table header section - repeats at top of each page by default |
 | `<tbody>` | Table body section - contains main data rows |
 | `<tfoot>` | Table footer section - appears at bottom of table |
@@ -109,11 +110,29 @@ Tables should contain one or more of these structural elements:
 
 **Layout Control**:
 - `page-break-before`, `page-break-after` - Control page breaks around table
-- `page-break-inside: avoid` - Keep entire table together if possible
+- `page-break-inside: avoid` - Keep the entire table together. A table taller than a page moves once, then splits between its rows
 
 ---
 
 ## Table Sections
+
+### caption - Table Caption
+
+The `<caption>` element describes the table. It is laid out as a block above the table, as wide as the table, with its content centred by default. It can hold any content, and you style it as you would a `div`.
+
+```html
+<table style="width: 100%;">
+    <caption style="font-weight: bold; padding-bottom: 6pt;">Sales by region</caption>
+    <tr>
+        <td>North</td>
+        <td>1,200</td>
+    </tr>
+</table>
+```
+
+- A table with no width set is made at least as wide as the content of its caption.
+- `caption-side` is not supported yet: the caption is always above the table.
+- If the table's first row moves to the next page, the caption stays behind.
 
 ### thead - Table Header
 
@@ -217,9 +236,12 @@ Column widths can be controlled in several ways:
 ### Page Breaking
 
 Tables automatically handle page breaks:
-- Rows are kept together (won't split mid-row)
-- Headers repeat on new pages by default
-- Large cells may be clipped if content exceeds available space
+- A row is kept together: if it does not fit the space left, it moves to the next page whole
+- A row taller than a whole page moves once, then splits, carrying on down the following pages. Content is not cut off
+- Headers repeat on new pages by default, above the rest of a split row
+- `break-inside: auto` on a row lets it split where it is
+
+See [Table Rows in break-inside](/paperwork.core/reference/cssproperties/properties/css_prop_break-inside.html#table-rows) for the full rules, including rowspan groups and tables inside cells.
 
 Control page breaks:
 ```html

@@ -13,7 +13,7 @@ has_toc: false
 {: .no_toc }
 
 
-The `<tr>` element represents a row in a table. It contains table cells (`<td>` or `<th>`) and can be styled independently to control row appearance, colors, borders, and typography. Rows are kept together during page breaks and cannot be split across pages.
+The `<tr>` element represents a row in a table. It contains table cells (`<td>` or `<th>`) and can be styled independently to control row appearance, colors, borders, and typography. Rows are kept together at page breaks by default; a row taller than a page splits across pages.
 
 ---
 
@@ -33,7 +33,7 @@ The `<tr>` element represents a row in a table. It contains table cells (`<td>` 
 The `<tr>` element creates a table row that:
 - Contains table cells (`<td>` and/or `<th>`)
 - Can be styled with background colors, borders, and typography
-- Stays together on page breaks (never splits mid-row)
+- Stays together at page breaks by default (splits only if taller than a page, or set to `break-inside: auto`)
 - Can repeat at the top of pages when in `<thead>`
 - Supports data binding for dynamic content
 - Applies styles to all contained cells
@@ -153,17 +153,20 @@ Footer rows appear at the bottom of the table:
 ### Default Behavior
 
 Table rows have these characteristics:
-1. **No Split**: Rows are kept together on page breaks (overflow-split: never)
+1. **Kept Together**: Rows are kept together at page breaks (`break-inside: avoid`)
 2. **Auto Height**: Height is determined by cell content
 3. **Full Width**: Spans the full width of the table
 4. **Cell Inheritance**: Styles cascade to contained cells
 
 ### Page Breaking
 
-Rows have special page break behavior:
-- **Never Split**: A row will never be split across pages
+Rows have these page break rules:
 - If a row doesn't fit on the current page, the entire row moves to the next page
-- This ensures cell content stays together
+- A row taller than a whole page moves once, then splits. Each cell carries on down the following pages below the repeated header rows, and the next row starts after the tallest cell
+- A row with `break-inside: auto` (or `page-break-inside: auto`) splits where it is, without moving first
+- In a split row, a cell that ends early keeps its borders and background on the later pages
+
+See [Table Rows in break-inside](/paperwork.core/reference/cssproperties/properties/css_prop_break-inside.html#table-rows).
 
 ```html
 <!-- This entire row will stay together on one page -->

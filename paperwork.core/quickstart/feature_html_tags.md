@@ -157,6 +157,7 @@ A quick-reference chart showing which HTML elements are supported in Scryber tem
 | Element | Tag | Support | Notes |
 |---------|-----|---------|-------|
 | [Table](/paperwork.core/reference/htmltags/elements/html_table_element) | `<table>` | **Supported** | |
+| [Table Caption](/paperwork.core/reference/htmltags/elements/html_table_element#caption---table-caption) | `<caption>` | **Partial** | Always above the table; `caption-side` is not supported |
 | [Table Header Group](/paperwork.core/reference/htmltags/elements/html_table_element) | `<thead>` | **Supported** | Repeats across columns and pages by default |
 | [Table Body](/paperwork.core/reference/htmltags/elements/html_table_element) | `<tbody>` | **Supported** | |
 | [Table Footer Group](/paperwork.core/reference/htmltags/elements/html_table_element) | `<tfoot>` | **Supported** | |

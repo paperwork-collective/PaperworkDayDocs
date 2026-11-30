@@ -254,6 +254,8 @@ public class InvoiceGenerator
 | Skipping unknown attribute ... | An unknown attribute in Lax mode - logged when `parser-log='true'` is set |
 | No Type could be found in the namespace ... | An unknown element in Lax mode - logged when `parser-log='true'` is set |
 
+**Something is missing from the document:** anything cut off or not laid out is logged once, as a warning under the category `Layout Lost Content`, naming the element (for a table row, its number and table). Append the log and look for that category.
+
 Invalid expression syntax, and unknown content in Strict mode, are not logged - they stop the document being generated. See [Error Handling & Conformance](03_error_handling_conformance.html).
 
 ---

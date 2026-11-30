@@ -159,6 +159,12 @@ By the end of this article, you'll be able to:
 
 **Note:** `object-fit` support may vary in PDF generators.
 
+### Images Taller Than the Page
+
+An image that does not fit the space left, but fits on a fresh page, moves there. An image is never split across pages.
+
+If an image with no height set is taller than a whole page, it is made smaller to fit, keeping its proportions. If you set the height, it keeps it and is clipped at the bottom of the page. See [Images taller than the page](/paperwork.core/reference/htmltags/elements/html_img_element.html#images-taller-than-the-page).
+
 ---
 
 ## Image Sources

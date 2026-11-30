@@ -42,10 +42,12 @@ The page-break-inside property prevents or allows page breaks from occurring wit
 ## Supported Values
 
 ### auto (default)
-Automatic page breaking behavior. The browser/PDF generator may insert page breaks within the element if needed to fit content on pages. This is the default value.
+Automatic page breaking behavior. A page break may happen within the element if needed to fit content on pages. This is the default value, except for table rows, which default to `avoid`.
 
 ### avoid
-Attempts to avoid page breaks within the element. The PDF generator will try to keep the entire element on a single page. If the element is too large to fit on one page, this directive may be overridden.
+Attempts to avoid page breaks within the element. If the element does not fit in the space left, it moves to the next page whole. A block or table that is taller than a whole page moves once, then splits across the following pages.
+
+On a table row, `page-break-inside: auto` lets the row split where it is. See [Table Rows in break-inside](/paperwork.core/reference/cssproperties/properties/css_prop_break-inside.html#table-rows) for how rows split.
 
 ---
 
@@ -66,8 +68,8 @@ The `page-break-inside` property can be applied to:
 ## Notes
 
 - This is a CSS2 property; the newer `break-inside` property provides more options
-- The `avoid` value is a suggestion and may be overridden if content is too large for a single page
-- Particularly useful for tables, preventing rows from splitting across pages
+- With `avoid`, content taller than a page moves once, then splits
+- Table rows are kept together by default, so you only need to set it on a row to allow splitting with `auto`
 - Excellent for keeping figures with their captions on the same page
 - Helps prevent orphaned list items or code block fragments
 - Should be used on container elements rather than inline elements

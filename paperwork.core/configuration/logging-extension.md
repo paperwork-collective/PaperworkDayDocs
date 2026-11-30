@@ -133,6 +133,10 @@ using (var doc = Document.ParseDocument("template.html"))
 
 ![Verbose vs Messages level output comparison](/assets/SideBySide_small.png)
 
+### Layout Lost Content
+
+Anything cut off or not laid out is written to the trace log, once, as a warning under the category `Layout Lost Content`. The entry names the element, and for a table row its number and table. If something is missing from a document, append the log and look for this category.
+
 ---
 
 ## Configuration Defaults

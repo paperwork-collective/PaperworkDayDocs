@@ -42,10 +42,10 @@ The break-inside property prevents or allows breaks from occurring within the bo
 ## Supported Values
 
 ### auto (default)
-Automatic breaking behavior. The browser/PDF generator may insert page or column breaks within the element if needed to fit content. This is the default value.
+Automatic breaking behavior. A page or column break may happen within the element if needed to fit content. This is the default value, except for table rows, which default to `avoid`. `initial` means the same as `auto`.
 
 ### avoid
-Attempts to avoid any breaks (page or column) within the element. The PDF generator will try to keep the entire element together. If the element is too large to fit on one page or column, this directive may be overridden.
+Attempts to avoid any breaks (page or column) within the element. If the element does not fit in the space left, it moves to the next page or column whole. A block or table that is taller than a whole page moves once, then splits across the following pages.
 
 ### avoid-page
 Specifically attempts to avoid page breaks within the element, but allows column breaks in multi-column layouts. Useful when you want content to flow between columns but not split across pages.
@@ -69,12 +69,39 @@ The `break-inside` property can be applied to:
 
 ---
 
+## Table Rows
+
+A table row (`<tr>`) is kept together by default, as if it had `break-inside: avoid`.
+
+- **It does not fit the space left:** the row moves to the next page whole.
+- **It is taller than a whole page:** the row moves once, then splits. Each cell carries on down the following pages, below the repeated header rows. The next row starts after the tallest cell.
+- **You set `break-inside: auto` on the row:** it splits where it is, without moving first.
+
+```css
+tr.long-text {
+    break-inside: auto;
+}
+```
+
+The same rules apply to:
+
+- **A table made of divs** with `display: table`. Set `break-inside` on the `display: table-row` element.
+- **CSS grid rows.** A grid row splits where it is only if every item in the row has `break-inside: auto`. One item left to `avoid` keeps the row together.
+- **A rowspan group**, which moves to the next page whole, then splits, with the spanning cell running alongside its rows.
+- **Tables inside cells**, which split inside the rows that hold them.
+
+In a split row, a cell that ends early keeps its borders and background on the row's later pages, as in a browser.
+
+An absolutely positioned block does not split.
+
+---
+
 ## Notes
 
 - This is the modern CSS3 property that replaces `page-break-inside`
-- The `avoid` value is a suggestion and may be overridden if content is too large
+- With `avoid`, content taller than a page moves once, then splits
 - `avoid-page` and `avoid-column` provide fine-grained control in multi-column layouts
-- Particularly useful for tables, preventing rows from splitting across pages or columns
+- Table rows are kept together by default, so you only need to set it on a row to allow splitting with `auto`
 - Excellent for keeping figures with their captions together
 - Helps prevent orphaned list items or code block fragments
 - Should be used on container elements rather than inline elements

@@ -194,6 +194,7 @@ The following elements allow content to be output within a tabular (grid) struct
 | Element  | Tag  | Description |
 |---|---|---|
 | <a href='elements/html_table_element.html' >Table</a>   | <code>&lt;table&gt;</code> | A container block whose contents will be output in a tablular (grid) format. |
+| <a href='elements/html_table_element.html#caption---table-caption' >Table Caption</a>   | <code>&lt;caption&gt;</code> | A description of the parent table, laid out as a block above it. |
 | <a href='elements/html_table_element.html' >Table Body</a>   | <code>&lt;tbody&gt;</code> | An optional table row container that denotes the start of the main part of the parent table. |
 | <a href='elements/html_table_element.html' >Table Header</a>   | <code>&lt;thead&gt;</code> | An optional table row container that denotes the start of the top descriptive part of the parent table. **NOTE**: By default a table header content will repead across columns and pages. |
 | <a href='elements/html_table_element.html' >Table Footer</a>   | <code>&lt;tfoot&gt;</code> | An optional table row container that denotes the end content of the parent table. |

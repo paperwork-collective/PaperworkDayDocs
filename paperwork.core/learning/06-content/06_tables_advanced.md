@@ -337,9 +337,10 @@ tbody {
     page-break-inside: auto;
 }
 
-/* Avoid breaking rows */
-tr {
-    page-break-inside: avoid;
+/* Rows are kept together by default.
+   Let long rows split where they are: */
+tr.long-text {
+    page-break-inside: auto;
 }
 
 /* Keep header with first row */
@@ -783,7 +784,7 @@ thead {
 ### ❌ Breaking Rows Across Pages
 
 ```css
-/* Rows may split awkwardly */
+/* Rows split wherever the page ends */
 tr {
     page-break-inside: auto;
 }
@@ -793,9 +794,11 @@ tr {
 
 ```css
 tr {
-    page-break-inside: avoid;  /* Keep rows together */
+    page-break-inside: avoid;  /* Keep rows together (the default) */
 }
 ```
+
+A row taller than a whole page still splits, so that none of its content is lost.
 
 ### ❌ Incorrect Calculation Syntax
 
