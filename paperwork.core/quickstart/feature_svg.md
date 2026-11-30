@@ -151,7 +151,7 @@ SVG elements support CSS styling. The following SVG-specific CSS properties are 
 | `stroke`, `stroke-width`, `stroke-opacity` | |
 | `stroke-dasharray`, `stroke-dashoffset` | |
 | `stroke-linecap`, `stroke-linejoin` | |
-| `stop-color`, `stop-opacity` | |
+| `stop-color` | `stop-opacity` is not supported |
 | `paint-order` | |
 | `text-anchor` | `start`, `middle`, `end` |
 | `dominant-baseline` | |
