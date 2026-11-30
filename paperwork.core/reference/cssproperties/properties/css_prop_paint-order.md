@@ -127,7 +127,7 @@ The `paint-order` property can be dynamically controlled through data binding, e
         {{#each headings}}
             <text class="heading-text"
                   x="250"
-                  y="{{@index | multiply: 70 | add: 60}}"
+                  y="{{@index * 70 + 60}}"
                   fill="{{textColor}}"
                   stroke="{{outlineColor}}"
                   stroke-width="{{outlineWidth}}"
@@ -151,7 +151,7 @@ The `paint-order` property can be dynamically controlled through data binding, e
 <body>
     <svg width="600" height="200" xmlns="http://www.w3.org/2000/svg">
         {{#each badges}}
-            <g transform="translate({{@index | multiply: 150 | add: 75}}, 100)">
+            <g transform="translate({{@index * 150 + 75}}, 100)">
                 <rect class="badge-bg" x="-60" y="-30" width="120" height="60" rx="10"
                       fill="{{backgroundColor}}" stroke="{{borderColor}}"/>
                 <text class="badge-label"
@@ -183,7 +183,7 @@ The `paint-order` property can be dynamically controlled through data binding, e
 <body>
     <svg width="500" height="350" xmlns="http://www.w3.org/2000/svg">
         {{#each signs}}
-            <g transform="translate(250, {{@index | multiply: 100 | add: 70}})">
+            <g transform="translate(250, {{@index * 100 + 70}})">
                 <rect x="-200" y="-40" width="400" height="80" rx="10"
                       fill="{{signBackground}}" stroke="{{signBorder}}" stroke-width="4"/>
                 <text class="sign-text"

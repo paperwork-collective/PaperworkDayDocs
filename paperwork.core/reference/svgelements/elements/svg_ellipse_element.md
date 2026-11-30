@@ -165,7 +165,7 @@ Like circles, ellipses are positioned by their center point, making radial arran
 
 Ellipses are commonly rotated using the `transform` attribute to create angled ovals:
 ```html
-<ellipse cx="100" cy="50" rx="60" ry="30" transform="rotate(45, 100, 50)"/>
+<ellipse cx="100" cy="50" rx="60" ry="30" transform="translate(100, 50) rotate(45) translate(-100, -50)"/>
 ```
 
 ### Stroke Width
@@ -226,7 +226,7 @@ The stroke is drawn centered on the ellipse's outline, extending both inward and
 <svg width="150" height="150">
     <ellipse cx="75" cy="75" rx="60" ry="30"
              fill="#FF9800"
-             transform="rotate(45, 75, 75)"/>
+             transform="translate(75, 75) rotate(45) translate(-75, -75)"/>
 </svg>
 ```
 

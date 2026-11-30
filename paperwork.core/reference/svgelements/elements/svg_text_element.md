@@ -56,7 +56,7 @@ The `<text>` element is placed within an SVG container and positioned using x an
 </text>
 
 <!-- With transformation -->
-<text x="50" y="50" transform="rotate(45 50 50)" fill="red">
+<text x="50" y="50" transform="translate(50, 50) rotate(45) translate(-50, -50)" fill="red">
     Rotated Text
 </text>
 ```
@@ -139,7 +139,7 @@ The `<text>` element supports comprehensive data binding for dynamic text conten
 <text x="50" y="50" font-size="16">{{model.customerName}}</text>
 
 <!-- Expression binding -->
-<text x="50" y="80" fill="blue">Total: ${{model.total.toFixed(2)}}</text>
+<text x="50" y="80" fill="blue">Total: ${{format(model.total, 'N2')}}</text>
 
 <!-- Conditional text -->
 <text x="50" y="110" fill="{{model.status === 'active' ? 'green' : 'red'}}">
@@ -184,7 +184,7 @@ The `<text>` element supports comprehensive data binding for dynamic text conten
 
 <!-- Opacity based on data -->
 <text x="75" y="75" fill="#336699" fill-opacity="{{model.confidence}}">
-    Confidence: {{(model.confidence * 100).toFixed(0)}}%
+    Confidence: {{format(model.confidence * 100, 'N0')}}%
 </text>
 ```
 {% endraw %}
@@ -306,7 +306,7 @@ Text with rotation transformation:
 
 ```html
 <svg xmlns="http://www.w3.org/2000/svg" width="100" height="200">
-    <text x="50" y="100" text-anchor="middle" transform="rotate(-90 50 100)"
+    <text x="50" y="100" text-anchor="middle" transform="translate(50, 100) rotate(-90) translate(-50, -100)"
           font-size="14" fill="#666">
         Y-Axis Label
     </text>
@@ -383,7 +383,7 @@ Text color based on threshold:
     </text>
     <text x="10" y="55" font-size="24" font-weight="700"
           fill="{{model.revenue >= model.target ? '#00aa00' : '#cc0000'}}">
-        ${{(model.revenue / 1000).toFixed(1)}}K
+        ${{format(model.revenue / 1000, 'N1')}}K
     </text>
 </svg>
 ```
@@ -452,7 +452,7 @@ Formatted percentage with styling:
 <!-- Model: { completionRate: 0.75 } -->
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="60">
     <text x="100" y="35" text-anchor="middle" font-size="32" font-weight="700" fill="#336699">
-        {{(model.completionRate * 100).toFixed(0)}}%
+        {{format(model.completionRate * 100, 'N0')}}%
     </text>
     <text x="100" y="52" text-anchor="middle" font-size="12" fill="#666">
         Complete
@@ -490,7 +490,7 @@ Gauge with temperature reading:
             stroke-dasharray="{{model.temperature * 5}} 502"/>
 
     <text x="100" y="95" text-anchor="middle" font-size="36" font-weight="700" fill="#333">
-        {{model.temperature.toFixed(1)}}
+        {{format(model.temperature, 'N1')}}
     </text>
     <text x="100" y="115" text-anchor="middle" font-size="16" fill="#666">
         {{model.unit}}

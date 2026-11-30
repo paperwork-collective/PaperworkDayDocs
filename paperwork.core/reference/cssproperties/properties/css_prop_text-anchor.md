@@ -124,7 +124,7 @@ The `text-anchor` property can be dynamically controlled through data binding, e
             <circle class="data-point" cx="{{x}}" cy="{{y}}" r="5"/>
             <text class="point-label"
                   x="{{x}}"
-                  y="{{y | subtract: 10}}"
+                  y="{{y - 10}}"
                   style="text-anchor: {{if(x &lt; 100, 'start', if(x > 500, 'end', 'middle'))}}">{{label}}</text>
         {{/each}}
     </svg>

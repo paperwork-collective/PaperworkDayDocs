@@ -548,9 +548,9 @@ Create color scales from data ranges:
 <svg width="400" height="100">
     <linearGradient id="statusLevel">
         <stop offset="0%"
-              stop-color="{{model.level < 30 ? model.lowColor : model.level < 70 ? model.midColor : model.highColor}}" />
+              stop-color="{{model.level &lt; 30 ? model.lowColor : model.level &lt; 70 ? model.midColor : model.highColor}}" />
         <stop offset="100%"
-              stop-color="{{model.level < 30 ? model.lowColor : model.level < 70 ? model.midColor : model.highColor}}"
+              stop-color="{{model.level &lt; 30 ? model.lowColor : model.level &lt; 70 ? model.midColor : model.highColor}}"
               stop-opacity="0.5" />
     </linearGradient>
     <rect width="{{model.level * 4}}" height="100" fill="url(#statusLevel)" />

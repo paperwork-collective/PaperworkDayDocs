@@ -109,7 +109,7 @@ The `stroke-dashoffset` property can be dynamically bound to data values, enabli
 <body>
     <svg width="600" height="200" xmlns="http://www.w3.org/2000/svg">
         {{#each metrics}}
-            <g transform="translate({{@index | multiply: 150 | add: 100}}, 100)">
+            <g transform="translate({{@index * 150 + 100}}, 100)">
                 <circle class="progress-bg" cx="0" cy="0" r="40"/>
                 <circle class="progress-value" cx="0" cy="0" r="40"
                         stroke="{{color}}"
@@ -160,12 +160,12 @@ The `stroke-dashoffset` property can be dynamically bound to data values, enabli
 <body>
     <svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
         {{#each skills}}
-            <g transform="translate(0, {{@index | multiply: 60}})">
+            <g transform="translate(0, {{@index * 60}})">
                 <text x="10" y="30" font-size="14" fill="#374151">{{name}}</text>
                 <line class="skill-track" x1="120" y1="25" x2="370" y2="25"/>
                 <line class="skill-level" x1="120" y1="25" x2="370" y2="25"
                       stroke="{{levelColor}}"
-                      style="stroke-dasharray: 250; stroke-dashoffset: {{250 | subtract: level | multiply: 2.5}}"/>
+                      style="stroke-dasharray: 250; stroke-dashoffset: {{250 - level * 2.5}}"/>
             </g>
         {{/each}}
     </svg>
@@ -237,7 +237,7 @@ The `stroke-dashoffset` property can be dynamically bound to data values, enabli
 <body>
     <svg width="200" height="200">
         <circle class="progress-circle" cx="100" cy="100" r="40"/>
-        <circle class="progress-fill" cx="100" cy="100" r="40" transform="rotate(-90 100 100)"/>
+        <circle class="progress-fill" cx="100" cy="100" r="40" transform="translate(100, 100) rotate(-90) translate(-100, -100)"/>
     </svg>
 </body>
 ```
@@ -282,7 +282,7 @@ The `stroke-dashoffset` property can be dynamically bound to data values, enabli
 <body>
     <svg width="150" height="150">
         <circle class="spinner-track" cx="75" cy="75" r="45"/>
-        <circle class="spinner-segment" cx="75" cy="75" r="45" transform="rotate(-90 75 75)"/>
+        <circle class="spinner-segment" cx="75" cy="75" r="45" transform="translate(75, 75) rotate(-90) translate(-75, -75)"/>
     </svg>
 </body>
 ```
@@ -321,13 +321,13 @@ The `stroke-dashoffset` property can be dynamically bound to data values, enabli
 <body>
     <svg width="400" height="150">
         <circle class="progress-bg" cx="75" cy="75" r="30"/>
-        <circle class="progress-0" cx="75" cy="75" r="30" transform="rotate(-90 75 75)"/>
+        <circle class="progress-0" cx="75" cy="75" r="30" transform="translate(75, 75) rotate(-90) translate(-75, -75)"/>
 
         <circle class="progress-bg" cx="200" cy="75" r="30"/>
-        <circle class="progress-50" cx="200" cy="75" r="30" transform="rotate(-90 200 75)"/>
+        <circle class="progress-50" cx="200" cy="75" r="30" transform="translate(200, 75) rotate(-90) translate(-200, -75)"/>
 
         <circle class="progress-bg" cx="325" cy="75" r="30"/>
-        <circle class="progress-100" cx="325" cy="75" r="30" transform="rotate(-90 325 75)"/>
+        <circle class="progress-100" cx="325" cy="75" r="30" transform="translate(325, 75) rotate(-90) translate(-325, -75)"/>
     </svg>
 </body>
 ```
@@ -482,7 +482,7 @@ The `stroke-dashoffset` property can be dynamically bound to data values, enabli
 <body>
     <svg width="200" height="200">
         <circle class="timer-bg" cx="100" cy="100" r="50"/>
-        <circle class="timer-remaining" cx="100" cy="100" r="50" transform="rotate(-90 100 100)"/>
+        <circle class="timer-remaining" cx="100" cy="100" r="50" transform="translate(100, 100) rotate(-90) translate(-100, -100)"/>
     </svg>
 </body>
 ```
@@ -540,7 +540,7 @@ The `stroke-dashoffset` property can be dynamically bound to data values, enabli
         <circle class="radar-circle" cx="100" cy="100" r="80"/>
         <circle class="radar-circle" cx="100" cy="100" r="60"/>
         <circle class="radar-circle" cx="100" cy="100" r="40"/>
-        <circle class="radar-sweep" cx="100" cy="100" r="80" transform="rotate(-90 100 100)"/>
+        <circle class="radar-sweep" cx="100" cy="100" r="80" transform="translate(100, 100) rotate(-90) translate(-100, -100)"/>
     </svg>
 </body>
 ```

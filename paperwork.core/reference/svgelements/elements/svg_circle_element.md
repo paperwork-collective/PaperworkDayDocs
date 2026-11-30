@@ -256,7 +256,7 @@ When applying `scale()` transforms to circles, non-uniform scaling (different x 
     <circle cx="60" cy="60" r="50"
             fill="none" stroke="#4CAF50" stroke-width="20"
             stroke-dasharray="235.5 78.5"
-            transform="rotate(-90, 60, 60)"/>
+            transform="translate(60, 60) rotate(-90) translate(-60, -60)"/>
 </svg>
 ```
 
@@ -424,7 +424,7 @@ When applying `scale()` transforms to circles, non-uniform scaling (different x 
     <circle cx="30" cy="30" r="25"
             fill="none" stroke="#4CAF50" stroke-width="8"
             stroke-dasharray="{{157 * completion}} {{157 * (1 - completion)}}"
-            transform="rotate(-90, 30, 30)"/>
+            transform="translate(30, 30) rotate(-90) translate(-30, -30)"/>
 </svg>
 ```
 {% endraw %}

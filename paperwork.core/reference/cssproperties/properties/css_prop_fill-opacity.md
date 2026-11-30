@@ -349,7 +349,7 @@ With model data:
 </style>
 <body>
     <svg width="400" height="200">
-        <text class="watermark" x="50" y="120" transform="rotate(-30 200 100)">CONFIDENTIAL</text>
+        <text class="watermark" x="50" y="120" transform="translate(200, 100) rotate(-30) translate(-200, -100)">CONFIDENTIAL</text>
     </svg>
 </body>
 ```

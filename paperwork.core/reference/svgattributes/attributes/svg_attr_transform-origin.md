@@ -390,7 +390,7 @@ When multiple transformations are applied, they all use the same origin point:
 
 <!-- Equivalent using rotate center parameters -->
 <rect x="100" y="100" width="60" height="60"
-      transform="rotate(45, 130, 130)"/>
+      transform="translate(130, 130) rotate(45) translate(-130, -130)"/>
 ```
 
 **Note:** `transform-origin` applies to all transformations, while rotate center parameter only affects rotation.

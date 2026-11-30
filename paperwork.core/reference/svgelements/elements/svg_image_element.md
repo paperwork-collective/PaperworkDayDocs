@@ -53,7 +53,7 @@ The `<image>` element is placed within an SVG container with position and size a
 <image href="photo.jpg" x="50" y="50" width="300" height="200" preserveAspectRatio="xMidYMid meet"/>
 
 <!-- Image with transformation -->
-<image href="icon.png" x="100" y="100" width="50" height="50" transform="rotate(45 125 125)"/>
+<image href="icon.png" x="100" y="100" width="50" height="50" transform="translate(125, 125) rotate(45) translate(-125, -125)"/>
 ```
 
 ---
@@ -282,7 +282,7 @@ The `preserveAspectRatio` attribute controls how images are scaled:
 
 Images support SVG transformations:
 - `translate(x, y)` - Move the image
-- `rotate(angle)` or `rotate(angle, cx, cy)` - Rotate around origin or point
+- `rotate(angle)` - Rotate around the origin. Rotating about a point, `rotate(angle, cx, cy)`, is not yet supported and stops the document; support is coming in a later release. Use `translate(cx, cy) rotate(angle) translate(-cx, -cy)`, with the point's own values, for example `translate(100, 100) rotate(-90) translate(-100, -100)`.
 - `scale(sx, sy)` - Scale by factors
 - Multiple transformations can be combined
 
@@ -354,7 +354,7 @@ Rotated icon graphic:
     <image href="./icons/arrow.png"
            x="75" y="75"
            width="50" height="50"
-           transform="rotate(45 100 100)"/>
+           transform="translate(100, 100) rotate(45) translate(-100, -100)"/>
 </svg>
 ```
 

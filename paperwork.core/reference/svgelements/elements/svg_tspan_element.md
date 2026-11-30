@@ -137,7 +137,7 @@ The `<tspan>` element supports comprehensive data binding for dynamic content an
 
 <!-- Expression binding -->
 <text x="10" y="30">
-    Total: <tspan fill="#336699" font-size="20">${{model.total.toFixed(2)}}</tspan>
+    Total: <tspan fill="#336699" font-size="20">${{format(model.total, 'N2')}}</tspan>
 </text>
 
 <!-- Conditional styling -->
@@ -419,7 +419,7 @@ Dynamic customer information with styling:
     <text x="10" y="75" font-size="12">
         <tspan fill="#666">Balance:</tspan>
         <tspan dx="5" fill="#00aa00" font-weight="700" font-size="14">
-            ${{model.balance.toFixed(2)}}
+            ${{format(model.balance, 'N2')}}
         </tspan>
     </text>
 </svg>
@@ -438,7 +438,7 @@ Temperature display with styled units:
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="80">
     <text x="100" y="50" text-anchor="middle">
         <tspan font-size="42" font-weight="700" fill="#ff6600">
-            {{model.temperature.toFixed(1)}}
+            {{format(model.temperature, 'N1')}}
         </tspan>
         <tspan font-size="24" fill="#999">{{model.unit}}</tspan>
     </text>
@@ -547,7 +547,7 @@ Value with trend arrow:
     <text x="10" y="40" font-size="16">
         <tspan fill="#333">Revenue:</tspan>
         <tspan dx="10" font-size="24" font-weight="700" fill="#336699">
-            ${{(model.revenue / 1000).toFixed(0)}}K
+            ${{format(model.revenue / 1000, 'N0')}}K
         </tspan>
         <tspan dx="10" font-size="18" fill="{{model.trend === 'up' ? '#00aa00' : '#cc0000'}}">
             {{model.trend === 'up' ? '↑' : '↓'}}

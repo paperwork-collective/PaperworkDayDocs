@@ -145,10 +145,10 @@ The `stroke-linecap` property can be dynamically set through data binding to cre
 <body>
     <svg width="400" height="250" xmlns="http://www.w3.org/2000/svg">
         {{#each tasks}}
-            <g transform="translate(0, {{@index | multiply: 60}})">
+            <g transform="translate(0, {{@index * 60}})">
                 <text x="10" y="30" font-size="14">{{taskName}}</text>
                 <line class="progress-track" x1="140" y1="25" x2="380" y2="25" stroke-linecap="round"/>
-                <line class="progress-bar" x1="140" y1="25" x2="{{140 | add: progress | multiply: 2.4}}" y2="25"
+                <line class="progress-bar" x1="140" y1="25" x2="{{140 + progress * 2.4}}" y2="25"
                       stroke="{{progressColor}}"
                       style="stroke-linecap: {{if(progress > 95, 'round', 'butt')}}"/>
             </g>
@@ -358,13 +358,13 @@ The `stroke-linecap` property can be dynamically set through data binding to cre
 </style>
 <body>
     <svg width="300" height="150">
-        <ellipse class="note-head" cx="50" cy="100" rx="8" ry="6" transform="rotate(-20 50 100)"/>
+        <ellipse class="note-head" cx="50" cy="100" rx="8" ry="6" transform="translate(50, 100) rotate(-20) translate(-50, -100)"/>
         <line class="note-stem" x1="58" y1="100" x2="58" y2="40"/>
 
-        <ellipse class="note-head" cx="120" cy="90" rx="8" ry="6" transform="rotate(-20 120 90)"/>
+        <ellipse class="note-head" cx="120" cy="90" rx="8" ry="6" transform="translate(120, 90) rotate(-20) translate(-120, -90)"/>
         <line class="note-stem" x1="128" y1="90" x2="128" y2="30"/>
 
-        <ellipse class="note-head" cx="190" cy="110" rx="8" ry="6" transform="rotate(-20 190 110)"/>
+        <ellipse class="note-head" cx="190" cy="110" rx="8" ry="6" transform="translate(190, 110) rotate(-20) translate(-190, -110)"/>
         <line class="note-stem" x1="198" y1="110" x2="198" y2="50"/>
     </svg>
 </body>

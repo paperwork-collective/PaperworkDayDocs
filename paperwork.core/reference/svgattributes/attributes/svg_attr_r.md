@@ -259,7 +259,7 @@ The `r` attribute supports dynamic values using data binding expressions with `{
 <svg width="200" height="200">
     <circle cx="100" cy="100" r="60" fill="none" stroke="#e0e0e0" stroke-width="8"/>
     <circle cx="100" cy="100" r="60" fill="none" stroke="#2196F3" stroke-width="8"
-            stroke-dasharray="188.4 94.2" transform="rotate(-90, 100, 100)"/>
+            stroke-dasharray="188.4 94.2" transform="translate(100, 100) rotate(-90) translate(-100, -100)"/>
 </svg>
 ```
 
@@ -273,7 +273,7 @@ The `r` attribute supports dynamic values using data binding expressions with `{
     <!-- Progress ring (75% complete) -->
     <circle cx="90" cy="90" r="70" fill="none" stroke="#4CAF50" stroke-width="12"
             stroke-dasharray="329.7 109.9" stroke-linecap="round"
-            transform="rotate(-90, 90, 90)"/>
+            transform="translate(90, 90) rotate(-90) translate(-90, -90)"/>
 </svg>
 ```
 
@@ -316,11 +316,11 @@ The `r` attribute supports dynamic values using data binding expressions with `{
 
     <!-- Segment 1 (50%) -->
     <circle cx="100" cy="100" r="80" fill="none" stroke="#4CAF50" stroke-width="40"
-            stroke-dasharray="251.2 251.2" transform="rotate(-90, 100, 100)"/>
+            stroke-dasharray="251.2 251.2" transform="translate(100, 100) rotate(-90) translate(-100, -100)"/>
 
     <!-- Segment 2 (30%) -->
     <circle cx="100" cy="100" r="80" fill="none" stroke="#2196F3" stroke-width="40"
-            stroke-dasharray="150.7 351.7" transform="rotate(90, 100, 100)"/>
+            stroke-dasharray="150.7 351.7" transform="translate(100, 100) rotate(90) translate(-100, -100)"/>
 </svg>
 ```
 

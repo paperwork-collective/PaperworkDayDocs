@@ -737,7 +737,7 @@ Pattern density based on data value:
 
     <rect x="50" y="50" width="300" height="200" fill="url(#densityPattern)" stroke="#336699" stroke-width="2"/>
     <text x="200" y="275" text-anchor="middle" font-size="14">
-        Density: {{(model.density * 100).toFixed(0)}}%
+        Density: {{format(model.density * 100, 'N0')}}%
     </text>
 </svg>
 ```

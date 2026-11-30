@@ -14,6 +14,9 @@ has_toc: false
 
 The `transform` property applies 2D or 3D transformations to elements in PDF documents. This property allows you to rotate, scale, translate (move), skew, or apply matrix transformations to both HTML and SVG elements, enabling complex visual effects and layouts.
 
+{: .important }
+In an SVG `transform` attribute, rotating about a point, `rotate(angle, cx, cy)`, is not yet supported and stops the document; support is coming in a later release. Use `translate(cx, cy) rotate(angle) translate(-cx, -cy)`, with the point's own values, for example `translate(100, 100) rotate(-90) translate(-100, -100)`.
+
 ---
 
 <details class='top-toc' markdown="block">
@@ -116,7 +119,7 @@ The `transform` property can be dynamically controlled through data binding, ena
 <body>
     <svg width="600" height="250" xmlns="http://www.w3.org/2000/svg">
         {{#each gauges}}
-            <g transform="translate({{@index | multiply: 200 | add: 100}}, 125)">
+            <g transform="translate({{@index * 200 + 100}}, 125)">
                 <circle class="gauge-dial" cx="0" cy="0" r="80"/>
                 <path class="gauge-needle"
                       d="M -3 0 L 0 -60 L 3 0 Z"
@@ -443,17 +446,17 @@ The `transform` property can be dynamically controlled through data binding, ena
 
         <!-- East -->
         <polygon class="compass-marker" points="125,45 130,60 120,60"
-                 transform="rotate(90 125 125)"/>
+                 transform="translate(125, 125) rotate(90) translate(-125, -125)"/>
         <text class="compass-label" x="220" y="130">E</text>
 
         <!-- South -->
         <polygon class="compass-marker" points="125,45 130,60 120,60"
-                 transform="rotate(180 125 125)"/>
+                 transform="translate(125, 125) rotate(180) translate(-125, -125)"/>
         <text class="compass-label" x="125" y="225">S</text>
 
         <!-- West -->
         <polygon class="compass-marker" points="125,45 130,60 120,60"
-                 transform="rotate(270 125 125)"/>
+                 transform="translate(125, 125) rotate(270) translate(-125, -125)"/>
         <text class="compass-label" x="30" y="130">W</text>
     </svg>
 </body>
@@ -474,17 +477,17 @@ The `transform` property can be dynamically controlled through data binding, ena
         <!-- Hour markers (12, 3, 6, 9) -->
         <rect class="hour-marker" x="122" y="30" width="6" height="20" rx="3"/>
         <rect class="hour-marker" x="122" y="30" width="6" height="20" rx="3"
-              transform="rotate(90 125 125)"/>
+              transform="translate(125, 125) rotate(90) translate(-125, -125)"/>
         <rect class="hour-marker" x="122" y="30" width="6" height="20" rx="3"
-              transform="rotate(180 125 125)"/>
+              transform="translate(125, 125) rotate(180) translate(-125, -125)"/>
         <rect class="hour-marker" x="122" y="30" width="6" height="20" rx="3"
-              transform="rotate(270 125 125)"/>
+              transform="translate(125, 125) rotate(270) translate(-125, -125)"/>
 
         <!-- Clock hands -->
         <rect class="clock-hand" x="122" y="65" width="6" height="60" rx="3"
-              transform="rotate(45 125 125)"/>
+              transform="translate(125, 125) rotate(45) translate(-125, -125)"/>
         <rect class="clock-hand" x="123" y="85" width="4" height="40" rx="2"
-              transform="rotate(135 125 125)"/>
+              transform="translate(125, 125) rotate(135) translate(-125, -125)"/>
 
         <circle fill="#374151" cx="125" cy="125" r="8"/>
     </svg>

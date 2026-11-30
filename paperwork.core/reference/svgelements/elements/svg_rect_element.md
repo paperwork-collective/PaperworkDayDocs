@@ -172,7 +172,7 @@ When `rx` or `ry` are specified, the rectangle will have rounded corners:
 
 Transforms are applied in the order specified and can be combined:
 - `translate(x, y)` - moves the rectangle
-- `rotate(angle)` or `rotate(angle, cx, cy)` - rotates around a point
+- `rotate(angle)` - rotates around the origin. Rotating about a point, `rotate(angle, cx, cy)`, is not yet supported and stops the document; support is coming in a later release. Use `translate(cx, cy) rotate(angle) translate(-cx, -cy)`, with the point's own values, for example `translate(100, 100) rotate(-90) translate(-100, -100)`.
 - `scale(x, y)` - scales the rectangle
 - Multiple transforms: `transform="translate(50,50) rotate(45)"`
 
@@ -236,7 +236,7 @@ Transforms are applied in the order specified and can be combined:
 <svg width="150" height="150">
     <rect x="50" y="50" width="50" height="50"
           fill="#4CAF50"
-          transform="rotate(45, 75, 75)"/>
+          transform="translate(75, 75) rotate(45) translate(-75, -75)"/>
 </svg>
 ```
 

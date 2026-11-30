@@ -737,11 +737,11 @@ The combination of `patternUnits` and `patternContentUnits` creates four possibl
         <pattern id="confetti" x="0" y="0" width="100" height="100"
                  patternUnits="userSpaceOnUse"
                  patternContentUnits="userSpaceOnUse">
-            <rect x="15" y="20" width="10" height="15" fill="#e74c3c" transform="rotate(25 20 27)"/>
+            <rect x="15" y="20" width="10" height="15" fill="#e74c3c" transform="translate(20, 27) rotate(25) translate(-20, -27)"/>
             <circle cx="60" cy="30" r="6" fill="#3498db"/>
-            <rect x="80" y="15" width="8" height="12" fill="#f39c12" transform="rotate(-15 84 21)"/>
+            <rect x="80" y="15" width="8" height="12" fill="#f39c12" transform="translate(84, 21) rotate(-15) translate(-84, -21)"/>
             <circle cx="25" cy="70" r="5" fill="#2ecc71"/>
-            <rect x="65" y="75" width="12" height="8" fill="#9b59b6" transform="rotate(45 71 79)"/>
+            <rect x="65" y="75" width="12" height="8" fill="#9b59b6" transform="translate(71, 79) rotate(45) translate(-71, -79)"/>
             <circle cx="40" cy="50" r="4" fill="#1abc9c"/>
         </pattern>
     </defs>

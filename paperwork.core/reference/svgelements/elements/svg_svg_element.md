@@ -473,7 +473,7 @@ SVG content can be generated dynamically using data binding:
             stroke="{{model.status == 'good' ? '#50c878' : '#ff4444'}}"
             stroke-width="20"
             stroke-dasharray="{{model.percentage * 5.024}}, 502.4"
-            transform="rotate(-90 100 100)"/>
+            transform="translate(100, 100) rotate(-90) translate(-100, -100)"/>
     <text x="100" y="105" text-anchor="middle" font-size="40" font-weight="bold">
         {{model.percentage}}%
     </text>

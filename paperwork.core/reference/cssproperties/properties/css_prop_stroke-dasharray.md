@@ -146,7 +146,7 @@ The `stroke-dasharray` property can be dynamically controlled through data bindi
                 cx="100" cy="100" r="80"
                 stroke="#3b82f6"
                 style="stroke-dasharray: {{circumference}}; stroke-dashoffset: {{offset}}"
-                transform="rotate(-90 100 100)"/>
+                transform="translate(100, 100) rotate(-90) translate(-100, -100)"/>
     </svg>
 </body>
 ```

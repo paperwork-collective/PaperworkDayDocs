@@ -709,7 +709,7 @@ Progress indicator with markers:
           marker-end="url(#progressDot)"/>
 
     <text x="200" y="80" text-anchor="middle" font-size="16">
-        {{(model.progress * 100).toFixed(0)}}% Complete
+        {{format(model.progress * 100, 'N0')}}% Complete
     </text>
 </svg>
 ```

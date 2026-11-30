@@ -60,7 +60,8 @@ A `<var>` is a simple way to keep a value while the document is bound - a calcul
 {% endraw %}
 
 - Values are set in document order, as the template is bound, so a value is only available after the `<var>` that sets it.
-- A starting value is written as a binding, e.g. `{% raw %}{{0}}{% endraw %}` or `{% raw %}{{'text'}}{% endraw %}` - a plain `data-value='0'` is not read.
+- `data-value` takes a `{% raw %}{{ }}{% endraw %}` expression. For a fixed value, write it as one, for example `data-value="{% raw %}{{'USD'}}{% endraw %}"` or `data-value="{% raw %}{{100}}{% endraw %}"`. Plain text is an error and stops the document.
+- A starting value is written as a binding, e.g. `{% raw %}{{0}}{% endraw %}` or `{% raw %}{{'text'}}{% endraw %}`.
 - See [Names](/paperwork.core/reference/binding/navigation/names) for how stored values are referred to in expressions.
 
 ---
@@ -531,10 +532,10 @@ Values stored in `<var>` elements are available:
 {% raw %}
 ```html
 <!-- Store configuration at document start -->
-<var data-id="currency" data-value="USD"></var>
-<var data-id="currencySymbol" data-value="$"></var>
-<var data-id="locale" data-value="en-US"></var>
-<var data-id="dateFormat" data-value="MM/dd/yyyy"></var>
+<var data-id="currency" data-value="{{'USD'}}"></var>
+<var data-id="currencySymbol" data-value="{{'$'}}"></var>
+<var data-id="locale" data-value="{{'en-US'}}"></var>
+<var data-id="dateFormat" data-value="{{'MM/dd/yyyy'}}"></var>
 
 <!-- Use throughout document -->
 <p>Amount: {{currencySymbol}}100.00 {{currency}}</p>
@@ -657,15 +658,15 @@ Values stored in `<var>` elements are available:
 
 {% raw %}
 ```html
-<var data-id="itemCount" data-value="{{model.items.length}}"></var>
+<var data-id="itemCount" data-value="{{count(model.items)}}"></var>
 <var data-id="hasItems" data-value="{{itemCount > 0}}"></var>
 
 <div data-if="{{hasItems}}">
     <p>Showing {{itemCount}} items</p>
     {{#each model.items}}
         <p>{{.name}}</p>
-    </div>
-{{/each}}
+    {{/each}}
+</div>
 
 <div data-if="{{!hasItems}}">
     <p>No items to display</p>

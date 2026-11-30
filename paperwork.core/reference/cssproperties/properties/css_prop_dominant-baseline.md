@@ -104,10 +104,10 @@ The `dominant-baseline` property can be dynamically controlled through data bind
     <svg width="500" height="150" xmlns="http://www.w3.org/2000/svg">
         {{#each notifications}}
             <circle class="badge-circle"
-                    cx="{{@index | multiply: 100 | add: 60}}" cy="75" r="{{radius}}"
+                    cx="{{@index * 100 + 60}}" cy="75" r="{{radius}}"
                     fill="{{badgeColor}}" stroke="{{borderColor}}"/>
             <text class="badge-text"
-                  x="{{@index | multiply: 100 | add: 60}}"
+                  x="{{@index * 100 + 60}}"
                   y="75"
                   fill="{{textColor}}"
                   style="dominant-baseline: middle">{{count}}</text>
@@ -159,7 +159,7 @@ The `dominant-baseline` property can be dynamically controlled through data bind
             <rect class="data-bar"
                   x="{{x}}" y="{{y}}" width="{{barWidth}}" height="{{height}}"/>
             <text class="value-label"
-                  x="{{x | add: barWidth | divide: 2}}"
+                  x="{{x + barWidth / 2}}"
                   y="{{labelY}}"
                   fill="{{labelColor}}"
                   style="dominant-baseline: {{if(insideBar, 'middle', 'alphabetic')}}">{{value}}</text>
@@ -532,7 +532,7 @@ The `dominant-baseline` property can be dynamically controlled through data bind
         <circle class="progress-bg" cx="100" cy="100" r="60"/>
         <circle class="progress" cx="100" cy="100" r="60"
                 stroke-dasharray="377" stroke-dashoffset="94.25"
-                transform="rotate(-90 100 100)"/>
+                transform="translate(100, 100) rotate(-90) translate(-100, -100)"/>
         <text class="progress-text" x="100" y="100">75%</text>
     </svg>
 </body>

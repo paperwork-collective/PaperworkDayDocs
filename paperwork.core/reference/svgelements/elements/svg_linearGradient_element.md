@@ -564,10 +564,10 @@ Generate multiple gradient stops from arrays:
 <!-- Model: { value: 75, thresholdLow: 50, thresholdHigh: 80 } -->
 <svg width="300" height="100">
     <linearGradient id="statusGrad">
-        <stop offset="0%" stop-color="{{model.value < model.thresholdLow ? '#e74c3c' :
-                                         model.value < model.thresholdHigh ? '#f39c12' : '#2ecc71'}}" />
-        <stop offset="100%" stop-color="{{model.value < model.thresholdLow ? '#c0392b' :
-                                          model.value < model.thresholdHigh ? '#e67e22' : '#27ae60'}}" />
+        <stop offset="0%" stop-color="{{model.value &lt; model.thresholdLow ? '#e74c3c' :
+                                         model.value &lt; model.thresholdHigh ? '#f39c12' : '#2ecc71'}}" />
+        <stop offset="100%" stop-color="{{model.value &lt; model.thresholdLow ? '#c0392b' :
+                                          model.value &lt; model.thresholdHigh ? '#e67e22' : '#27ae60'}}" />
     </linearGradient>
 
     <rect width="{{model.value * 3}}" height="80" fill="url(#statusGrad)" />

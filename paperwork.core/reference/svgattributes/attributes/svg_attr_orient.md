@@ -212,15 +212,15 @@ Create clock-like indicators with precise angles:
     <!-- Clock hands -->
     <line x1="150" y1="150" x2="150" y2="100"
           stroke="#2c3e50" stroke-width="4"
-          transform="rotate({{model.hourAngle}} 150 150)"
+          transform="translate(150, 150) rotate({{model.hourAngle}}) translate(-150, -150)"
           marker-end="url(#hour-hand)"/>
     <line x1="150" y1="150" x2="150" y2="80"
           stroke="#3498db" stroke-width="3"
-          transform="rotate({{model.minuteAngle}} 150 150)"
+          transform="translate(150, 150) rotate({{model.minuteAngle}}) translate(-150, -150)"
           marker-end="url(#minute-hand)"/>
     <line x1="150" y1="150" x2="150" y2="70"
           stroke="#e74c3c" stroke-width="2"
-          transform="rotate({{model.secondAngle}} 150 150)"
+          transform="translate(150, 150) rotate({{model.secondAngle}}) translate(-150, -150)"
           marker-end="url(#second-hand)"/>
 </svg>
 ```

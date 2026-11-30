@@ -134,7 +134,7 @@ Show markers based on status:
 
     <path d="M 50,50 Q 200,150 350,50"
           fill="none" stroke="#34495e" stroke-width="3"
-          marker-end="{{model.isComplete && model.hasTarget ? 'url(#complete-marker)' : 'none'}}"/>
+          marker-end="{{model.isComplete &amp;&amp; model.hasTarget ? 'url(#complete-marker)' : 'none'}}"/>
 </svg>
 ```
 {% endraw %}

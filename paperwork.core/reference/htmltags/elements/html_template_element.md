@@ -462,25 +462,6 @@ If the bound collection is empty or null, the template generates no output witho
 
 
 
-### Inline Content Template
-
-
-
-
-
-{% raw %}
-```html
-<!-- Using data-content for dynamic template generation -->
-<template data-bind="{{model.widgets}}"
-          data-content="<div style='padding: 10pt;'><strong>{{.title}}</strong><br/>{{.description}}</div>">
-</template>
-```
-{% endraw %}
-
-
-
-
-
 ### Styled Cards with Alternating Colors
 
 

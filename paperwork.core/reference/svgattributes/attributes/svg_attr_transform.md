@@ -50,7 +50,7 @@ The `transform` attribute modifies the coordinate system for an element and its 
       transform="translate(100,50) rotate(45) scale(1.5)" fill="red"/>
 
 <!-- Rotation around center -->
-<circle cx="100" cy="100" r="30" transform="rotate(45, 100, 100)" fill="green"/>
+<circle cx="100" cy="100" r="30" transform="translate(100, 100) rotate(45) translate(-100, -100)" fill="green"/>
 
 <!-- Dynamic transformation -->
 <g transform="translate({{model.x}}, {{model.y}}) rotate({{model.angle}})">
@@ -74,12 +74,15 @@ transform="translate(50, 100)"   <!-- Move 50 right, 100 down -->
 transform="translate(50)"         <!-- Move 50 right, 0 down -->
 ```
 
-### rotate(angle [,cx, cy])
-Rotates the element by angle (in degrees). Optional cx, cy specify rotation center (default: 0,0).
+### rotate(angle)
+Rotates the element by angle (in degrees) about the origin (0,0).
+
+{: .important }
+Rotating about a point, `rotate(angle, cx, cy)`, is not yet supported and stops the document; support is coming in a later release. Use `translate(cx, cy) rotate(angle) translate(-cx, -cy)`, with the point's own values, for example `translate(100, 100) rotate(-90) translate(-100, -100)`.
 
 ```html
 transform="rotate(45)"            <!-- Rotate 45° around origin -->
-transform="rotate(45, 100, 100)"  <!-- Rotate 45° around point (100,100) -->
+transform="translate(100, 100) rotate(45) translate(-100, -100)"  <!-- Rotate 45° around point (100,100) -->
 ```
 
 ### scale(x [,y])
@@ -174,7 +177,7 @@ The `transform` attribute supports comprehensive data binding for dynamic transf
 ```html
 <!-- Model: { angle: 45, centerX: 100, centerY: 100 } -->
 <rect x="75" y="75" width="50" height="50"
-      transform="rotate({{model.angle}}, {{model.centerX}}, {{model.centerY}})"
+      transform="translate({{model.centerX}}, {{model.centerY}}) rotate({{model.angle}}) translate({{0 - (model.centerX)}}, {{0 - (model.centerY)}})"
       fill="red"/>
 ```
 {% endraw %}
@@ -294,7 +297,7 @@ By default, transformations use the origin (0,0) as the reference point. Use `tr
 ```html
 <!-- Rotate around element center using center point -->
 <rect x="50" y="50" width="100" height="100"
-      transform="rotate(45, 100, 100)"/>
+      transform="translate(100, 100) rotate(45) translate(-100, -100)"/>
 
 <!-- Alternative: using transform-origin (see transform-origin attribute) -->
 <rect x="50" y="50" width="100" height="100"
@@ -389,7 +392,7 @@ Note that SVG transforms are different from CSS transforms:
 
     <!-- Rotate around center point -->
     <rect x="50" y="50" width="80" height="80" fill="blue" opacity="0.7"
-          transform="rotate(45, 90, 90)"/>
+          transform="translate(90, 90) rotate(45) translate(-90, -90)"/>
 </svg>
 ```
 
@@ -463,7 +466,7 @@ Note that SVG transforms are different from CSS transforms:
     <g transform="translate(150, 0)">
         <circle cx="80" cy="100" r="3" fill="red"/>
         <rect x="50" y="80" width="60" height="40" fill="green" opacity="0.5"
-              transform="rotate(30, 80, 100)"/>
+              transform="translate(80, 100) rotate(30) translate(-80, -100)"/>
     </g>
 </svg>
 ```
@@ -522,11 +525,11 @@ Note that SVG transforms are different from CSS transforms:
 
     <!-- Hour hand (10:00) -->
     <line x1="150" y1="150" x2="150" y2="90" stroke="black" stroke-width="6"
-          transform="rotate(-60, 150, 150)" stroke-linecap="round"/>
+          transform="translate(150, 150) rotate(-60) translate(-150, -150)" stroke-linecap="round"/>
 
     <!-- Minute hand (10:00) -->
     <line x1="150" y1="150" x2="150" y2="60" stroke="black" stroke-width="4"
-          transform="rotate(0, 150, 150)" stroke-linecap="round"/>
+          transform="translate(150, 150) rotate(0) translate(-150, -150)" stroke-linecap="round"/>
 
     <!-- Center dot -->
     <circle cx="150" cy="150" r="8" fill="black"/>

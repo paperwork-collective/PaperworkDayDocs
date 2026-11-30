@@ -261,7 +261,7 @@ See individual documentation for these attributes for details.
 
 {% raw %}
 ```html
-<template data-bind="{{filter(model.items, .active)}}">
+<template data-bind="{{selectWhere(model.items, .active)}}">
     <div>{{.name}}</div>
 </template>
 ```

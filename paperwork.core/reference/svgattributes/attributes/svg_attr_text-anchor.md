@@ -518,7 +518,7 @@ Each line respects text-anchor:
     <!-- Axis titles (centered) -->
     <text x="270" y="345" text-anchor="middle" font-size="14" font-weight="bold" fill="#2c3e50">Month</text>
     <text x="40" y="175" text-anchor="middle" font-size="14" font-weight="bold" fill="#2c3e50"
-          transform="rotate(-90 40 175)">Value</text>
+          transform="translate(40, 175) rotate(-90) translate(-40, -175)">Value</text>
 </svg>
 ```
 

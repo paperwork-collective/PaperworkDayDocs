@@ -127,7 +127,7 @@ The `stroke-linejoin` property can be dynamically controlled through data bindin
                   stroke="{{stateColor}}"
                   fill="{{backgroundColor}}"
                   style="stroke-linejoin: {{if(selected, 'round', 'miter')}}"/>
-            <text x="{{x | add: 10}}" y="{{y | add: 25}}" font-size="14">{{label}}</text>
+            <text x="{{x + 10}}" y="{{y + 25}}" font-size="14">{{label}}</text>
         {{/each}}
     </svg>
 </body>
@@ -153,7 +153,7 @@ The `stroke-linejoin` property can be dynamically controlled through data bindin
                       points="{{dataPath}}"
                       fill="{{areaColor}}"
                       stroke="{{lineColor}}"
-                      style="stroke-linejoin: {{smoothCorners | ternary: 'round': 'miter'}}"/>
+                      style="stroke-linejoin: {{if(smoothCorners, 'round', 'miter')}}"/>
         {{/each}}
     </svg>
 </body>

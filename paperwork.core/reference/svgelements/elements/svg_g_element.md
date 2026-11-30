@@ -372,7 +372,7 @@ SVGGroup implements `ICloneable`:
     <g id="y-axis" stroke="black" stroke-width="2">
         <line x1="50" y1="50" x2="50" y2="250"/>
         <text x="20" y="150" text-anchor="middle" font-size="14"
-              transform="rotate(-90 20 150)">Value</text>
+              transform="translate(20, 150) rotate(-90) translate(-20, -150)">Value</text>
     </g>
 
     <!-- Data points group -->

@@ -586,7 +586,7 @@ Safe page extraction with bounds:
 <!-- Model: { startIdx: 5, count: 10, maxPages: 100 } -->
 <frameset>
     <frame src="large-document.pdf"
-           data-page-start="{{model.startIdx < model.maxPages ? model.startIdx : 0}}"
+           data-page-start="{{model.startIdx &lt; model.maxPages ? model.startIdx : 0}}"
            data-page-count="{{model.count}}"></frame>
 </frameset>
 

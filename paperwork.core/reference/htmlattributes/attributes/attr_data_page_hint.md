@@ -780,7 +780,7 @@ public class ProductCatalog
 ```html
 <footer style="text-align: center;">
     <page data-format="{0} / {1}"
-          data-page-hint="{{model.calculatePageHint()}}"></page>
+          data-page-hint="{{model.pageHint}}"></page>
 </footer>
 ```
 {% endraw %}
