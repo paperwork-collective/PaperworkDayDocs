@@ -15,7 +15,7 @@ has_toc: false
 The `<head>` element contains metadata and document-level information that affects the entire PDF document. It is not rendered visually but provides essential information about document properties, styling, and configuration.
 
 {: .important }
-{% raw %}**Known issue:** a title, meta `content` or other attribute can hold only one `{{ }}` expression. With two, the template fails to build with the error "Unrecognised token". To join values, use one expression: `<title>{{concat(model.customer, ' - ', model.invoice)}}</title>`. Text around a single expression works, and so do several expressions in body text or in the `style` attribute.{% endraw %}
+{% raw %}**Known issue:** a title, meta `content` or other attribute can hold only one `{{ }}` expression. With two, the template fails to build with the error "Unrecognised token". To join values, use one expression: `<title>{{concat(model.customer, ' - ', model.invoice)}}</title>`. Text around a single expression works, and so do several expressions in body text, in the `style` attribute, and in SVG shape attributes such as `viewBox`, `transform`, `points` and `d`.{% endraw %}
 
 ---
 
