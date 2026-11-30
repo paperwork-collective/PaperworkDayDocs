@@ -14,6 +14,9 @@ ancestor: Paperwork.Core
 
 Set the document title, author, subject and keywords, so documents are easy to identify and search.
 
+{: .important }
+{% raw %}**Known issue:** a title, meta `content` or other attribute can hold only one `{{ }}` expression. With two, the template fails to build with the error "Unrecognised token". To join values, use one expression: `<title>{{concat(model.customer, ' - ', model.invoice)}}</title>`. Text around a single expression works, and so do several expressions in body text or in the `style` attribute.{% endraw %}
+
 ---
 
 ## Learning Objectives

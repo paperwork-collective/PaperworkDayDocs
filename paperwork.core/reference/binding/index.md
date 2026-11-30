@@ -12,6 +12,9 @@ nav_order: 5
 # Scryber Data Binding Reference
 {: .no_toc }
 
+{: .important }
+{% raw %}**Known issue:** a title, meta `content` or other attribute can hold only one `{{ }}` expression. With two, the template fails to build with the error "Unrecognised token". To join values, use one expression: `<title>{{concat(model.customer, ' - ', model.invoice)}}</title>`. Text around a single expression works, and so do several expressions in body text or in the `style` attribute.{% endraw %}
+
 ---
 
 <details open class='top-toc' markdown="block">
