@@ -124,11 +124,11 @@ The `x` attribute supports dynamic values using data binding expressions with `{
     {value: 140, label: 'Q4'}
 ]} -->
 <svg width="400" height="200">
-    <template data-bind="{{bars}}">
-        <rect x="{{50 + ($index * 80)}}" y="{{180 - .value}}"
+    {{#each bars}}
+        <rect x="{{50 + (@index * 80)}}" y="{{180 - .value}}"
               width="60" height="{{.value}}"
               fill="#4CAF50"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -316,11 +316,11 @@ The `x` attribute supports dynamic values using data binding expressions with `{
     {x: 300, height: 90, color: '#9b59b6'}
 ]} -->
 <svg width="400" height="250">
-    <template data-bind="{{columns}}">
+    {{#each columns}}
         <rect x="{{.x}}" y="{{230 - .height}}"
               width="50" height="{{.height}}"
               fill="{{.color}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -360,10 +360,10 @@ The `x` attribute supports dynamic values using data binding expressions with `{
     {x: 310, y: 180, title: 'Growth'}
 ]} -->
 <svg width="460" height="350">
-    <template data-bind="{{widgets}}">
+    {{#each widgets}}
         <rect x="{{.x}}" y="{{.y}}" width="140" height="160"
               fill="#fff" stroke="#ddd" stroke-width="1" rx="4"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -425,11 +425,11 @@ The `x` attribute supports dynamic values using data binding expressions with `{
     {label: 'Item 3', color: '#2ecc71'}
 ], spacing: 80 } -->
 <svg width="350" height="100">
-    <template data-bind="{{items}}">
-        <rect x="{{20 + ($index * spacing)}}" y="30"
+    {{#each items}}
+        <rect x="{{20 + (@index * spacing)}}" y="30"
               width="60" height="60"
               fill="{{.color}}" rx="4"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

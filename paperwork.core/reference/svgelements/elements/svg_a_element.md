@@ -231,14 +231,14 @@ SVG anchors can be defined in `<defs>` and reused:
 ```html
 <!-- Model: { links: [{url:"#sec1", label:"Section 1", x:50}, {url:"#sec2", label:"Section 2", x:200}] } -->
 <svg width="400pt" height="100pt">
-    <template data-bind="{{model.links}}">
+    {{#each model.links}}
         <a href="{{.url}}">
             <g transform="translate({{.x}}, 50)">
                 <rect width="120" height="40" fill="#4a90e2" rx="5"/>
                 <text x="60" y="25" text-anchor="middle" fill="white">{{.label}}</text>
             </g>
         </a>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -251,16 +251,16 @@ SVG anchors can be defined in `<defs>` and reused:
 ```html
 <!-- Model: { items: [{id:"item1", url:"#detail1", active:true}, {id:"item2", url:"#detail2", active:false}] } -->
 <svg width="400pt" height="200pt">
-    <template data-bind="{{model.items}}">
+    {{#each model.items}}
         <a href="{{.url}}">
-            <circle cx="{{100 + $index * 150}}" cy="100" r="40"
+            <circle cx="{{100 + @index * 150}}" cy="100" r="40"
                     fill="{{.active ? '#50c878' : '#cccccc'}}"
                     stroke="{{.active ? '#2d7d4d' : '#999999'}}"
                     stroke-width="3"/>
-            <text x="{{100 + $index * 150}}" y="105" text-anchor="middle"
+            <text x="{{100 + @index * 150}}" y="105" text-anchor="middle"
                   fill="white" font-size="14">{{.id}}</text>
         </a>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -274,7 +274,7 @@ SVG anchors can be defined in `<defs>` and reused:
 <!-- Model: { locations: [{name:"NYC", x:100, y:80, url:"#nyc"}, {name:"LA", x:250, y:120, url:"#la"}] } -->
 <svg width="400pt" height="300pt">
     <rect width="400" height="300" fill="#e8f4f8"/>
-    <template data-bind="{{model.locations}}">
+    {{#each model.locations}}
         <a href="{{.url}}">
             <g transform="translate({{.x}}, {{.y}})">
                 <circle r="15" fill="#ff6347" stroke="white" stroke-width="2"/>
@@ -283,7 +283,7 @@ SVG anchors can be defined in `<defs>` and reused:
                 </text>
             </g>
         </a>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -699,9 +699,9 @@ SVG anchors can be defined in `<defs>` and reused:
 ```html
 <!-- Model: { servers: [{name:"Web", status:"ok", url:"#web"}, {name:"DB", status:"warning", url:"#db"}] } -->
 <svg width="400pt" height="200pt">
-    <template data-bind="{{model.servers}}">
+    {{#each model.servers}}
         <a href="{{.url}}">
-            <g transform="translate({{50 + $index * 150}}, 100)">
+            <g transform="translate({{50 + @index * 150}}, 100)">
                 <rect x="-50" y="-40" width="100" height="80"
                       fill="white" stroke="#ddd" stroke-width="2" rx="10"/>
                 <circle cy="-10" r="15"
@@ -710,7 +710,7 @@ SVG anchors can be defined in `<defs>` and reused:
                       font-weight="bold">{{.name}}</text>
             </g>
         </a>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

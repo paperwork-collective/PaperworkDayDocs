@@ -490,20 +490,20 @@ Bar chart with pattern fills based on data:
         </pattern>
     </defs>
 
-    <template data-bind="{{model.data}}">
-        <rect x="{{$index * 100 + 50}}"
+    {{#each model.data}}
+        <rect x="{{@index * 100 + 50}}"
               y="{{250 - .value}}"
               width="80"
               height="{{.value}}"
               fill="{{.usePattern ? 'url(#dataPattern)' : '#336699'}}"/>
 
-        <text x="{{$index * 100 + 90}}"
+        <text x="{{@index * 100 + 90}}"
               y="270"
               text-anchor="middle"
               font-size="12">
             {{.category}}
         </text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -680,10 +680,10 @@ Chart regions with pattern fills:
     </defs>
 
     <!-- Background zones -->
-    <template data-bind="{{model.zones}}">
+    {{#each model.zones}}
         <rect x="{{.x}}" y="{{.y}}" width="{{.w}}" height="{{.h}}"
               fill="url(#{{.pattern}}Zone)"/>
-    </template>
+    {{/each}}
 
     <!-- Axes -->
     <line x1="50" y1="350" x2="450" y2="350" stroke="#333" stroke-width="2"/>
@@ -754,16 +754,16 @@ Side-by-side pattern comparisons:
 <!-- Model: { patterns: [{id: "p1", name: "Pattern A", color: "#336699"}, ...] } -->
 <svg xmlns="http://www.w3.org/2000/svg" width="650" height="300">
     <defs>
-        <template data-bind="{{model.patterns}}">
+        {{#each model.patterns}}
             <pattern id="{{.id}}" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
                 <circle cx="10" cy="10" r="5" fill="{{.color}}" opacity="0.5"/>
             </pattern>
-        </template>
+        {{/each}}
     </defs>
 
-    <template data-bind="{{model.patterns}}">
+    {{#each model.patterns}}
         <g>
-            <rect x="{{$index * 210 + 10}}"
+            <rect x="{{@index * 210 + 10}}"
                   y="50"
                   width="190"
                   height="150"
@@ -771,7 +771,7 @@ Side-by-side pattern comparisons:
                   stroke="{{.color}}"
                   stroke-width="2"/>
 
-            <text x="{{$index * 210 + 105}}"
+            <text x="{{@index * 210 + 105}}"
                   y="220"
                   text-anchor="middle"
                   font-size="14"
@@ -779,7 +779,7 @@ Side-by-side pattern comparisons:
                 {{.name}}
             </text>
         </g>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

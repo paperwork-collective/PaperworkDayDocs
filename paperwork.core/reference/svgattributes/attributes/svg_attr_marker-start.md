@@ -162,12 +162,12 @@ Show markers based on conditions:
         </marker>
     </defs>
 
-    <template data-bind="{{model.connections}}">
+    {{#each model.connections}}
         <line x1="{{.from.x}}" y1="{{.from.y}}"
               x2="{{.to.x}}" y2="{{.to.y}}"
               stroke="#2c3e50" stroke-width="2"
               marker-start="{{.type === 'bidirectional' ? 'url(#start-arrow)' : 'none'}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

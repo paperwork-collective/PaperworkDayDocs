@@ -166,8 +166,8 @@ Adjust vertical reference based on marker size:
 } -->
 <svg width="300" height="250">
     <defs>
-        <template data-bind="{{model.markers}}">
-            <marker id="marker-{{$index}}"
+        {{#each model.markers}}
+            <marker id="marker-{{@index}}"
                     markerWidth="{{.size}}" markerHeight="{{.size}}"
                     refX="{{.size / 2}}"
                     refY="{{model.getRefY(.)}}">
@@ -175,15 +175,15 @@ Adjust vertical reference based on marker size:
                         r="{{.size / 2 - 1}}"
                         fill="{{.color}}"/>
             </marker>
-        </template>
+        {{/each}}
     </defs>
 
-    <template data-bind="{{model.markers}}">
-        <line x1="50" y1="{{50 + $index * 80}}"
-              x2="250" y2="{{50 + $index * 80}}"
+    {{#each model.markers}}
+        <line x1="50" y1="{{50 + @index * 80}}"
+              x2="250" y2="{{50 + @index * 80}}"
               stroke="#2c3e50" stroke-width="2"
-              marker-end="url(#marker-{{$index}})"/>
-    </template>
+              marker-end="url(#marker-{{@index}})"/>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

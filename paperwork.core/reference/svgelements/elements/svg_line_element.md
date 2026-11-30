@@ -118,10 +118,10 @@ The `<line>` element supports dynamic attribute values using data binding expres
 ```html
 <!-- Model: { gridLines: [20, 40, 60, 80, 100] } -->
 <svg width="150" height="120">
-    <template data-bind="{{gridLines}}">
+    {{#each gridLines}}
         <line x1="10" y1="{{.}}" x2="140" y2="{{.}}"
               stroke="#ccc" stroke-width="1"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -137,11 +137,11 @@ The `<line>` element supports dynamic attribute values using data binding expres
     {x1: 30, y1: 70, x2: 170, y2: 30, color: '#3498db'}
 ]} -->
 <svg width="200" height="100">
-    <template data-bind="{{connections}}">
+    {{#each connections}}
         <line x1="{{.x1}}" y1="{{.y1}}"
               x2="{{.x2}}" y2="{{.y2}}"
               stroke="{{.color}}" stroke-width="2"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -435,16 +435,16 @@ Lines are efficient shapes for rendering. Use them for grids, axes, and connecto
 <!-- Model: { rows: 5, cols: 5, cellSize: 30 } -->
 <svg width="180" height="180">
     <!-- Vertical lines -->
-    <template data-bind="{{collect(model.rows)}}">
+    {{#each collect(model.rows)}}
         <line x1="{{.}}" y1="15" x2="{{.}}" y2="{{rows * cellSize + 15}}"
               stroke="#ddd" stroke-width="1"/>
-    </template>
+    {{/each}}
 
     <!-- Horizontal lines -->
-    <template data-bind="{{collect(model.cols)}}">
+    {{#each collect(model.cols)}}
         <line x1="15" y1="{{.}}" x2="{{cols * cellSize + 15}}" y2="{{.}}"
               stroke="#ddd" stroke-width="1"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

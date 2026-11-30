@@ -151,13 +151,13 @@ Load images from data properties:
 ```html
 <!-- Model: { images: [{src: 'photo1.jpg', x: 50, y: 50}, {src: 'photo2.jpg', x: 250, y: 50}] } -->
 <svg width="500" height="300">
-    <template data-bind="{{model.images}}">
+    {{#each model.images}}
         <image href="{{.src}}" x="{{.x}}" y="{{.y}}"
                width="180" height="150"
                preserveAspectRatio="xMidYMid slice"/>
         <rect x="{{.x}}" y="{{.y}}" width="180" height="150"
               fill="none" stroke="#2c3e50" stroke-width="2"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -185,9 +185,9 @@ Reference symbols dynamically:
         </symbol>
     </defs>
 
-    <template data-bind="{{model.icons}}">
+    {{#each model.icons}}
         <use href="#{{.type}}" x="{{.x}}" y="{{.y}}" width="80" height="80"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -202,15 +202,15 @@ Create clickable elements with data-driven URLs:
 ```html
 <!-- Model: { buttons: [{label: 'Home', url: '/home', color: '#3498db'}, {label: 'About', url: '/about', color: '#2ecc71'}] } -->
 <svg width="400" height="200">
-    <template data-bind="{{model.buttons}}">
+    {{#each model.buttons}}
         <a href="{{.url}}">
-            <rect x="{{$index * 150 + 50}}" y="50" width="120" height="50"
+            <rect x="{{@index * 150 + 50}}" y="50" width="120" height="50"
                   rx="5" fill="{{.color}}" style="cursor:pointer"/>
-            <text x="{{$index * 150 + 110}}" y="82"
+            <text x="{{@index * 150 + 110}}" y="82"
                   text-anchor="middle" fill="white"
                   font-size="16" font-weight="bold">{{.label}}</text>
         </a>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -235,10 +235,10 @@ Reference patterns from a library:
         </pattern>
     </defs>
 
-    <template data-bind="{{model.surfaces}}">
+    {{#each model.surfaces}}
         <rect x="{{.x}}" y="{{.y}}" width="180" height="150"
               fill="url(#{{.pattern}})" stroke="#2c3e50" stroke-width="2"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

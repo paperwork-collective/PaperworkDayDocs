@@ -287,9 +287,9 @@ Generate complex gradients from data arrays:
 <!-- Model: { stops: [{offset: 0, color: "#ffffff"}, {offset: 40, color: "#f39c12"}, {offset: 100, color: "#e74c3c"}] } -->
 <svg width="300" height="300">
     <radialGradient id="multiRadial">
-        <template data-bind="{{model.stops}}">
+        {{#each model.stops}}
             <stop offset="{{.offset}}%" stop-color="{{.color}}" />
-        </template>
+        {{/each}}
     </radialGradient>
     <circle cx="150" cy="150" r="120" fill="url(#multiRadial)" />
 </svg>

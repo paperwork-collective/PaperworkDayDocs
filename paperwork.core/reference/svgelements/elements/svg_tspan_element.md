@@ -606,9 +606,9 @@ Text with multiple highlighted terms:
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="60">
     <text x="10" y="30" font-size="14" fill="#333">
         Please note the following
-        <template data-bind="{{model.keywords}}">
+        {{#each model.keywords}}
             <tspan dx="5" fill="#cc0000" font-weight="700">{{.}}</tspan>
-        </template>
+        {{/each}}
         items in this document.
     </text>
 </svg>

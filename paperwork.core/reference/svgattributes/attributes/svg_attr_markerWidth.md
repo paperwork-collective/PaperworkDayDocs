@@ -161,8 +161,8 @@ Scale markers based on context:
 } -->
 <svg width="250" height="200">
     <defs>
-        <template data-bind="{{model.connections}}">
-            <marker id="marker-{{$index}}"
+        {{#each model.connections}}
+            <marker id="marker-{{@index}}"
                     markerWidth="{{.width}}"
                     markerHeight="{{.height}}"
                     refX="{{.width}}"
@@ -171,14 +171,14 @@ Scale markers based on context:
                 <polygon points="0,0 {{.width}},{{.height / 2}} 0,{{.height}}"
                          fill="#3498db"/>
             </marker>
-        </template>
+        {{/each}}
     </defs>
 
-    <template data-bind="{{model.connections}}">
+    {{#each model.connections}}
         <polyline points="{{.points}}"
                   fill="none" stroke="#2c3e50" stroke-width="2"
-                  marker-end="url(#marker-{{$index}})"/>
-    </template>
+                  marker-end="url(#marker-{{@index}})"/>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

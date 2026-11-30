@@ -270,9 +270,9 @@ Generate multiple gradient stops from arrays:
 <!-- Model: { stops: [{offset: 0, color: "#3498db"}, {offset: 50, color: "#f39c12"}, {offset: 100, color: "#e74c3c"}] } -->
 <svg width="300" height="100">
     <linearGradient id="multiStop">
-        <template data-bind="{{model.stops}}">
+        {{#each model.stops}}
             <stop offset="{{.offset}}%" stop-color="{{.color}}" />
-        </template>
+        {{/each}}
     </linearGradient>
     <rect width="280" height="80" fill="url(#multiStop)" />
 </svg>

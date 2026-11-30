@@ -245,10 +245,10 @@ The `points` attribute supports dynamic coordinate generation using data binding
     }
 } -->
 <svg width="300" height="150">
-    <template data-bind="{{series}}">
+    {{#each series}}
         <polyline points="{{toPoints(.data)}}"
                   fill="none" stroke="{{.color}}" stroke-width="2"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -277,12 +277,12 @@ The `points` attribute supports dynamic coordinate generation using data binding
 } -->
 <svg width="140" height="140">
     <!-- Draw with circles, but points generated programmatically -->
-    <template data-bind="{{Array.from({length: rows * cols}, (_, i) => ({
+    {{#each Array.from({length: rows * cols}, (_, i) => ({
         x: startX + (i % cols) * spacing,
         y: startY + Math.floor(i / cols) * spacing
-    }))}}">
+    }))}}
         <circle cx="{{.x}}" cy="{{.y}}" r="3" fill="#2196F3"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

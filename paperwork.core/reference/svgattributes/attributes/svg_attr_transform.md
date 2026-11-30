@@ -212,11 +212,11 @@ The `transform` attribute supports comprehensive data binding for dynamic transf
 {% raw %}
 ```html
 <!-- Model: { items: [{x:50, y:50, angle:0}, {x:150, y:50, angle:45}] } -->
-<template data-bind="{{model.items}}">
+{{#each model.items}}
     <rect width="40" height="40"
           transform="translate({{.x}}, {{.y}}) rotate({{.angle}})"
           fill="orange"/>
-</template>
+{{/each}}
 ```
 {% endraw %}
 
@@ -617,14 +617,14 @@ Note that SVG transforms are different from CSS transforms:
         <text y="5" text-anchor="middle" fill="white" font-size="14">Menu</text>
 
         <!-- Menu items in circle -->
-        <template data-bind="{{model.menuItems}}">
+        {{#each model.menuItems}}
             <g transform="rotate({{.angle}})">
                 <rect x="60" y="-20" width="80" height="40" rx="5" fill="#4a90e2" stroke="#336699" stroke-width="2"/>
                 <text x="100" y="5" text-anchor="middle" fill="white" font-size="12" font-weight="bold">
                     {{.label}}
                 </text>
             </g>
-        </template>
+        {{/each}}
     </g>
 </svg>
 ```
@@ -682,11 +682,11 @@ Note that SVG transforms are different from CSS transforms:
 <!-- Model: { progress: 65, totalSections: 8 } -->
 <svg width="300pt" height="300pt">
     <g transform="translate(150, 150)">
-        <template data-bind="{{range(0, model.totalSections)}}">
+        {{#each range(0, model.totalSections)}}
             <rect x="-8" y="-95" width="16" height="35" rx="8"
                   fill="{{. < (model.totalSections * model.progress / 100) ? '#50c878' : '#e0e0e0'}}"
                   transform="rotate({{. * 360 / model.totalSections}})"/>
-        </template>
+        {{/each}}
 
         <!-- Center display -->
         <circle r="60" fill="white" stroke="#e0e0e0" stroke-width="2"/>
@@ -732,14 +732,14 @@ Note that SVG transforms are different from CSS transforms:
 ```html
 <!-- Model: { items: [{name:"Small", scale:0.5}, {name:"Medium", scale:1}, {name:"Large", scale:1.8}] } -->
 <svg width="500pt" height="200pt">
-    <template data-bind="{{model.items}}">
-        <g transform="translate({{80 + $index * 150}}, 100)">
+    {{#each model.items}}
+        <g transform="translate({{80 + @index * 150}}, 100)">
             <rect x="-30" y="-30" width="60" height="60" fill="#4a90e2" stroke="#336699" stroke-width="2"
                   transform="scale({{.scale}})"/>
             <text y="70" text-anchor="middle" font-size="14" font-weight="bold">{{.name}}</text>
             <text y="88" text-anchor="middle" font-size="11" fill="#666">{{.scale}}x</text>
         </g>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

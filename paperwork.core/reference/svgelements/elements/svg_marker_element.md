@@ -529,12 +529,12 @@ Data-driven marker colors:
         </marker>
     </defs>
 
-    <template data-bind="{{model.connections}}">
+    {{#each model.connections}}
         <line x1="{{.x1}}" y1="{{.y1}}" x2="{{.x2}}" y2="{{.y2}}"
               stroke="{{.status === 'success' ? '#00aa00' : '#cc0000'}}"
               stroke-width="2"
               marker-end="{{.status === 'success' ? 'url(#successMarker)' : 'url(#errorMarker)'}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

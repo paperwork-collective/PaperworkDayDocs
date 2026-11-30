@@ -124,11 +124,11 @@ The `y` attribute supports dynamic values using data binding expressions with `{
     {height: 50, color: '#2ecc71'}
 ], baseY: 200 } -->
 <svg width="300" height="250">
-    <template data-bind="{{segments}}">
-        <rect x="100" y="{{baseY - segments.slice(0, $index + 1).reduce((a, b) => a + b.height, 0)}}"
+    {{#each segments}}
+        <rect x="100" y="{{baseY - segments.slice(0, @index + 1).reduce((a, b) => a + b.height, 0)}}"
               width="80" height="{{.height}}"
               fill="{{.color}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -335,13 +335,13 @@ The `y` attribute supports dynamic values using data binding expressions with `{
     {value: 140, label: 'Q4'}
 ], chartBottom: 250 } -->
 <svg width="400" height="280">
-    <template data-bind="{{bars}}">
-        <rect x="{{50 + ($index * 80)}}"
+    {{#each bars}}
+        <rect x="{{50 + (@index * 80)}}"
               y="{{chartBottom - .value}}"
               width="60"
               height="{{.value}}"
               fill="#4CAF50"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -460,13 +460,13 @@ The `y` attribute supports dynamic values using data binding expressions with `{
     {label: 'Row 4', color: '#3498db'}
 ], rowHeight: 60, rowSpacing: 10 } -->
 <svg width="300" height="300">
-    <template data-bind="{{rows}}">
+    {{#each rows}}
         <rect x="50"
-              y="{{20 + ($index * (rowHeight + rowSpacing))}}"
+              y="{{20 + (@index * (rowHeight + rowSpacing))}}"
               width="200"
               height="{{rowHeight}}"
               fill="{{.color}}" rx="4"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

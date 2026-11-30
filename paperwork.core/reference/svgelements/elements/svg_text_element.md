@@ -197,11 +197,11 @@ The `<text>` element supports comprehensive data binding for dynamic text conten
 ```html
 <!-- Generate labels from data array -->
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="200">
-    <template data-bind="{{model.labels}}">
+    {{#each model.labels}}
         <text x="{{.x}}" y="{{.y}}" text-anchor="middle" font-size="12" fill="#333">
             {{.text}}
         </text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -399,20 +399,20 @@ Bar chart with data-driven positioning:
 ```html
 <!-- Model: { data: [{label: "Jan", value: 120}, {label: "Feb", value: 150}, ...] } -->
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="250">
-    <template data-bind="{{model.data}}">
-        <rect x="{{$index * 60 + 50}}"
+    {{#each model.data}}
+        <rect x="{{@index * 60 + 50}}"
               y="{{200 - .value}}"
               width="40"
               height="{{.value}}"
               fill="#336699"/>
-        <text x="{{$index * 60 + 70}}"
+        <text x="{{@index * 60 + 70}}"
               y="220"
               text-anchor="middle"
               font-size="12"
               fill="#333">
             {{.label}}
         </text>
-        <text x="{{$index * 60 + 70}}"
+        <text x="{{@index * 60 + 70}}"
               y="{{195 - .value}}"
               text-anchor="middle"
               font-size="10"
@@ -420,7 +420,7 @@ Bar chart with data-driven positioning:
               font-weight="600">
             {{.value}}
         </text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -509,12 +509,12 @@ Scatter plot with value labels:
 ```html
 <!-- Model: { points: [{x: 50, y: 100, value: "A"}, {x: 150, y: 50, value: "B"}] } -->
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="200">
-    <template data-bind="{{model.points}}">
+    {{#each model.points}}
         <circle cx="{{.x}}" cy="{{.y}}" r="8" fill="#336699"/>
         <text x="{{.x}}" y="{{.y + 20}}" text-anchor="middle" font-size="12" fill="#333">
             {{.value}}
         </text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -546,15 +546,15 @@ Text size based on importance:
 ```html
 <!-- Model: { items: [{text: "Critical", priority: 3}, {text: "Normal", priority: 1}] } -->
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="150">
-    <template data-bind="{{model.items}}">
+    {{#each model.items}}
         <text x="20"
-              y="{{$index * 40 + 35}}"
+              y="{{@index * 40 + 35}}"
               font-size="{{.priority * 6 + 12}}"
               font-weight="{{.priority > 2 ? 700 : 400}}"
               fill="{{.priority > 2 ? '#cc0000' : '#333'}}">
             {{.text}}
         </text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -604,21 +604,21 @@ Date/time labels on chart axis:
 ```html
 <!-- Model: { timePoints: [{date: "Jan 1", value: 100}, {date: "Jan 15", value: 150}] } -->
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="250">
-    <template data-bind="{{model.timePoints}}">
-        <line x1="{{$index * 100 + 50}}"
+    {{#each model.timePoints}}
+        <line x1="{{@index * 100 + 50}}"
               y1="{{200 - .value}}"
-              x2="{{($index + 1) * 100 + 50}}"
-              y2="{{200 - model.timePoints[$index + 1].value}}"
+              x2="{{(@index + 1) * 100 + 50}}"
+              y2="{{200 - model.timePoints[@index + 1].value}}"
               stroke="#336699"
               stroke-width="2"/>
-        <text x="{{$index * 100 + 50}}"
+        <text x="{{@index * 100 + 50}}"
               y="220"
               text-anchor="middle"
               font-size="10"
               fill="#666">
             {{.date}}
         </text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

@@ -229,12 +229,12 @@ The `transform-origin` attribute supports data binding for dynamic origin contro
 {% raw %}
 ```html
 <!-- Model: { items: [{angle:0, cx:100, cy:100}, {angle:45, cx:200, cy:100}] } -->
-<template data-bind="{{model.items}}">
+{{#each model.items}}
     <rect x="{{.cx - 25}}" y="{{.cy - 25}}" width="50" height="50"
           transform="rotate({{.angle}})"
           transform-origin="{{.cx}} {{.cy}}"
           fill="orange"/>
-</template>
+{{/each}}
 ```
 {% endraw %}
 

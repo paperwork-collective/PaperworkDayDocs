@@ -131,7 +131,7 @@ Switch between scaling and fixed-size content:
 <!-- Model: { patterns: [{id: 'small', scaleContent: true, size: 40}, {id: 'large', scaleContent: false, size: 60}] } -->
 <svg width="500" height="400">
     <defs>
-        <template data-bind="{{model.patterns}}">
+        {{#each model.patterns}}
             <pattern id="pattern-{{.id}}"
                      x="0" y="0" width="{{.size}}" height="{{.size}}"
                      patternUnits="userSpaceOnUse"
@@ -147,7 +147,7 @@ Switch between scaling and fixed-size content:
                       height="{{.scaleContent ? '0.4' : .size * 0.4}}"
                       fill="#e74c3c"/>
             </pattern>
-        </template>
+        {{/each}}
     </defs>
 
     <rect x="50" y="50" width="200" height="300"
@@ -179,10 +179,10 @@ Create patterns where content adapts to filled shape size:
         </pattern>
     </defs>
 
-    <template data-bind="{{model.shapes}}">
+    {{#each model.shapes}}
         <rect x="{{.x}}" y="{{.y}}" width="{{.width}}" height="{{.height}}"
               fill="url(#responsive-pattern)" stroke="#2c3e50" stroke-width="2"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

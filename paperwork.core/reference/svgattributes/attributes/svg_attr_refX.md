@@ -168,8 +168,8 @@ Change alignment based on marker type:
 } -->
 <svg width="300" height="250">
     <defs>
-        <template data-bind="{{model.markers}}">
-            <marker id="marker-{{$index}}"
+        {{#each model.markers}}
+            <marker id="marker-{{@index}}"
                     markerWidth="{{.size}}" markerHeight="{{.size}}"
                     refX="{{model.getRefX(.)}}"
                     refY="{{.size / 2}}"
@@ -177,15 +177,15 @@ Change alignment based on marker type:
                 <polygon points="0,0 {{.size}},{{.size / 2}} 0,{{.size}}"
                          fill="{{.color}}"/>
             </marker>
-        </template>
+        {{/each}}
     </defs>
 
-    <template data-bind="{{model.markers}}">
-        <line x1="50" y1="{{50 + $index * 80}}"
-              x2="250" y2="{{50 + $index * 80}}"
+    {{#each model.markers}}
+        <line x1="50" y1="{{50 + @index * 80}}"
+              x2="250" y2="{{50 + @index * 80}}"
               stroke="#2c3e50" stroke-width="2"
-              marker-end="url(#marker-{{$index}})"/>
-    </template>
+              marker-end="url(#marker-{{@index}})"/>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

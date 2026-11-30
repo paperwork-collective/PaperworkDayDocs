@@ -123,11 +123,11 @@ The `ry` attribute supports dynamic values using data binding expressions with `
     {cx: 340, cy: 100, rx: 50, ry: 70, color: '#2ecc71'}
 ]} -->
 <svg width="440" height="200">
-    <template data-bind="{{dataItems}}">
+    {{#each dataItems}}
         <ellipse cx="{{.cx}}" cy="{{.cy}}"
                  rx="{{.rx}}" ry="{{.ry}}"
                  fill="{{.color}}" opacity="0.6"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -426,12 +426,12 @@ The `ry` attribute supports dynamic values using data binding expressions with `
     {x: 280, y: 30, ry: 22, label: 'Large'}
 ], badgeWidth: 110, badgeHeight: 44 } -->
 <svg width="410" height="100">
-    <template data-bind="{{badges}}">
+    {{#each badges}}
         <rect x="{{.x}}" y="{{.y}}"
               width="{{badgeWidth}}" height="{{badgeHeight}}"
               rx="12" ry="{{.ry}}"
               fill="#9C27B0"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

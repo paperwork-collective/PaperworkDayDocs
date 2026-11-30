@@ -256,9 +256,9 @@ Referenced elements must implement `ICloneable`:
     <defs>
         <circle id="marker" r="15" fill="red" stroke="black" stroke-width="2"/>
     </defs>
-    <template data-bind="{{model.positions}}">
+    {{#each model.positions}}
         <use href="#marker" x="{{.x}}" y="{{.y}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -274,9 +274,9 @@ Referenced elements must implement `ICloneable`:
     <defs>
         <circle id="dot" r="20"/>
     </defs>
-    <template data-bind="{{model.instances}}">
+    {{#each model.instances}}
         <use href="#dot" x="{{.x}}" y="100" fill="{{.color}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -298,10 +298,10 @@ Referenced elements must implement `ICloneable`:
             <polygon points="0,-15 4,-4 15,-4 6,2 9,13 0,7 -9,13 -6,2 -15,-4 -4,-4" fill="gold"/>
         </g>
     </defs>
-    <template data-bind="{{model.icons}}">
+    {{#each model.icons}}
         <use href="#{{.id}}" x="{{.x}}" y="100"
              transform="scale({{.scale}})"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -529,10 +529,10 @@ Referenced elements must implement `ICloneable`:
     <line x1="30" y1="180" x2="280" y2="180" stroke="black" stroke-width="2"/>
     <line x1="30" y1="30" x2="30" y2="180" stroke="black" stroke-width="2"/>
 
-    <template data-bind="{{model.points}}">
+    {{#each model.points}}
         <use href="#dataPoint" x="{{.x}}" y="{{.y}}"/>
         <text x="{{.x}}" y="{{.y - 15}}" text-anchor="middle" font-size="12">{{.value}}</text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

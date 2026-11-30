@@ -244,10 +244,10 @@ The `d` attribute supports dynamic path generation using data binding expression
     ]
 } -->
 <svg width="100" height="100">
-    <template data-bind="{{paths}}">
+    {{#each paths}}
         <path d="{{.d}}"
               fill="none" stroke="{{.color}}" stroke-width="{{.width}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

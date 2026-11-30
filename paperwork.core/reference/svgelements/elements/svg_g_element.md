@@ -205,12 +205,12 @@ SVGGroup implements `ICloneable`:
 ```html
 <!-- Model: { icons: [{x:50, icon:"check"}, {x:150, icon:"star"}] } -->
 <svg width="300pt" height="100pt">
-    <template data-bind="{{model.icons}}">
+    {{#each model.icons}}
         <g transform="translate({{.x}}, 50)">
             <circle r="20" fill="#336699"/>
             <text y="5" text-anchor="middle" fill="white">{{.icon}}</text>
         </g>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -238,13 +238,13 @@ SVGGroup implements `ICloneable`:
 ```html
 <!-- Model: { groups: [{color:"red", items:[...]}, {color:"blue", items:[...]}] } -->
 <svg width="400pt" height="200pt">
-    <template data-bind="{{model.groups}}">
-        <g fill="{{.color}}" transform="translate({{$index * 200}}, 0)">
-            <template data-bind="{{.items}}">
-                <circle cx="100" cy="{{50 + $index * 40}}" r="15"/>
-            </template>
+    {{#each model.groups}}
+        <g fill="{{.color}}" transform="translate({{@index * 200}}, 0)">
+            {{#each this.items}}
+                <circle cx="100" cy="{{50 + @index * 40}}" r="15"/>
+            {{/each}}
         </g>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -496,15 +496,15 @@ SVGGroup implements `ICloneable`:
 ```html
 <!-- Model: { data: [{label:"A", value:80, color:"#4a90e2"}, {label:"B", value:120, color:"#50c878"}] } -->
 <svg width="400pt" height="300pt">
-    <template data-bind="{{model.data}}">
-        <g transform="translate({{50 + $index * 150}}, 250)">
+    {{#each model.data}}
+        <g transform="translate({{50 + @index * 150}}, 250)">
             <rect x="0" y="{{-1 * .value}}" width="80" height="{{.value}}"
                   fill="{{.color}}" stroke="black" stroke-width="2"/>
             <text x="40" y="{{-1 * .value - 10}}" text-anchor="middle"
                   font-size="14" font-weight="bold">{{.value}}</text>
             <text x="40" y="25" text-anchor="middle" font-size="16">{{.label}}</text>
         </g>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

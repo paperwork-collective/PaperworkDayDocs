@@ -115,11 +115,11 @@ The `cx` attribute supports dynamic values using data binding expressions with `
     {cx: 280, cy: 120, r: 20, value: 80, color: '#2ecc71'}
 ]} -->
 <svg width="380" height="200">
-    <template data-bind="{{dataPoints}}">
+    {{#each dataPoints}}
         <circle cx="{{.cx}}" cy="{{.cy}}" r="{{.r}}"
                 fill="{{.color}}" fill-opacity="0.6"
                 stroke="#333" stroke-width="1"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -366,10 +366,10 @@ The `cx` attribute supports dynamic values using data binding expressions with `
     {cx: 320, cy: 140, size: 14, category: 'B'}
 ], colors: { A: '#e74c3c', B: '#3498db', C: '#2ecc71' } } -->
 <svg width="400" height="250">
-    <template data-bind="{{points}}">
+    {{#each points}}
         <circle cx="{{.cx}}" cy="{{.cy}}" r="{{.size}}"
                 fill="{{colors[.category]}}" opacity="0.7"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

@@ -567,10 +567,10 @@ Create color scales from data ranges:
 <!-- Model: { temps: [-20, 0, 20, 40], colors: ["#3498db", "#2ecc71", "#f39c12", "#e74c3c"] } -->
 <svg width="400" height="50">
     <linearGradient id="tempScale">
-        <template data-bind="{{model.temps}}">
-            <stop offset="{{($index / (model.temps.length - 1)) * 100}}%"
-                  stop-color="{{model.colors[$index]}}" />
-        </template>
+        {{#each model.temps}}
+            <stop offset="{{(@index / (model.temps.length - 1)) * 100}}%"
+                  stop-color="{{model.colors[@index]}}" />
+        {{/each}}
     </linearGradient>
     <rect width="400" height="50" fill="url(#tempScale)" />
 </svg>

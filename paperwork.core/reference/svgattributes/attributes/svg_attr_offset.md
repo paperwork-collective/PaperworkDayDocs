@@ -158,9 +158,9 @@ Create gradient stops dynamically from data:
 <svg width="400" height="100">
     <defs>
         <linearGradient id="dataStops">
-            <template data-bind="{{model.dataPoints}}">
+            {{#each model.dataPoints}}
                 <stop offset="{{.value}}%" stop-color="{{.color}}" />
-            </template>
+            {{/each}}
         </linearGradient>
     </defs>
     <rect width="400" height="100" fill="url(#dataStops)" />

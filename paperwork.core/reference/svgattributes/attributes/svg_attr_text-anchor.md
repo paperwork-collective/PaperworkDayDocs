@@ -101,11 +101,11 @@ Change alignment based on data:
 <svg width="400" height="300">
     <line x1="200" y1="50" x2="200" y2="250" stroke="#bdc3c7" stroke-width="1"/>
 
-    <template data-bind="{{model.labels}}">
+    {{#each model.labels}}
         <text x="200" y="{{.y}}" text-anchor="{{.align}}" fill="#3498db" font-size="16">
             {{.text}}
         </text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -120,13 +120,13 @@ Center labels on data points:
 ```html
 <!-- Model: { dataPoints: [{x: 100, y: 150, value: 45}, {x: 200, y: 100, value: 78}, {x: 300, y: 130, value: 62}] } -->
 <svg width="400" height="250">
-    <template data-bind="{{model.dataPoints}}">
+    {{#each model.dataPoints}}
         <!-- Data point -->
         <circle cx="{{.x}}" cy="{{.y}}" r="6" fill="#3498db"/>
         <!-- Centered label -->
         <text x="{{.x}}" y="{{.y - 15}}" text-anchor="middle"
               font-size="14" fill="#2c3e50">{{.value}}</text>
-    </template>
+    {{/each}}
 
     <!-- Baseline -->
     <line x1="50" y1="200" x2="350" y2="200" stroke="#95a5a6" stroke-width="2"/>
@@ -144,12 +144,12 @@ Align text based on position:
 ```html
 <!-- Model: { items: [{x: 50, y: 100, label: 'Left Edge', position: 'start'}, {x: 200, y: 100, label: 'Center', position: 'middle'}, {x: 350, y: 100, label: 'Right Edge', position: 'end'}] } -->
 <svg width="400" height="200">
-    <template data-bind="{{model.items}}">
+    {{#each model.items}}
         <circle cx="{{.x}}" cy="{{.y}}" r="4" fill="#e74c3c"/>
         <text x="{{.x}}" y="{{.y + 25}}"
               text-anchor="{{.position}}"
               font-size="12" fill="#2c3e50">{{.label}}</text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -164,12 +164,12 @@ Adjust alignment for different screen positions:
 ```html
 <!-- Model: { labels: [{text: 'Start', x: 50, isLeftEdge: true}, {text: 'Middle', x: 200, isLeftEdge: false}, {text: 'End', x: 350, isLeftEdge: false}] } -->
 <svg width="400" height="150">
-    <template data-bind="{{model.labels}}">
+    {{#each model.labels}}
         <text x="{{.x}}" y="75"
               text-anchor="{{.isLeftEdge ? 'start' : (.x > 250 ? 'end' : 'middle')}}"
               font-size="14" fill="#3498db">{{.text}}</text>
         <circle cx="{{.x}}" cy="75" r="3" fill="#e74c3c"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -190,11 +190,11 @@ Create aligned text columns:
     <text x="400" y="30" text-anchor="end" font-weight="bold" fill="#2c3e50">Price</text>
 
     <!-- Data rows -->
-    <template data-bind="{{model.rows}}">
-        <text x="50" y="{{$index * 40 + 70}}" text-anchor="start" fill="#34495e">{{.name}}</text>
-        <text x="250" y="{{$index * 40 + 70}}" text-anchor="middle" fill="#34495e">{{.quantity}}</text>
-        <text x="400" y="{{$index * 40 + 70}}" text-anchor="end" fill="#34495e">${{.price}}</text>
-    </template>
+    {{#each model.rows}}
+        <text x="50" y="{{@index * 40 + 70}}" text-anchor="start" fill="#34495e">{{.name}}</text>
+        <text x="250" y="{{@index * 40 + 70}}" text-anchor="middle" fill="#34495e">{{.quantity}}</text>
+        <text x="400" y="{{@index * 40 + 70}}" text-anchor="end" fill="#34495e">${{.price}}</text>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

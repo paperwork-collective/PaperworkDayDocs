@@ -187,10 +187,10 @@ The `<path>` element supports dynamic path data using data binding expressions w
     {d: 'M 10,60 C 40,90 60,90 90,60', color: '#3498db'}
 ]} -->
 <svg width="100" height="100">
-    <template data-bind="{{paths}}">
+    {{#each paths}}
         <path d="{{.d}}"
               fill="none" stroke="{{.color}}" stroke-width="2"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

@@ -189,10 +189,10 @@ Use userSpaceOnUse for consistent gradient across shapes:
         </linearGradient>
     </defs>
 
-    <template data-bind="{{model.shapes}}">
+    {{#each model.shapes}}
         <rect x="{{.x}}" y="{{.y}}" width="{{.size}}" height="{{.size}}"
               fill="url(#sharedGrad)" />
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

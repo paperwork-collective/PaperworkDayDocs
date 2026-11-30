@@ -135,10 +135,10 @@ The `<polyline>` element supports dynamic attribute values using data binding ex
     {points: '20,90 60,75 100,85 140,70', color: '#3498db'}
 ]} -->
 <svg width="160" height="120">
-    <template data-bind="{{series}}">
+    {{#each series}}
         <polyline points="{{.points}}"
                   fill="none" stroke="{{.color}}" stroke-width="2"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -437,10 +437,10 @@ At least 2 points are required for a visible polyline. A single point produces n
     {name: 'Series C', data: [25,30,40,45,48], color: '#2ecc71'}
 ]} -->
 <svg width="300" height="150">
-    <template data-bind="{{datasets}}">
+    {{#each datasets}}
         <polyline points="{{data.map().join(' ')}}"
                   fill="none" stroke="{{.color}}" stroke-width="2"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

@@ -160,11 +160,11 @@ Show markers based on conditions:
         </marker>
     </defs>
 
-    <template data-bind="{{model.paths}}">
+    {{#each model.paths}}
         <polyline points="{{.points}}"
                   fill="none" stroke="#2c3e50" stroke-width="2"
                   marker-mid="{{.showNodes ? 'url(#node-mid)' : 'none'}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

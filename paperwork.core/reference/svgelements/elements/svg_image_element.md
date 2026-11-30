@@ -212,13 +212,13 @@ The `<image>` element supports dynamic source URLs, positioning, and sizing thro
 ```html
 <!-- Generate multiple images from data -->
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="400">
-    <template data-bind="{{model.icons}}">
+    {{#each model.icons}}
         <image href="{{.iconUrl}}"
-               x="{{$index * 100 + 20}}"
+               x="{{@index * 100 + 20}}"
                y="50"
                width="80"
                height="80"/>
-    </template>
+    {{/each}}
 </svg>
 
 <!-- Grid layout of images -->
@@ -435,13 +435,13 @@ Grid of product images:
 ```html
 <!-- Model: { products: [{image: "prod1.jpg"}, {image: "prod2.jpg"}, ...] } -->
 <svg xmlns="http://www.w3.org/2000/svg" width="450" height="300">
-    <template data-bind="{{model.products}}">
+    {{#each model.products}}
         <image href="./images/{{.image}}"
-               x="{{($index % 3) * 150 + 10}}"
-               y="{{Math.floor($index / 3) * 150 + 10}}"
+               x="{{(@index % 3) * 150 + 10}}"
+               y="{{Math.floor(@index / 3) * 150 + 10}}"
                width="130"
                height="130"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -460,14 +460,14 @@ Data points with icon markers:
     <rect width="500" height="300" fill="#f9f9f9"/>
 
     <!-- Data point icons -->
-    <template data-bind="{{model.dataPoints}}">
+    {{#each model.dataPoints}}
         <circle cx="{{.x}}" cy="{{.y}}" r="8" fill="#336699"/>
         <image href="./icons/{{.icon}}"
                x="{{.x - 12}}"
                y="{{.y - 30}}"
                width="24"
                height="24"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -526,14 +526,14 @@ Horizontal row of partner logos:
         Our Partners
     </text>
 
-    <template data-bind="{{model.partners}}">
+    {{#each model.partners}}
         <image href="./logos/{{.logo}}"
-               x="{{$index * 150 + 50}}"
+               x="{{@index * 150 + 50}}"
                y="50"
                width="100"
                height="60"
                preserveAspectRatio="xMidYMid meet"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -615,9 +615,9 @@ Category selection with icons:
 ```html
 <!-- Model: { categories: [{name: "Home", icon: "home.png", selected: true}, ...] } -->
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="100">
-    <template data-bind="{{model.categories}}">
+    {{#each model.categories}}
         <g>
-            <rect x="{{$index * 100 + 10}}"
+            <rect x="{{@index * 100 + 10}}"
                   y="20"
                   width="80"
                   height="80"
@@ -626,12 +626,12 @@ Category selection with icons:
                   opacity="{{.selected ? 0.2 : 1}}"/>
 
             <image href="./icons/{{.icon}}"
-                   x="{{$index * 100 + 30}}"
+                   x="{{@index * 100 + 30}}"
                    y="35"
                    width="40"
                    height="40"/>
 
-            <text x="{{$index * 100 + 50}}"
+            <text x="{{@index * 100 + 50}}"
                   y="85"
                   text-anchor="middle"
                   font-size="11"
@@ -639,7 +639,7 @@ Category selection with icons:
                 {{.name}}
             </text>
         </g>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -681,24 +681,24 @@ Gallery layout with captions:
 ```html
 <!-- Model: { gallery: [{image: "img1.jpg", caption: "Sunset"}, ...] } -->
 <svg xmlns="http://www.w3.org/2000/svg" width="650" height="450">
-    <template data-bind="{{model.gallery}}">
+    {{#each model.gallery}}
         <g>
             <image href="./gallery/{{.image}}"
-                   x="{{($index % 3) * 210 + 10}}"
-                   y="{{Math.floor($index / 3) * 220 + 10}}"
+                   x="{{(@index % 3) * 210 + 10}}"
+                   y="{{Math.floor(@index / 3) * 220 + 10}}"
                    width="190"
                    height="170"
                    preserveAspectRatio="xMidYMid slice"/>
 
-            <text x="{{($index % 3) * 210 + 105}}"
-                  y="{{Math.floor($index / 3) * 220 + 195}}"
+            <text x="{{(@index % 3) * 210 + 105}}"
+                  y="{{Math.floor(@index / 3) * 220 + 195}}"
                   text-anchor="middle"
                   font-size="12"
                   fill="#333">
                 {{.caption}}
             </text>
         </g>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

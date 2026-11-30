@@ -118,11 +118,11 @@ The `r` attribute supports dynamic values using data binding expressions with `{
     {cx: 280, cy: 120, value: 35, color: '#2ecc71'}
 ], scale: 0.5 } -->
 <svg width="380" height="200">
-    <template data-bind="{{bubbles}}">
+    {{#each bubbles}}
         <circle cx="{{.cx}}" cy="{{.cy}}" r="{{.value * scale}}"
                 fill="{{.color}}" fill-opacity="0.6"
                 stroke="#333" stroke-width="1"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -355,11 +355,11 @@ The `r` attribute supports dynamic values using data binding expressions with `{
     {cx: 380, cy: 150, value: 80, label: 'D'}
 ], maxRadius: 50 } -->
 <svg width="460" height="300">
-    <template data-bind="{{dataPoints}}">
+    {{#each dataPoints}}
         <circle cx="{{.cx}}" cy="{{.cy}}"
                 r="{{(.value / 100) * maxRadius}}"
                 fill="#2196F3" opacity="0.6"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

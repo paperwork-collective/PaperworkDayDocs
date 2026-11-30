@@ -162,8 +162,8 @@ Scale both dimensions together:
 } -->
 <svg width="250" height="250">
     <defs>
-        <template data-bind="{{model.markers}}">
-            <marker id="marker-{{$index}}"
+        {{#each model.markers}}
+            <marker id="marker-{{@index}}"
                     markerWidth="{{.width}}"
                     markerHeight="{{.height}}"
                     refX="{{.width / 2}}"
@@ -171,15 +171,15 @@ Scale both dimensions together:
                 <rect width="{{.width}}" height="{{.height}}"
                       fill="{{.color}}" rx="1"/>
             </marker>
-        </template>
+        {{/each}}
     </defs>
 
-    <template data-bind="{{model.markers}}">
-        <line x1="50" y1="{{50 + $index * 80}}"
-              x2="200" y2="{{50 + $index * 80}}"
+    {{#each model.markers}}
+        <line x1="50" y1="{{50 + @index * 80}}"
+              x2="200" y2="{{50 + @index * 80}}"
               stroke="#2c3e50" stroke-width="2"
-              marker-end="url(#marker-{{$index}})"/>
-    </template>
+              marker-end="url(#marker-{{@index}})"/>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

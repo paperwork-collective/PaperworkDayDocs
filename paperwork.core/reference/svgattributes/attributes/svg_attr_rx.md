@@ -123,11 +123,11 @@ The `rx` attribute supports dynamic values using data binding expressions with `
     {cx: 340, cy: 100, rx: 50, ry: 30, color: '#2ecc71'}
 ]} -->
 <svg width="420" height="200">
-    <template data-bind="{{dataPoints}}">
+    {{#each dataPoints}}
         <ellipse cx="{{.cx}}" cy="{{.cy}}"
                  rx="{{.rx}}" ry="{{.ry}}"
                  fill="{{.color}}" opacity="0.6"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -411,12 +411,12 @@ The `rx` attribute supports dynamic values using data binding expressions with `
     {x: 260, label: 'Large', rx: 16}
 ], buttonWidth: 100, buttonHeight: 40 } -->
 <svg width="380" height="80">
-    <template data-bind="{{buttons}}">
+    {{#each buttons}}
         <rect x="{{.x}}" y="20"
               width="{{buttonWidth}}" height="{{buttonHeight}}"
               rx="{{.rx}}" ry="{{.rx}}"
               fill="#2196F3"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

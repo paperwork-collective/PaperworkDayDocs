@@ -217,12 +217,12 @@ The `preserveAspectRatio` attribute supports data binding for dynamic aspect rat
 {% raw %}
 ```html
 <!-- Model: { images: [{url:"photo.jpg", fit:"meet"}, {url:"banner.jpg", fit:"slice"}] } -->
-<template data-bind="{{model.images}}">
+{{#each model.images}}
     <svg width="300pt" height="200pt" viewBox="0 0 400 300"
          preserveAspectRatio="xMidYMid {{.fit}}">
         <image href="{{.url}}" width="400" height="300"/>
     </svg>
-</template>
+{{/each}}
 ```
 {% endraw %}
 

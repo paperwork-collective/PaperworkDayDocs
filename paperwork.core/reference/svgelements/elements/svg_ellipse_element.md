@@ -131,11 +131,11 @@ The `<ellipse>` element supports dynamic attribute values using data binding exp
     {cx: 250, cy: 50, rx: 45, ry: 28, color: '#2ecc71'}
 ]} -->
 <svg width="300" height="100">
-    <template data-bind="{{bubbles}}">
+    {{#each bubbles}}
         <ellipse cx="{{.cx}}" cy="{{.cy}}"
                  rx="{{.rx}}" ry="{{.ry}}"
                  fill="{{.color}}" fill-opacity="0.6"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -413,11 +413,11 @@ The stroke is drawn centered on the ellipse's outline, extending both inward and
     {cx: 220, size: 0.5, color: '#2ecc71'}
 ]} -->
 <svg width="280" height="100">
-    <template data-bind="{{sizes}}">
+    {{#each sizes}}
         <ellipse cx="{{.cx}}" cy="50"
                  rx="{{50 * .size}}" ry="{{35 * .size}}"
                  fill="{{.color}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

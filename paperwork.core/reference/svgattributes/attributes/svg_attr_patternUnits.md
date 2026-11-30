@@ -165,7 +165,7 @@ Create reusable patterns with different coordinate systems:
 } -->
 <svg width="500" height="400">
     <defs>
-        <template data-bind="{{model.backgrounds}}">
+        {{#each model.backgrounds}}
             <pattern id="{{.id}}"
                      x="0" y="0"
                      width="{{.size}}"
@@ -173,7 +173,7 @@ Create reusable patterns with different coordinate systems:
                      patternUnits="{{.type === 'relative' ? 'objectBoundingBox' : 'userSpaceOnUse'}}">
                 <!-- Pattern content varies by type -->
             </pattern>
-        </template>
+        {{/each}}
 
         <pattern id="dots" x="0" y="0" width="0.1" height="0.1"
                  patternUnits="objectBoundingBox">

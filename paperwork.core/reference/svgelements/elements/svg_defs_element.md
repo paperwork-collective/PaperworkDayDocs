@@ -187,9 +187,9 @@ Organize definitions logically:
 <svg width="300pt" height="200pt">
     <defs>
         <linearGradient id="dynamicGrad">
-            <template data-bind="{{model.gradientColors}}">
+            {{#each model.gradientColors}}
                 <stop offset="{{.offset}}" stop-color="{{.color}}"/>
-            </template>
+            {{/each}}
         </linearGradient>
     </defs>
     <rect width="300" height="200" fill="url(#dynamicGrad)"/>
@@ -226,13 +226,13 @@ Organize definitions logically:
 <!-- Model: { icons: [{id:"check", path:"M-6,0 L-2,5 L8,-8"}, {id:"x", path:"M-5,-5 L5,5 M-5,5 L5,-5"}] } -->
 <svg width="300pt" height="100pt">
     <defs>
-        <template data-bind="{{model.icons}}">
+        {{#each model.icons}}
             <g id="icon-{{.id}}">
                 <circle r="15" fill="#336699"/>
                 <path d="{{.path}}" stroke="white" stroke-width="2"
                       fill="none" stroke-linecap="round"/>
             </g>
-        </template>
+        {{/each}}
     </defs>
     <use href="#icon-check" x="75" y="50"/>
     <use href="#icon-x" x="225" y="50"/>
@@ -576,13 +576,13 @@ Organize definitions logically:
 <!-- Model: { badges: [{id:"new", color:"#ff4444", text:"NEW"}, {id:"sale", color:"#50c878", text:"SALE"}] } -->
 <svg width="400pt" height="200pt">
     <defs>
-        <template data-bind="{{model.badges}}">
+        {{#each model.badges}}
             <g id="badge-{{.id}}">
                 <rect width="60" height="30" rx="5" fill="{{.color}}"/>
                 <text x="30" y="20" text-anchor="middle" fill="white"
                       font-size="12" font-weight="bold">{{.text}}</text>
             </g>
-        </template>
+        {{/each}}
     </defs>
 
     <rect x="50" y="50" width="100" height="100" fill="#f0f0f0"/>

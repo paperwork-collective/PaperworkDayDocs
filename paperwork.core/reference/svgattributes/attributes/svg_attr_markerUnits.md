@@ -137,15 +137,15 @@ Switch between proportional and fixed sizing:
         </marker>
     </defs>
 
-    <template data-bind="{{model.lines}}">
-        <line x1="50" y1="{{$index * 100 + 100}}"
-              x2="350" y2="{{$index * 100 + 100}}"
+    {{#each model.lines}}
+        <line x1="50" y1="{{@index * 100 + 100}}"
+              x2="350" y2="{{@index * 100 + 100}}"
               stroke="#34495e" stroke-width="{{.width}}"
               marker-end="{{.adaptive ? 'url(#adaptive-marker)' : 'url(#fixed-marker)'}}"/>
-        <text x="370" y="{{$index * 100 + 105}}" font-size="12">
+        <text x="370" y="{{@index * 100 + 105}}" font-size="12">
             {{.adaptive ? 'Adaptive' : 'Fixed'}} (stroke: {{.width}}px)
         </text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -167,12 +167,12 @@ Use userSpaceOnUse for consistent marker sizes across varying line widths:
         </marker>
     </defs>
 
-    <template data-bind="{{model.dataPoints}}">
+    {{#each model.dataPoints}}
         <!-- Lines with varying widths but consistent marker size -->
         <line x1="{{.x}}" y1="200" x2="{{.x}}" y2="{{.y}}"
               stroke="#95a5a6" stroke-width="{{.weight}}"
               marker-end="url(#dataPoint)"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -194,13 +194,13 @@ Create arrows that scale proportionally with line thickness:
         </marker>
     </defs>
 
-    <template data-bind="{{model.connections}}">
-        <line x1="100" y1="{{$index * 100 + 100}}"
-              x2="400" y2="{{$index * 100 + 100}}"
+    {{#each model.connections}}
+        <line x1="100" y1="{{@index * 100 + 100}}"
+              x2="400" y2="{{@index * 100 + 100}}"
               stroke="#34495e" stroke-width="{{.thickness}}"
               marker-end="url(#responsive-arrow)"/>
-        <text x="50" y="{{$index * 100 + 105}}" font-size="12">{{.label}}</text>
-    </template>
+        <text x="50" y="{{@index * 100 + 105}}" font-size="12">{{.label}}</text>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

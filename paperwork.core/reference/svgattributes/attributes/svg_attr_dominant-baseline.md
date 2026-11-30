@@ -109,11 +109,11 @@ Change vertical alignment based on data:
 <svg width="400" height="200">
     <line x1="50" y1="100" x2="350" y2="100" stroke="#bdc3c7" stroke-width="1"/>
 
-    <template data-bind="{{model.labels}}">
+    {{#each model.labels}}
         <circle cx="{{.x}}" cy="100" r="3" fill="#e74c3c"/>
         <text x="{{.x}}" y="100" dominant-baseline="{{.align}}"
               text-anchor="middle" font-size="14" fill="#3498db">{{.text}}</text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -128,12 +128,12 @@ Center text perfectly in buttons:
 ```html
 <!-- Model: { buttons: [{label: 'Save', x: 80, y: 75, color: '#3498db'}, {label: 'Cancel', x: 220, y: 75, color: '#e74c3c'}] } -->
 <svg width="400" height="150">
-    <template data-bind="{{model.buttons}}">
+    {{#each model.buttons}}
         <rect x="{{.x - 60}}" y="{{.y - 25}}" width="120" height="50" rx="8" fill="{{.color}}"/>
         <text x="{{.x}}" y="{{.y}}"
               text-anchor="middle" dominant-baseline="middle"
               fill="white" font-size="16" font-weight="bold">{{.label}}</text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -148,12 +148,12 @@ Create badges with perfectly centered numbers:
 ```html
 <!-- Model: { badges: [{count: 5, x: 80, y: 80}, {count: 23, x: 200, y: 80}, {count: 147, x: 320, y: 80}] } -->
 <svg width="400" height="160">
-    <template data-bind="{{model.badges}}">
+    {{#each model.badges}}
         <circle cx="{{.x}}" cy="{{.y}}" r="40" fill="#e74c3c"/>
         <text x="{{.x}}" y="{{.y}}"
               text-anchor="middle" dominant-baseline="middle"
               fill="white" font-size="24" font-weight="bold">{{.count}}</text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -168,14 +168,14 @@ Align multi-line text blocks:
 ```html
 <!-- Model: { items: [{title: 'Item 1', desc: 'Description', y: 60}, {title: 'Item 2', desc: 'Description', y: 140}] } -->
 <svg width="400" height="200">
-    <template data-bind="{{model.items}}">
+    {{#each model.items}}
         <text x="50" y="{{.y}}" dominant-baseline="hanging" font-size="16" font-weight="bold" fill="#2c3e50">
             {{.title}}
         </text>
         <text x="50" y="{{.y + 25}}" dominant-baseline="hanging" font-size="12" fill="#7f8c8d">
             {{.desc}}
         </text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -190,13 +190,13 @@ Use different alignment based on position:
 ```html
 <!-- Model: { markers: [{label: 'Top', x: 100, y: 50, position: 'top'}, {label: 'Center', x: 200, y: 150, position: 'center'}, {label: 'Bottom', x: 300, y: 250, position: 'bottom'}] } -->
 <svg width="400" height="300">
-    <template data-bind="{{model.markers}}">
+    {{#each model.markers}}
         <circle cx="{{.x}}" cy="{{.y}}" r="5" fill="#e74c3c"/>
         <text x="{{.x}}" y="{{.y}}"
               text-anchor="middle"
               dominant-baseline="{{.position === 'top' ? 'text-bottom' : (.position === 'center' ? 'middle' : 'hanging')}}"
               font-size="12" fill="#2c3e50">{{.label}}</text>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

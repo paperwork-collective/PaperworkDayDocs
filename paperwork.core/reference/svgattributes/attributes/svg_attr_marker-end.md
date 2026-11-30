@@ -163,12 +163,12 @@ Show markers based on status:
         </marker>
     </defs>
 
-    <template data-bind="{{model.flows}}">
+    {{#each model.flows}}
         <line x1="{{.from.x}}" y1="{{.from.y}}"
               x2="{{.to.x}}" y2="{{.to.y}}"
               stroke="{{.active ? '#2ecc71' : '#95a5a6'}}" stroke-width="2"
               marker-end="{{.active ? 'url(#active-arrow)' : 'url(#inactive-arrow)'}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

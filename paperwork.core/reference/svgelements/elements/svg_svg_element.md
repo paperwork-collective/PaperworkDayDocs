@@ -205,9 +205,9 @@ SVG content can be generated dynamically using data binding:
 ```html
 <!-- Model: { items: [{x:50, y:50, r:20, color:"red"}, {x:150, y:50, r:30, color:"blue"}] } -->
 <svg width="300pt" height="150pt" viewBox="0 0 300 150">
-    <template data-bind="{{model.items}}">
+    {{#each model.items}}
         <circle cx="{{.x}}" cy="{{.y}}" r="{{.r}}" fill="{{.color}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -220,10 +220,10 @@ SVG content can be generated dynamically using data binding:
 ```html
 <!-- Model: { chartData: { width: 400, height: 200, bars: [...] } } -->
 <svg width="{{model.chartData.width}}pt" height="{{model.chartData.height}}pt">
-    <template data-bind="{{model.chartData.bars}}">
+    {{#each model.chartData.bars}}
         <rect x="{{.x}}" y="{{.y}}" width="{{.width}}" height="{{.height}}"
               fill="{{.color}}" opacity="{{.opacity}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -383,8 +383,8 @@ SVG content can be generated dynamically using data binding:
     <text x="200" y="30" text-anchor="middle" font-size="20" font-weight="bold">
         Quarterly Results
     </text>
-    <template data-bind="{{model.chartData}}">
-        <g transform="translate({{50 + $index * 100}}, 200)">
+    {{#each model.chartData}}
+        <g transform="translate({{50 + @index * 100}}, 200)">
             <rect x="0" y="{{-1 * .value}}" width="60" height="{{.value}}"
                   fill="{{.color}}" stroke="black" stroke-width="1"/>
             <text x="30" y="20" text-anchor="middle" font-size="12">{{.label}}</text>
@@ -392,7 +392,7 @@ SVG content can be generated dynamically using data binding:
                 {{.value}}
             </text>
         </g>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -517,7 +517,7 @@ SVG content can be generated dynamically using data binding:
 <svg width="500pt" height="150pt" viewBox="0 0 500 150">
     <line x1="50" y1="75" x2="450" y2="75"
           stroke="#336699" stroke-width="4"/>
-    <template data-bind="{{model.events}}">
+    {{#each model.events}}
         <g>
             <circle cx="{{.x}}" cy="75" r="8" fill="#336699" stroke="white" stroke-width="2"/>
             <text x="{{.x}}" y="55" text-anchor="middle" font-size="12" font-weight="bold">
@@ -527,7 +527,7 @@ SVG content can be generated dynamically using data binding:
                 {{.title}}
             </text>
         </g>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

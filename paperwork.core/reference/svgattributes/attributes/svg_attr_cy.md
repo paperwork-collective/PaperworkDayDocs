@@ -116,10 +116,10 @@ The `cy` attribute supports dynamic values using data binding expressions with `
     {x: 260, cy: 80, r: 20, value: 95}
 ]} -->
 <svg width="350" height="250">
-    <template data-bind="{{dataPoints}}">
+    {{#each dataPoints}}
         <circle cx="{{.x}}" cy="{{.cy}}" r="{{.r}}"
                 fill="#2196F3" opacity="0.7"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -421,10 +421,10 @@ The `cy` attribute supports dynamic values using data binding expressions with `
     {cx: 300, cy: 220, size: 8, label: 'Low'}
 ], color: '#2196F3' } -->
 <svg width="400" height="280">
-    <template data-bind="{{markers}}">
+    {{#each markers}}
         <circle cx="{{.cx}}" cy="{{.cy}}" r="{{.size}}"
                 fill="{{color}}" opacity="0.7"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

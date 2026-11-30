@@ -127,11 +127,11 @@ The `<circle>` element supports dynamic attribute values using data binding expr
     {cx: 180, cy: 45, r: 25, color: '#2ecc71'}
 ]} -->
 <svg width="220" height="120">
-    <template data-bind="{{bubbles}}">
+    {{#each bubbles}}
         <circle cx="{{.cx}}" cy="{{.cy}}" r="{{.r}}"
                 fill="{{.color}}" fill-opacity="0.7"
                 stroke="#333" stroke-width="1"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -381,10 +381,10 @@ When applying `scale()` transforms to circles, non-uniform scaling (different x 
     {x: 120, y: 30, r: 7}
 ]} -->
 <svg width="150" height="100">
-    <template data-bind="{{points}}">
+    {{#each points}}
         <circle cx="{{.x}}" cy="{{.y}}" r="{{.r}}"
                 fill="#2196F3" opacity="0.7"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -401,10 +401,10 @@ When applying `scale()` transforms to circles, non-uniform scaling (different x 
     {id: 3, online: false}
 ]} -->
 <svg width="100" height="30">
-    <template data-bind="{{servers}}">
+    {{#each servers}}
         <circle cx="{{.id * 30}}" cy="15" r="8"
                 fill="{{.online ? '#4CAF50' : '#f44336'}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

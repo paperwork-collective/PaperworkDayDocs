@@ -127,16 +127,16 @@ Set marker angles from data for directional indicators:
 <!-- Model: { arrows: [{angle: 0, label: 'East'}, {angle: 90, label: 'South'}, {angle: 180, label: 'West'}, {angle: 270, label: 'North'}] } -->
 <svg width="400" height="400">
     <defs>
-        <template data-bind="{{model.arrows}}">
+        {{#each model.arrows}}
             <marker id="arrow-{{.angle}}" markerWidth="12" markerHeight="12"
                     refX="6" refY="6" orient="{{.angle}}">
                 <path d="M 6,2 L 10,6 L 6,10 L 6,2" fill="#e74c3c"/>
             </marker>
-        </template>
+        {{/each}}
     </defs>
 
     <g transform="translate(200, 200)">
-        <template data-bind="{{model.arrows}}">
+        {{#each model.arrows}}
             <line x1="0" y1="0" x2="80" y2="0"
                   stroke="#95a5a6" stroke-width="2"
                   marker-end="url(#arrow-{{.angle}})"
@@ -144,7 +144,7 @@ Set marker angles from data for directional indicators:
             <text x="{{.angle === 0 ? 100 : (.angle === 180 ? -100 : 0)}}"
                   y="{{.angle === 90 ? 110 : (.angle === 270 ? -90 : 0)}}"
                   text-anchor="middle" font-size="12">{{.label}}</text>
-        </template>
+        {{/each}}
     </g>
 </svg>
 ```
@@ -171,13 +171,13 @@ Use reversed orientation for bidirectional flows:
         </marker>
     </defs>
 
-    <template data-bind="{{model.connections}}">
+    {{#each model.connections}}
         <line x1="{{.start.x}}" y1="{{.start.y}}"
               x2="{{.end.x}}" y2="{{.end.y}}"
               stroke="#2c3e50" stroke-width="2"
               marker-start="{{.bidirectional ? 'url(#arrow-reverse)' : 'none'}}"
               marker-end="url(#arrow-auto)"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}

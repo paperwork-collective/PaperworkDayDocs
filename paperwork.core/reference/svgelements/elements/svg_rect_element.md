@@ -133,11 +133,11 @@ The `<rect>` element supports dynamic attribute values using data binding expres
     {x: 70, height: 60, color: '#0000ff'}
 ]} -->
 <svg width="120" height="150">
-    <template data-bind="{{bars}}">
+    {{#each bars}}
         <rect x="{{.x}}" y="{{150 - .height}}"
               width="20" height="{{.height}}"
               fill="{{.color}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -419,10 +419,10 @@ Transforms are applied in the order specified and can be combined:
 ```html
 <!-- Model: { cells: [{x:0, even:true}, {x:100, even:false}, {x:200, even:true}] } -->
 <svg width="300" height="40">
-    <template data-bind="{{cells}}">
+    {{#each cells}}
         <rect x="{{.x}}" y="0" width="100" height="40"
               fill="{{.even ? '#f5f5f5' : '#fff'}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
@@ -439,10 +439,10 @@ Transforms are applied in the order specified and can be combined:
     {x:170, status:'success', color:'#4caf50'}
 ]} -->
 <svg width="250" height="40">
-    <template data-bind="{{items}}">
+    {{#each items}}
         <rect x="{{.x}}" y="10" width="70" height="25" rx="5"
               fill="{{.color}}"/>
-    </template>
+    {{/each}}
 </svg>
 ```
 {% endraw %}
