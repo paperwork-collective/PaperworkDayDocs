@@ -91,12 +91,12 @@ The `spreadMethod` attribute can be dynamically controlled through data binding,
 <body>
     <svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
         <defs>
-            <template data-bind="{{pattern}}">
+            {{#with pattern}}
                 <linearGradient id="dynamicGrad" x1="20%" y1="0%" x2="80%" y2="0%" spreadMethod="{{spreadType}}">
                     <stop offset="0%" stop-color="{{color1}}"/>
                     <stop offset="100%" stop-color="{{color2}}"/>
                 </linearGradient>
-            </template>
+            {{/with}}
         </defs>
         <rect fill="url(#dynamicGrad)" width="400" height="300"/>
     </svg>
@@ -137,7 +137,7 @@ The `spreadMethod` attribute can be dynamically controlled through data binding,
 ```html
 <body>
     <svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{radialEffect}}">
+        {{#with radialEffect}}
             <defs>
                 <radialGradient id="radialPattern" cx="50%" cy="50%" r="{{radius}}%" spreadMethod="{{method}}">
                     <stop offset="0%" stop-color="{{centerColor}}"/>
@@ -145,7 +145,7 @@ The `spreadMethod` attribute can be dynamically controlled through data binding,
                 </radialGradient>
             </defs>
             <rect fill="url(#radialPattern)" width="400" height="400"/>
-        </template>
+        {{/with}}
     </svg>
 </body>
 ```

@@ -110,12 +110,12 @@ The `stop-color` property can be dynamically controlled through data binding, en
 <body>
     <svg width="400" height="150" xmlns="http://www.w3.org/2000/svg">
         <defs>
-            <template data-bind="{{status}}">
+            {{#with status}}
                 <linearGradient id="statusGrad" x1="0%" y1="0%" x2="100%" y2="0%">
                     <stop offset="0%" stop-color="{{startColor}}"/>
                     <stop offset="100%" stop-color="{{endColor}}"/>
                 </linearGradient>
-            </template>
+            {{/with}}
         </defs>
         <rect class="status-bar" width="400" height="150"/>
     </svg>
@@ -159,12 +159,12 @@ The `stop-color` property can be dynamically controlled through data binding, en
 <body>
     <svg width="400" height="100" xmlns="http://www.w3.org/2000/svg">
         <defs>
-            <template data-bind="{{metric}}">
+            {{#with metric}}
                 <linearGradient id="metricGrad" x1="0%" y1="0%" x2="100%" y2="0%">
                     <stop offset="0%" stop-color="{{if(value &lt; 30, '#ef4444', if(value &lt; 70, '#f59e0b', '#10b981'))}}"/>
                     <stop offset="100%" stop-color="{{if(value &lt; 30, '#dc2626', if(value &lt; 70, '#d97706', '#059669'))}}"/>
                 </linearGradient>
-            </template>
+            {{/with}}
         </defs>
         <rect class="metric-bar" x="25" y="25" width="350" height="50" rx="25"/>
     </svg>

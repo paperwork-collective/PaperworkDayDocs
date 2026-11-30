@@ -124,7 +124,7 @@ The gradient position attributes (`x1`, `y1`, `x2`, `y2`) can be dynamically con
 ```html
 <body>
     <svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{visualization}}">
+        {{#with visualization}}
             <defs>
                 <linearGradient id="angleGrad"
                                 x1="{{gradientStartX}}%" y1="{{gradientStartY}}%"
@@ -135,7 +135,7 @@ The gradient position attributes (`x1`, `y1`, `x2`, `y2`) can be dynamically con
                 </linearGradient>
             </defs>
             <rect fill="url(#angleGrad)" width="600" height="400"/>
-        </template>
+        {{/with}}
     </svg>
 </body>
 ```

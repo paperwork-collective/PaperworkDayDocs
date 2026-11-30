@@ -12,15 +12,10 @@ has_toc: false
 # stop-opacity : SVG Gradient Stop Transparency Property
 {: .no_toc }
 
-The `stop-opacity` property specifies the opacity (transparency) value at a gradient stop within SVG gradient definitions. This property enables creating gradients that fade to transparent, allowing backgrounds and underlying elements to show through.
+The `stop-opacity` property sets the transparency of a gradient stop in a browser.
 
 {: .important }
-{% raw %}**Known issue:** a bound `stop-color` draws as black, a bound `x1`, `y1`, `x2` or `y2` on a gradient is ignored, and a gradient defined inside a loop does not draw. Examples on this page that do any of these do not yet render as shown. Use literal gradient values, define each gradient once outside the loop, and choose between them with the shape's fill: `fill="{{if(active, 'url(#hot)', 'url(#cold)')}}"`.{% endraw %}
-
----
-
-{: .note }
-> In Scryber.Core 9.9.1 this property is recognised but not applied. Use `stop-color` for the colour at a stop, and `opacity` or `fill-opacity` on the shape for transparency.
+**Not supported.** The value is accepted but has no effect: every stop is drawn fully opaque. To fade a gradient out, fade the `stop-color` to the background colour instead, for example from red to white on a white page. For a see-through shape, use `opacity` or `fill-opacity` on the shape. The examples on this page do not render as shown.
 
 ---
 
@@ -105,12 +100,12 @@ The `stop-opacity` property can be dynamically controlled through data binding, 
     <svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
         <rect fill="#3b82f6" width="400" height="300"/>
         <defs>
-            <template data-bind="{{overlay}}">
+            {{#with overlay}}
                 <linearGradient id="fadeOverlay" x1="0%" y1="0%" x2="100%" y2="0%">
                     <stop offset="0%" stop-color="black" stop-opacity="{{startOpacity}}"/>
                     <stop offset="100%" stop-color="black" stop-opacity="{{endOpacity}}"/>
                 </linearGradient>
-            </template>
+            {{/with}}
         </defs>
         <rect class="overlay" width="400" height="300"/>
     </svg>
@@ -131,13 +126,13 @@ The `stop-opacity` property can be dynamically controlled through data binding, 
     <svg width="500" height="400" xmlns="http://www.w3.org/2000/svg">
         <rect fill="white" width="500" height="400"/>
         <defs>
-            <template data-bind="{{vignette}}">
+            {{#with vignette}}
                 <radialGradient id="vignetteGrad" cx="50%" cy="50%">
                     <stop offset="0%" stop-color="black" stop-opacity="0"/>
                     <stop offset="{{innerRadius}}%" stop-color="black" stop-opacity="0"/>
                     <stop offset="100%" stop-color="black" stop-opacity="{{intensity}}"/>
                 </radialGradient>
-            </template>
+            {{/with}}
         </defs>
         <rect class="vignette" width="500" height="400"/>
     </svg>
