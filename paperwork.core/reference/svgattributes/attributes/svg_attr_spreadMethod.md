@@ -14,6 +14,9 @@ has_toc: false
 
 The `spreadMethod` attribute defines how a gradient behaves beyond its defined start and end points (0% to 100%). It controls whether the gradient extends its end colors, repeats in a tiling pattern, or reflects in an alternating mirror pattern.
 
+{: .important }
+{% raw %}**Known issue:** a bound `stop-color` draws as black, a bound `x1`, `y1`, `x2` or `y2` on a gradient is ignored, and a gradient defined inside a loop does not draw. Examples on this page that do any of these do not yet render as shown. Use literal gradient values, define each gradient once outside the loop, and choose between them with the shape's fill: `fill="{{if(active, 'url(#hot)', 'url(#cold)')}}"`.{% endraw %}
+
 ---
 
 <details class='top-toc' markdown="block">

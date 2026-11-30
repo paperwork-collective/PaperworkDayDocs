@@ -14,6 +14,9 @@ has_toc: false
 
 The `y1` attribute defines the Y-coordinate of the starting point for a linear gradient vector. Together with `x1`, it establishes the origin point from which the gradient begins, determining the vertical component of the gradient's angle and direction.
 
+{: .important }
+{% raw %}**Known issue:** a bound `stop-color` draws as black, a bound `x1`, `y1`, `x2` or `y2` on a gradient is ignored, and a gradient defined inside a loop does not draw. Examples on this page that do any of these do not yet render as shown. Use literal gradient values, define each gradient once outside the loop, and choose between them with the shape's fill: `fill="{{if(active, 'url(#hot)', 'url(#cold)')}}"`.{% endraw %}
+
 ---
 
 <details class='top-toc' markdown="block">

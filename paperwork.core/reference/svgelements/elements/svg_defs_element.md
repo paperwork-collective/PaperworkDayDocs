@@ -14,6 +14,9 @@ has_toc: false
 
 The `<defs>` element is a container for defining reusable SVG resources that can be referenced throughout the document. Elements placed inside `<defs>` are not directly rendered but can be instantiated multiple times using the `<use>` element or referenced by other elements (gradients, patterns, masks, etc.).
 
+{: .important }
+{% raw %}**Known issue:** a bound `stop-color` draws as black, a bound `x1`, `y1`, `x2` or `y2` on a gradient is ignored, and a gradient defined inside a loop does not draw. Examples on this page that do any of these do not yet render as shown. Use literal gradient values, define each gradient once outside the loop, and choose between them with the shape's fill: `fill="{{if(active, 'url(#hot)', 'url(#cold)')}}"`.{% endraw %}
+
 ---
 
 <details class='top-toc' markdown="block">

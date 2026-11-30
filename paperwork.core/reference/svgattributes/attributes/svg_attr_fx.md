@@ -14,6 +14,9 @@ has_toc: false
 
 The `fx` attribute defines the X-coordinate of the focal point for a radial gradient. The focal point is where the 0% color stop begins, creating the visual center of the radial color transition. By offsetting the focal point from the gradient circle's center, you can create lighting effects, depth, and directional illumination.
 
+{: .important }
+{% raw %}**Known issue:** a bound `stop-color` draws as black, a bound `x1`, `y1`, `x2` or `y2` on a gradient is ignored, and a gradient defined inside a loop does not draw. Examples on this page that do any of these do not yet render as shown. Use literal gradient values, define each gradient once outside the loop, and choose between them with the shape's fill: `fill="{{if(active, 'url(#hot)', 'url(#cold)')}}"`.{% endraw %}
+
 ---
 
 <details class='top-toc' markdown="block">
