@@ -108,10 +108,10 @@ The `<polygon>` element supports dynamic attribute values using data binding exp
 
 {% raw %}
 ```html
-<!-- Model: { stars: 4 } -->
+<!-- Model: { stars: [0, 1, 2, 3] } - one entry for each star -->
 <svg width="150" height="30">
-    {{#each Array.from({length: stars}, (_, i) => i)}}
-        <polygon points="{{. * 30 + 10}},5 {{. * 30 + 12}},15 {{. * 30 + 20}},15 {{. * 30 + 14}},20 {{. * 30 + 16}},28 {{. * 30 + 10}},23 {{. * 30 + 4}},28 {{. * 30 + 6}},20 {{. * 30 + 0}},15 {{. * 30 + 8}},15"
+    {{#each stars}}
+        <polygon points="{{this * 30 + 10}},5 {{this * 30 + 12}},15 {{this * 30 + 20}},15 {{this * 30 + 14}},20 {{this * 30 + 16}},28 {{this * 30 + 10}},23 {{this * 30 + 4}},28 {{this * 30 + 6}},20 {{this * 30 + 0}},15 {{this * 30 + 8}},15"
                  fill="#FFC107"/>
     {{/each}}
 </svg>
@@ -434,10 +434,10 @@ For regular polygons (equal sides and angles), calculate points using trigonomet
 
 {% raw %}
 ```html
-<!-- Model: { rating: 5 } -->
+<!-- Model: { rating: [0, 1, 2, 3, 4] } - one entry for each star -->
 <svg width="200" height="40">
-    {{#each Array.from({length: rating}, (_, i) => i)}}
-        <polygon points="{{. * 40 + 10}},5 {{. * 40 + 13}},15 {{. * 40 + 23}},15 {{. * 40 + 16}},21 {{. * 40 + 19}},30 {{. * 40 + 10}},25 {{. * 40 + 1}},30 {{. * 40 + 4}},21 {{. * 40 - 3}},15 {{. * 40 + 7}},15"
+    {{#each rating}}
+        <polygon points="{{this * 40 + 10}},5 {{this * 40 + 13}},15 {{this * 40 + 23}},15 {{this * 40 + 16}},21 {{this * 40 + 19}},30 {{this * 40 + 10}},25 {{this * 40 + 1}},30 {{this * 40 + 4}},21 {{this * 40 - 3}},15 {{this * 40 + 7}},15"
                  fill="#FFC107"/>
     {{/each}}
 </svg>

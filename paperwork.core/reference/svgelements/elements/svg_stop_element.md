@@ -314,7 +314,7 @@ Create color scales from data ranges:
 <linearGradient id="heatmap">
     <template data-bind="{{model.values}}">
         <stop offset="{{.}}%"
-              stop-color="{{model.colors[$index]}}" />
+              stop-color="{{model.colors[@index]}}" />
     </template>
 </linearGradient>
 ```

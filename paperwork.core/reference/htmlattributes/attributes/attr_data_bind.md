@@ -115,9 +115,9 @@ The `data-bind` attribute accepts binding expressions in two formats:
 
 
 - Uses double curly braces: `{% raw %}{{...}}{% endraw %}`
-- Supports JavaScript-like expressions
-- Allows method calls: `{% raw %}{{filter(model.items, .active)}}{% endraw %}`
-- Enables calculations: `{% raw %}{{model.items.slice(0, 10)}}{% endraw %}`
+- Supports expressions with operators and [expression functions](/paperwork.core/reference/binding/functions/)
+- Can filter a list: `{% raw %}{{selectWhere(model.items, .active)}}{% endraw %}`
+- Does not call methods on your data, and has no JavaScript functions
 
 **2. Legacy XPath Syntax**
 ```html
@@ -174,8 +174,8 @@ Within `data-bind` templates, special variables are available (syntax may vary):
 | Variable | Description | Example |
 |----------|-------------|---------|
 | `.` | Current item | `{% raw %}{{.name}}{% endraw %}` |
-| `$index` or `index()` | Zero-based index | `{% raw %}{{$index + 1}}{% endraw %}` |
-| `$count` or `count()` | Total item count | `{% raw %}{{$count}}{% endraw %}` |
+| `@index` or `index()` | Zero-based index | `{% raw %}{{@index + 1}}{% endraw %}` |
+| `count(list)` | Total item count | `{% raw %}{{count(model.items)}}{% endraw %}` |
 
 ---
 

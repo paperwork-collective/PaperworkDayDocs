@@ -106,7 +106,7 @@ Adjust marker height based on data:
                 refY="{{model.markerSize * model.visualScale / 2}}">
             <circle cx="{{model.markerSize / 2}}"
                     cy="{{model.markerSize * model.visualScale / 2}}"
-                    r="{{Math.min(model.markerSize, model.markerSize * model.visualScale) / 2 - 1}}"
+                    r="{{min(model.markerSize, model.markerSize * model.visualScale) / 2 - 1}}"
                     fill="#3498db"/>
         </marker>
     </defs>

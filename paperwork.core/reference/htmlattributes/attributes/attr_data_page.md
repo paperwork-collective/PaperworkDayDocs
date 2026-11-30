@@ -451,8 +451,8 @@ Use template with bound data to extract odd pages:
 {% raw %}
 ```html
 <frameset>
-    <!-- Generate frames for odd pages 1, 3, 5, 7, 9 -->
-    <template data-bind="{{range(0, 10, 2)}}">
+    <!-- Model: { oddPages: [0, 2, 4, 6, 8] } - frames for pages 1, 3, 5, 7, 9 -->
+    <template data-bind="{{model.oddPages}}">
         <frame src="document.pdf"
                data-page-start="{{.}}"
                data-page-count="1"></frame>

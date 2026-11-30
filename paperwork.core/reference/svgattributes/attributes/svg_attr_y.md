@@ -119,13 +119,13 @@ The `y` attribute supports dynamic values using data binding expressions with `{
 {% raw %}
 ```html
 <!-- Model: { segments: [
-    {height: 60, color: '#e74c3c'},
-    {height: 40, color: '#f39c12'},
-    {height: 50, color: '#2ecc71'}
-], baseY: 200 } -->
+    {y: 140, height: 60, color: '#e74c3c'},
+    {y: 100, height: 40, color: '#f39c12'},
+    {y: 50, height: 50, color: '#2ecc71'}
+] } -->
 <svg width="300" height="250">
     {{#each segments}}
-        <rect x="100" y="{{baseY - segments.slice(0, @index + 1).reduce((a, b) => a + b.height, 0)}}"
+        <rect x="100" y="{{.y}}"
               width="80" height="{{.height}}"
               fill="{{.color}}"/>
     {{/each}}

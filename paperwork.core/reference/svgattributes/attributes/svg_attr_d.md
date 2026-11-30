@@ -162,16 +162,9 @@ The `d` attribute supports dynamic path generation using data binding expression
 
 {% raw %}
 ```html
-<!-- Model: {
-    radius: 40,
-    centerX: 50,
-    centerY: 50,
-    generateCircle: function(cx, cy, r) {
-        return `M ${cx-r},${cy} A ${r},${r} 0 1,0 ${cx+r},${cy} A ${r},${r} 0 1,0 ${cx-r},${cy}`;
-    }
-} -->
+<!-- Model: { circlePath: 'M 10,50 A 40,40 0 1,0 90,50 A 40,40 0 1,0 10,50 Z' } - work the value out in your code and pass it in the data -->
 <svg width="100" height="100">
-    <path d="{{generateCircle(centerX, centerY, radius)}}"
+    <path d="{{circlePath}}"
           fill="#FF9800" stroke="#E65100" stroke-width="2"/>
 </svg>
 ```
@@ -183,18 +176,9 @@ The `d` attribute supports dynamic path generation using data binding expression
 
 {% raw %}
 ```html
-<!-- Model: {
-    data: [20, 45, 35, 60, 50, 75, 65],
-    width: 280,
-    height: 150,
-    padding: 20
-} -->
+<!-- Model: { points: [ {x: 30, y: 120}, {x: 70, y: 105}, {x: 110, y: 115}, {x: 150, y: 90}, {x: 190, y: 100}, {x: 230, y: 80}, {x: 270, y: 95} ] } -->
 <svg width="300" height="170">
-    <path d="M {{padding}},{{height - data[0]}} {{data.map((v, i) => {
-                const x = padding + (i * (width - 2 * padding) / (data.length - 1));
-                const y = height - v;
-                return `L ${x},${y}`;
-            }).join(' ')}}"
+    <path d="M {{join(eachOf(points, concat(.x, ',', .y)), ' L ')}}"
           fill="none" stroke="#2196F3" stroke-width="3"/>
 </svg>
 ```
@@ -206,26 +190,9 @@ The `d` attribute supports dynamic path generation using data binding expression
 
 {% raw %}
 ```html
-<!-- Model: {
-    points: 5,
-    outerRadius: 40,
-    innerRadius: 15,
-    centerX: 50,
-    centerY: 50,
-    generateStar: function(cx, cy, points, outer, inner) {
-        let path = '';
-        for (let i = 0; i < points * 2; i++) {
-            const angle = (Math.PI / points) * i - Math.PI / 2;
-            const r = i % 2 === 0 ? outer : inner;
-            const x = cx + r * Math.cos(angle);
-            const y = cy + r * Math.sin(angle);
-            path += (i === 0 ? 'M' : 'L') + ` ${x.toFixed(2)},${y.toFixed(2)} `;
-        }
-        return path + 'Z';
-    }
-} -->
+<!-- Model: { starPath: 'M 50,10 L 61,35 L 88,38 L 67,56 L 74,82 L 50,68 L 26,82 L 33,56 L 12,38 L 39,35 Z' } - work the value out in your code and pass it in the data -->
 <svg width="100" height="100">
-    <path d="{{generateStar(centerX, centerY, points, outerRadius, innerRadius)}}"
+    <path d="{{starPath}}"
           fill="#FFC107" stroke="#F57F17" stroke-width="2"/>
 </svg>
 ```
@@ -258,24 +225,13 @@ The `d` attribute supports dynamic path generation using data binding expression
 
 {% raw %}
 ```html
-<!-- Model: {
-    progress: 0.75,  // 75%
-    radius: 45,
-    thickness: 10,
-    generateArc: function(progress, r) {
-        const angle = progress * 2 * Math.PI;
-        const largeArc = progress > 0.5 ? 1 : 0;
-        const x = 50 + r * Math.sin(angle);
-        const y = 50 - r * Math.cos(angle);
-        return `M 50,${50-r} A ${r},${r} 0 ${largeArc},1 ${x},${y}`;
-    }
-} -->
+<!-- Model: { arcPath: 'M 50,5 A 45,45 0 1,1 7,64' } - work the value out in your code and pass it in the data -->
 <svg width="100" height="100">
     <!-- Background circle -->
     <circle cx="50" cy="50" r="45" fill="none" stroke="#e0e0e0" stroke-width="10"/>
 
     <!-- Progress arc -->
-    <path d="{{generateArc(progress, radius)}}"
+    <path d="{{arcPath}}"
           fill="none" stroke="#4CAF50" stroke-width="10" stroke-linecap="round"/>
 </svg>
 ```

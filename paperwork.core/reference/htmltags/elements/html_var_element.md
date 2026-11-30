@@ -609,12 +609,12 @@ Values stored in `<var>` elements are available:
 ```html
 {{#each report.sections}}
     <var data-id="sectionTitle" data-value="{{.title}}"></var>
-    <var data-id="sectionIndex" data-value="{{$index + 1}}"></var>
+    <var data-id="sectionIndex" data-value="{{@index + 1}}"></var>
 
     <h2>Section {{sectionIndex}}: {{sectionTitle}}</h2>
 
     {{#each .items}}
-        <p>Item {{$index + 1}} in {{sectionTitle}}</p>
+        <p>Item {{@index + 1}} in {{sectionTitle}}</p>
     {{/each}}
 {{/each}}
 ```

@@ -128,10 +128,10 @@ Calculate gradient angles from data:
 <svg width="400" height="300">
     <defs>
         <linearGradient id="angleGrad"
-                        x1="{{Math.cos((model.angle + 180) * Math.PI / 180) * 50 + 50}}%"
-                        y1="{{Math.sin((model.angle + 180) * Math.PI / 180) * 50 + 50}}%"
-                        x2="{{Math.cos(model.angle * Math.PI / 180) * 50 + 50}}%"
-                        y2="{{Math.sin(model.angle * Math.PI / 180) * 50 + 50}}%">
+                        x1="{{cos((model.angle + 180) * pi() / 180) * 50 + 50}}%"
+                        y1="{{sin((model.angle + 180) * pi() / 180) * 50 + 50}}%"
+                        x2="{{cos(model.angle * pi() / 180) * 50 + 50}}%"
+                        y2="{{sin(model.angle * pi() / 180) * 50 + 50}}%">
             <stop offset="0%" stop-color="#9b59b6" />
             <stop offset="100%" stop-color="#3498db" />
         </linearGradient>

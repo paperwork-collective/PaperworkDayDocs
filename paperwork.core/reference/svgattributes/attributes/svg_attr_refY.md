@@ -154,15 +154,10 @@ Adjust vertical reference based on marker size:
 ```html
 <!-- Model: {
     markers: [
-        { size: 10, vAlign: 'top', color: '#e74c3c' },
-        { size: 12, vAlign: 'center', color: '#3498db' },
-        { size: 14, vAlign: 'bottom', color: '#2ecc71' }
-    ],
-    getRefY: function(m) {
-        if (m.vAlign === 'top') return 0;
-        if (m.vAlign === 'center') return m.size / 2;
-        return m.size;
-    }
+        { size: 10, vAlign: 'top', color: '#e74c3c', refY: 0 },
+        { size: 12, vAlign: 'center', color: '#3498db', refY: 6 },
+        { size: 14, vAlign: 'bottom', color: '#2ecc71', refY: 14 }
+    ]
 } -->
 <svg width="300" height="250">
     <defs>
@@ -170,7 +165,7 @@ Adjust vertical reference based on marker size:
             <marker id="marker-{{@index}}"
                     markerWidth="{{.size}}" markerHeight="{{.size}}"
                     refX="{{.size / 2}}"
-                    refY="{{model.getRefY(.)}}">
+                    refY="{{.refY}}">
                 <circle cx="{{.size / 2}}" cy="{{.size / 2}}"
                         r="{{.size / 2 - 1}}"
                         fill="{{.color}}"/>

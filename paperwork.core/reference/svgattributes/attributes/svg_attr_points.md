@@ -118,18 +118,9 @@ The `points` attribute supports dynamic coordinate generation using data binding
 
 {% raw %}
 ```html
-<!-- Model: {
-    data: [30, 45, 35, 60, 50, 70, 55],
-    width: 280,
-    height: 150,
-    padding: 20
-} -->
+<!-- Model: { points: [ {x: 30, y: 120}, {x: 70, y: 105}, {x: 110, y: 115}, {x: 150, y: 90}, {x: 190, y: 100}, {x: 230, y: 80}, {x: 270, y: 95} ] } -->
 <svg width="300" height="170">
-    <polyline points="{{data.map((value, index) => {
-                    const x = padding + (index * (width - 2 * padding) / (data.length - 1));
-                    const y = height - value;
-                    return `${x},${y}`;
-                }).join(' ')}}"
+    <polyline points="{{join(eachOf(points, concat(.x, ',', .y)), ' ')}}"
               fill="none" stroke="#4CAF50" stroke-width="3"/>
 </svg>
 
@@ -142,24 +133,9 @@ The `points` attribute supports dynamic coordinate generation using data binding
 
 {% raw %}
 ```html
-<!-- Model: {
-    sides: 6,
-    radius: 40,
-    centerX: 60,
-    centerY: 60,
-    generatePolygon: function(cx, cy, r, sides) {
-        const points = [];
-        for (let i = 0; i < sides; i++) {
-            const angle = (2 * Math.PI / sides) * i - Math.PI / 2;
-            const x = cx + r * Math.cos(angle);
-            const y = cy + r * Math.sin(angle);
-            points.push(`${x.toFixed(2)},${y.toFixed(2)}`);
-        }
-        return points.join(' ');
-    }
-} -->
+<!-- Model: { polygonPoints: '60,10 103,35 103,85 60,110 17,85 17,35' } - work the value out in your code and pass it in the data -->
 <svg width="120" height="120">
-    <polygon points="{{generatePolygon(centerX, centerY, radius, sides)}}"
+    <polygon points="{{polygonPoints}}"
              fill="#9C27B0" stroke="#6A1B9A" stroke-width="2"/>
 </svg>
 ```
@@ -181,7 +157,7 @@ The `points` attribute supports dynamic coordinate generation using data binding
     ]
 } -->
 <svg width="220" height="80">
-    <polyline points="{{points.map(p => `${p.x},${p.y}`).join(' ')}}"
+    <polyline points="{{join(eachOf(points, concat(.x, ',', .y)), ' ')}}"
               fill="none" stroke="#e74c3c" stroke-width="2"/>
 </svg>
 ```
@@ -195,21 +171,15 @@ The `points` attribute supports dynamic coordinate generation using data binding
 ```html
 <!-- Model: {
     temperatures: [
-        {hour: 0, temp: 55},
-        {hour: 6, temp: 52},
-        {hour: 12, temp: 68},
-        {hour: 18, temp: 72},
-        {hour: 24, temp: 58}
-    ],
-    scale: 2.5,
-    baseline: 100
+        {x: 20, y: 45},
+        {x: 80, y: 48},
+        {x: 140, y: 32},
+        {x: 200, y: 28},
+        {x: 260, y: 42}
+    ]
 } -->
 <svg width="280" height="120">
-    <polyline points="{{temperatures.map(t => {
-                    const x = 20 + t.hour * 10;
-                    const y = baseline - t.temp;
-                    return `${x},${y}`;
-                }).join(' ')}}"
+    <polyline points="{{join(eachOf(temperatures, concat(.x, ',', .y)), ' ')}}"
               fill="none" stroke="#FF5722" stroke-width="3" stroke-linecap="round"/>
 </svg>
 
@@ -224,29 +194,14 @@ The `points` attribute supports dynamic coordinate generation using data binding
 ```html
 <!-- Model: {
     series: [
-        {
-            name: 'Series A',
-            data: [30, 50, 40, 70, 60],
-            color: '#e74c3c'
-        },
-        {
-            name: 'Series B',
-            data: [40, 45, 55, 60, 65],
-            color: '#3498db'
-        },
-        {
-            name: 'Series C',
-            data: [35, 40, 50, 55, 58],
-            color: '#2ecc71'
-        }
-    ],
-    toPoints: function(data) {
-        return data.map((v, i) => `${30 + i * 60},${130 - v}`).join(' ');
-    }
+        {color: '#e74c3c', points: [{x: 30, y: 100}, {x: 90, y: 85}, {x: 150, y: 90}, {x: 210, y: 70}, {x: 270, y: 75}]},
+        {color: '#3498db', points: [{x: 30, y: 110}, {x: 90, y: 95}, {x: 150, y: 80}, {x: 210, y: 75}, {x: 270, y: 60}]},
+        {color: '#2ecc71', points: [{x: 30, y: 95}, {x: 90, y: 90}, {x: 150, y: 80}, {x: 210, y: 75}, {x: 270, y: 72}]}
+    ]
 } -->
 <svg width="300" height="150">
     {{#each series}}
-        <polyline points="{{toPoints(.data)}}"
+        <polyline points="{{join(eachOf(.points, concat(.x, ',', .y)), ' ')}}"
                   fill="none" stroke="{{.color}}" stroke-width="2"/>
     {{/each}}
 </svg>
@@ -260,27 +215,15 @@ The `points` attribute supports dynamic coordinate generation using data binding
 {% raw %}
 ```html
 <!-- Model: {
-    rows: 5,
-    cols: 5,
-    spacing: 20,
-    startX: 20,
-    startY: 20,
-    generateGrid: function(rows, cols, spacing, sx, sy) {
-        const points = [];
-        for (let r = 0; r < rows; r++) {
-            for (let c = 0; c < cols; c++) {
-                points.push(`${sx + c * spacing},${sy + r * spacing}`);
-            }
-        }
-        return points.join(' ');
-    }
+    points: [
+        {x: 20, y: 20}, {x: 40, y: 20}, {x: 60, y: 20},
+        {x: 20, y: 40}, {x: 40, y: 40}, {x: 60, y: 40},
+        {x: 20, y: 60}, {x: 40, y: 60}, {x: 60, y: 60}
+    ]
 } -->
 <svg width="140" height="140">
-    <!-- Draw with circles, but points generated programmatically -->
-    {{#each Array.from({length: rows * cols}, (_, i) => ({
-        x: startX + (i % cols) * spacing,
-        y: startY + Math.floor(i / cols) * spacing
-    }))}}
+    <!-- One circle for each point in the data -->
+    {{#each points}}
         <circle cx="{{.x}}" cy="{{.y}}" r="3" fill="#2196F3"/>
     {{/each}}
 </svg>
@@ -293,22 +236,9 @@ The `points` attribute supports dynamic coordinate generation using data binding
 
 {% raw %}
 ```html
-<!-- Model: {
-    values: [23, 87, 45, 92, 34, 78, 56, 89],
-    normalize: function(values, targetHeight) {
-        const max = Math.max(...values);
-        const min = Math.min(...values);
-        const range = max - min;
-        return values.map((v, i) => {
-            const normalized = ((v - min) / range) * targetHeight;
-            const x = 20 + i * 35;
-            const y = 130 - normalized;
-            return `${x},${y}`;
-        }).join(' ');
-    }
-} -->
+<!-- Model: { chartPoints: '20,110 55,17 90,78 125,10 160,94 195,30 230,62 265,14' } - work the value out in your code and pass it in the data -->
 <svg width="300" height="150">
-    <polyline points="{{normalize(values, 100)}}"
+    <polyline points="{{chartPoints}}"
               fill="none" stroke="#9C27B0" stroke-width="2"/>
 </svg>
 ```
@@ -586,9 +516,9 @@ For charts and graphs:
 
 {% raw %}
 ```html
-<!-- Model: { sparkData: [12, 18, 15, 22, 19, 25, 23, 28, 24, 30] } -->
+<!-- Model: { sparkData: [{x: 5, y: 23}, {x: 20, y: 17}, {x: 35, y: 20}, {x: 50, y: 13}, {x: 65, y: 16}, {x: 80, y: 10}] } -->
 <svg width="150" height="40">
-    <polyline points="{{sparkData.map((v, i) => `${5 + i * 15},${35 - v}`).join(' ')}}"
+    <polyline points="{{join(eachOf(sparkData, concat(.x, ',', .y)), ' ')}}"
               fill="none" stroke="#4CAF50" stroke-width="2"/>
 </svg>
 ```

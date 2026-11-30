@@ -1145,14 +1145,14 @@ Test document with and without hints:
     <title>Performance Test</title>
 </head>
 <body>
-    <!-- Model: { testMode: true, estimatedPages: 200 } -->
+    <!-- Model: { testMode: true, estimatedPages: 200, pages: [1, 2, 3, ... 200] } -->
 
     <div>
         <h1>Performance Test Document</h1>
         <p>This document tests rendering performance with page hints.</p>
 
         <!-- Generate 200 pages of content -->
-        <template data-bind="{{range(1, 200)}}">
+        <template data-bind="{{model.pages}}">
             <div style="page-break-after: always;">
                 <h2>Page {{.}} Content</h2>
                 <p>This is test content for page {{.}}.</p>

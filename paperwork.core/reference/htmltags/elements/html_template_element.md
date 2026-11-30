@@ -168,7 +168,7 @@ The template automatically provides context about iteration:
 {% raw %}
 ```html
 <template data-bind="{{model.items}}">
-    <div>Item {{$index + 1}} of {{$count}}: {{.name}}</div>
+    <div>Item {{@index + 1}} of {{count(model.items)}}: {{.name}}</div>
 </template>
 ```
 {% endraw %}
@@ -560,14 +560,14 @@ If the bound collection is empty or null, the template generates no output witho
 <div style="position: relative; height: 300pt;">
     <template data-bind="{{model.chartData}}">
         <div style="position: absolute;
-                    left: {{$index * 50}}pt;
+                    left: {{@index * 50}}pt;
                     bottom: 0;
                     width: 40pt;
                     height: {{.value * 2}}pt;
                     background-color: #336699;">
         </div>
         <div style="position: absolute;
-                    left: {{$index * 50}}pt;
+                    left: {{@index * 50}}pt;
                     bottom: -20pt;
                     width: 40pt;
                     text-align: center;

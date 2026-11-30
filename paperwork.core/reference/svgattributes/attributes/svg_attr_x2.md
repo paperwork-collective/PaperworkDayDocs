@@ -176,8 +176,8 @@ Calculate gradient endpoint from angle and length:
     <defs>
         <linearGradient id="calcGrad"
                         x1="50%" y1="50%"
-                        x2="{{50 + Math.cos(model.angle * Math.PI / 180) * model.length / 2}}%"
-                        y2="{{50 + Math.sin(model.angle * Math.PI / 180) * model.length / 2}}%">
+                        x2="{{50 + cos(model.angle * pi() / 180) * model.length / 2}}%"
+                        y2="{{50 + sin(model.angle * pi() / 180) * model.length / 2}}%">
             <stop offset="0%" stop-color="#9b59b6" />
             <stop offset="100%" stop-color="#3498db" />
         </linearGradient>

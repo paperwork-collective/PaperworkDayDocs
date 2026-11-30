@@ -679,13 +679,13 @@ Note that SVG transforms are different from CSS transforms:
 
 {% raw %}
 ```html
-<!-- Model: { progress: 65, totalSections: 8 } -->
+<!-- Model: { progress: 65, filled: 5, sections: [0, 1, 2, 3, 4, 5, 6, 7] } -->
 <svg width="300pt" height="300pt">
     <g transform="translate(150, 150)">
-        {{#each range(0, model.totalSections)}}
+        {{#each model.sections}}
             <rect x="-8" y="-95" width="16" height="35" rx="8"
-                  fill="{{. < (model.totalSections * model.progress / 100) ? '#50c878' : '#e0e0e0'}}"
-                  transform="rotate({{. * 360 / model.totalSections}})"/>
+                  fill="{{this &lt; model.filled ? '#50c878' : '#e0e0e0'}}"
+                  transform="rotate({{this * 45}})"/>
         {{/each}}
 
         <!-- Center display -->

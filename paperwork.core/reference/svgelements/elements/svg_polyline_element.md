@@ -101,9 +101,9 @@ The `<polyline>` element supports dynamic attribute values using data binding ex
 
 {% raw %}
 ```html
-<!-- Model: { data: [10, 25, 15, 40, 30, 45, 35] } -->
+<!-- Model: { points: [ {x: 30, y: 120}, {x: 70, y: 105}, {x: 110, y: 115}, {x: 150, y: 90}, {x: 190, y: 100}, {x: 230, y: 80}, {x: 270, y: 95} ] } -->
 <svg width="300" height="150">
-    <polyline points="{{data.map((v, i)).join(' ')}}"
+    <polyline points="{{join(eachOf(points, concat(.x, ',', .y)), ' ')}}"
               fill="none" stroke="#2196F3" stroke-width="3"/>
 </svg>
 ```
@@ -416,9 +416,9 @@ At least 2 points are required for a visible polyline. A single point produces n
 
 {% raw %}
 ```html
-<!-- Model: { values: [30, 45, 35, 60, 50, 70, 55] } -->
+<!-- Model: { points: [ {x: 30, y: 120}, {x: 70, y: 105}, {x: 110, y: 115}, {x: 150, y: 90}, {x: 190, y: 100}, {x: 230, y: 80}, {x: 270, y: 95} ] } -->
 <svg width="280" height="150">
-    <polyline points="{{values.map((v, i)).join(' ')}}"
+    <polyline points="{{join(eachOf(points, concat(.x, ',', .y)), ' ')}}"
               fill="none" stroke="#3498db" stroke-width="3"
               stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
@@ -432,13 +432,13 @@ At least 2 points are required for a visible polyline. A single point produces n
 {% raw %}
 ```html
 <!-- Model: { datasets: [
-    {name: 'Series A', data: [20,40,35,60,50], color: '#e74c3c'},
-    {name: 'Series B', data: [30,35,45,50,55], color: '#3498db'},
-    {name: 'Series C', data: [25,30,40,45,48], color: '#2ecc71'}
+    {color: '#e74c3c', points: [{x: 20, y: 130}, {x: 85, y: 110}, {x: 150, y: 115}, {x: 215, y: 90}, {x: 280, y: 100}]},
+    {color: '#3498db', points: [{x: 20, y: 120}, {x: 85, y: 115}, {x: 150, y: 105}, {x: 215, y: 100}, {x: 280, y: 95}]},
+    {color: '#2ecc71', points: [{x: 20, y: 125}, {x: 85, y: 120}, {x: 150, y: 110}, {x: 215, y: 105}, {x: 280, y: 102}]}
 ]} -->
 <svg width="300" height="150">
     {{#each datasets}}
-        <polyline points="{{data.map().join(' ')}}"
+        <polyline points="{{join(eachOf(.points, concat(.x, ',', .y)), ' ')}}"
                   fill="none" stroke="{{.color}}" stroke-width="2"/>
     {{/each}}
 </svg>

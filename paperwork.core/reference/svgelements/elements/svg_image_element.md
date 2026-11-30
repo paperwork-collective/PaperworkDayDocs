@@ -222,13 +222,15 @@ The `<image>` element supports dynamic source URLs, positioning, and sizing thro
 </svg>
 
 <!-- Grid layout of images -->
-<template data-bind="{{model.thumbnails}}">
+<svg width="500pt" height="300pt">
+{{#each model.thumbnails}}
     <image href="{{.url}}"
-           x="{{($index % 4) * 120 + 10}}"
-           y="{{Math.floor($index / 4) * 120 + 10}}"
+           x="{{(@index % 4) * 120 + 10}}"
+           y="{{floor(@index / 4) * 120 + 10}}"
            width="100"
            height="100"/>
-</template>
+{{/each}}
+</svg>
 ```
 {% endraw %}
 
@@ -438,7 +440,7 @@ Grid of product images:
     {{#each model.products}}
         <image href="./images/{{.image}}"
                x="{{(@index % 3) * 150 + 10}}"
-               y="{{Math.floor(@index / 3) * 150 + 10}}"
+               y="{{floor(@index / 3) * 150 + 10}}"
                width="130"
                height="130"/>
     {{/each}}
@@ -685,13 +687,13 @@ Gallery layout with captions:
         <g>
             <image href="./gallery/{{.image}}"
                    x="{{(@index % 3) * 210 + 10}}"
-                   y="{{Math.floor(@index / 3) * 220 + 10}}"
+                   y="{{floor(@index / 3) * 220 + 10}}"
                    width="190"
                    height="170"
                    preserveAspectRatio="xMidYMid slice"/>
 
             <text x="{{(@index % 3) * 210 + 105}}"
-                  y="{{Math.floor(@index / 3) * 220 + 195}}"
+                  y="{{floor(@index / 3) * 220 + 195}}"
                   text-anchor="middle"
                   font-size="12"
                   fill="#333">

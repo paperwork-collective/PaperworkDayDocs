@@ -206,8 +206,8 @@ Calculate focal point from angle data:
     <defs>
         <radialGradient id="angleLighting"
                         cx="50%" cy="50%" r="50%"
-                        fx="{{50 + Math.cos(model.lightAngle * Math.PI / 180) * model.distance}}%"
-                        fy="{{50 + Math.sin(model.lightAngle * Math.PI / 180) * model.distance}}%">
+                        fx="{{50 + cos(model.lightAngle * pi() / 180) * model.distance}}%"
+                        fy="{{50 + sin(model.lightAngle * pi() / 180) * model.distance}}%">
             <stop offset="0%" stop-color="#ffffff" />
             <stop offset="100%" stop-color="#9b59b6" />
         </radialGradient>

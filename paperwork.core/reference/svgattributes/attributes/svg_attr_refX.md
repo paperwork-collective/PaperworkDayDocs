@@ -156,22 +156,17 @@ Change alignment based on marker type:
 ```html
 <!-- Model: {
     markers: [
-        { size: 10, alignType: 'center', color: '#e74c3c' },
-        { size: 12, alignType: 'tip', color: '#3498db' },
-        { size: 14, alignType: 'base', color: '#2ecc71' }
-    ],
-    getRefX: function(m) {
-        if (m.alignType === 'center') return m.size / 2;
-        if (m.alignType === 'tip') return m.size;
-        return 0;
-    }
+        { size: 10, alignType: 'center', color: '#e74c3c', refX: 5 },
+        { size: 12, alignType: 'tip', color: '#3498db', refX: 12 },
+        { size: 14, alignType: 'base', color: '#2ecc71', refX: 0 }
+    ]
 } -->
 <svg width="300" height="250">
     <defs>
         {{#each model.markers}}
             <marker id="marker-{{@index}}"
                     markerWidth="{{.size}}" markerHeight="{{.size}}"
-                    refX="{{model.getRefX(.)}}"
+                    refX="{{.refX}}"
                     refY="{{.size / 2}}"
                     orient="auto">
                 <polygon points="0,0 {{.size}},{{.size / 2}} 0,{{.size}}"

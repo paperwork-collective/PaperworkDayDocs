@@ -236,7 +236,7 @@ Patterns support data binding for dynamic content, colors, and sizing.
 ```html
 <!-- Model: { dataPoints: [{value: 75, threshold: 80}, ...] } -->
 <template data-bind="{{model.dataPoints}}">
-    <rect x="{{$index * 60 + 20}}"
+    <rect x="{{@index * 60 + 20}}"
           y="50"
           width="50"
           height="{{.value * 2}}"
