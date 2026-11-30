@@ -96,7 +96,7 @@ The gradient position attributes (`x1`, `y1`, `x2`, `y2`) can be dynamically con
 ```html
 <body>
     <svg width="500" height="300" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{#each gradientBars}}">
+        <template data-bind="{{gradientBars}}">
             <defs>
                 <linearGradient id="grad{{@index}}"
                                 x1="{{x1}}%" y1="{{y1}}%"
@@ -146,13 +146,13 @@ The gradient position attributes (`x1`, `y1`, `x2`, `y2`) can be dynamically con
 ```html
 <body>
     <svg width="500" height="350" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{#each sections}}">
+        <template data-bind="{{sections}}">
             <defs>
                 <linearGradient id="sectionGrad{{@index}}"
-                                x1="{{#if horizontal}}0{{else}}50{{/if}}%"
-                                y1="{{#if horizontal}}50{{else}}0{{/if}}%"
-                                x2="{{#if horizontal}}100{{else}}50{{/if}}%"
-                                y2="{{#if horizontal}}50{{else}}100{{/if}}%">
+                                x1="{{horizontal ? '0' : '50'}}%"
+                                y1="{{horizontal ? '50' : '0'}}%"
+                                x2="{{horizontal ? '100' : '50'}}%"
+                                y2="{{horizontal ? '50' : '100'}}%">
                     <stop offset="0%" stop-color="{{colorA}}"/>
                     <stop offset="100%" stop-color="{{colorB}}"/>
                 </linearGradient>

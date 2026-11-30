@@ -124,7 +124,7 @@ The `content` property can be dynamically populated through data binding with co
 </style>
 <body>
     <ul class="item-list">
-        <template data-bind="{{#each items}}">
+        <template data-bind="{{items}}">
             <li>{{description}}</li>
         </template>
     </ul>
@@ -167,7 +167,7 @@ The `content` property can be dynamically populated through data binding with co
 </style>
 <body>
     <div class="notification-area">
-        <template data-bind="{{#each notifications}}">
+        <template data-bind="{{notifications}}">
             <div class="notification-item">{{message}}</div>
         </template>
     </div>
@@ -203,7 +203,7 @@ The `content` property can be dynamically populated through data binding with co
 </style>
 <body>
     <article>
-        <template data-bind="{{#each figures}}">
+        <template data-bind="{{figures}}">
             <div class="figure-container">
                 <img src="{{imageUrl}}" alt="{{altText}}" style="width: 100%; max-width: 400px;"/>
                 <div class="figure-caption">{{caption}}</div>

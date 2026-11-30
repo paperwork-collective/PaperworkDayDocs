@@ -109,9 +109,9 @@ The `spreadMethod` attribute can be dynamically controlled through data binding,
 ```html
 <body>
     <svg width="500" height="250" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{#each backgrounds}}">
+        <template data-bind="{{backgrounds}}">
             <defs>
-                <linearGradient id="stripeGrad{{@index}}" x1="0%" y1="0%" x2="{{patternWidth}}%" y2="0%" spreadMethod="{{#if repeat}}repeat{{else}}pad{{/if}}">
+                <linearGradient id="stripeGrad{{@index}}" x1="0%" y1="0%" x2="{{patternWidth}}%" y2="0%" spreadMethod="{{repeat ? 'repeat' : 'pad'}}">
                     <stop offset="0%" stop-color="{{primaryColor}}"/>
                     <stop offset="50%" stop-color="{{primaryColor}}"/>
                     <stop offset="50%" stop-color="{{secondaryColor}}"/>

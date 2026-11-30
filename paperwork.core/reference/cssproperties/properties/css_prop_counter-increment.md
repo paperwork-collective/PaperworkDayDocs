@@ -117,7 +117,7 @@ The `counter-increment` property automatically works with data-bound elements, i
 </style>
 <body>
     <div class="numbered-container">
-        <template data-bind="{{#each steps}}">
+        <template data-bind="{{steps}}">
             <div class="list-item">{{instruction}}</div>
         </template>
     </div>
@@ -154,7 +154,7 @@ The `counter-increment` property automatically works with data-bound elements, i
 </style>
 <body>
     <div class="faq-section">
-        <template data-bind="{{#each faqs}}">
+        <template data-bind="{{faqs}}">
             <div class="faq-item">
                 <div class="question-text">{{question}}</div>
                 <div class="answer-text">{{answer}}</div>
@@ -200,10 +200,10 @@ The `counter-increment` property automatically works with data-bound elements, i
 </style>
 <body>
     <div class="content-area">
-        <template data-bind="{{#each figures}}">
+        <template data-bind="{{figures}}">
             <div class="figure-item">{{caption}}</div>
         </template>
-        <template data-bind="{{#each tables}}">
+        <template data-bind="{{tables}}">
             <div class="table-item">{{caption}}</div>
         </template>
     </div>

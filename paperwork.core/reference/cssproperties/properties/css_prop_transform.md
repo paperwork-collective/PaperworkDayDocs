@@ -115,7 +115,7 @@ The `transform` property can be dynamically controlled through data binding, ena
 </style>
 <body>
     <svg width="600" height="250" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{#each gauges}}">
+        <template data-bind="{{gauges}}">
             <g transform="translate({{@index | multiply: 200 | add: 100}}, 125)">
                 <circle class="gauge-dial" cx="0" cy="0" r="80"/>
                 <path class="gauge-needle"
@@ -141,7 +141,7 @@ The `transform` property can be dynamically controlled through data binding, ena
 </style>
 <body>
     <svg width="500" height="300" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{#each dataPoints}}">
+        <template data-bind="{{dataPoints}}">
             <g transform="translate({{x}}, {{y}})">
                 <circle class="data-icon" cx="0" cy="0" r="20"
                         style="transform: scale({{scale}})"/>
@@ -165,10 +165,10 @@ The `transform` property can be dynamically controlled through data binding, ena
 </style>
 <body>
     <svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{#each cards}}">
+        <template data-bind="{{cards}}">
             <g transform="translate({{x}}, {{y}})">
                 <rect class="card" x="-50" y="-70" width="100" height="140" rx="8"
-                      style="transform: {{#if selected}}scale(1.1) rotate(5deg){{else}}scale(1){{/if}}; transform-origin: center;"/>
+                      style="transform: {{if(selected, 'scale(1.1) rotate(5deg)', 'scale(1)')}}; transform-origin: center;"/>
                 <text class="card-title" x="0" y="0">{{title}}</text>
             </g>
         </template>

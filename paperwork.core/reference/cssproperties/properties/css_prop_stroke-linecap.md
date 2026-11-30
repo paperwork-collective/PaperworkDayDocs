@@ -96,7 +96,7 @@ The `stroke-linecap` property can be dynamically set through data binding to cre
 </style>
 <body>
     <svg width="500" height="250" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{#each series}}">
+        <template data-bind="{{series}}">
             <polyline class="chart-line"
                       points="{{dataPoints}}"
                       stroke="{{color}}"
@@ -120,12 +120,12 @@ The `stroke-linecap` property can be dynamically set through data binding to cre
 </style>
 <body>
     <svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{#each connections}}">
+        <template data-bind="{{connections}}">
             <line class="connector"
                   x1="{{startX}}" y1="{{startY}}"
                   x2="{{endX}}" y2="{{endY}}"
                   stroke="{{statusColor}}"
-                  style="stroke-linecap: {{#if active}}round{{else}}butt{{/if}}; stroke-dasharray: {{#if active}}none{{else}}8 4{{/if}}"/>
+                  style="stroke-linecap: {{if(active, 'round', 'butt')}}; stroke-dasharray: {{if(active, 'none', '8 4')}}"/>
         </template>
     </svg>
 </body>
@@ -144,13 +144,13 @@ The `stroke-linecap` property can be dynamically set through data binding to cre
 </style>
 <body>
     <svg width="400" height="250" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{#each tasks}}">
+        <template data-bind="{{tasks}}">
             <g transform="translate(0, {{@index | multiply: 60}})">
                 <text x="10" y="30" font-size="14">{{taskName}}</text>
                 <line class="progress-track" x1="140" y1="25" x2="380" y2="25" stroke-linecap="round"/>
                 <line class="progress-bar" x1="140" y1="25" x2="{{140 | add: progress | multiply: 2.4}}" y2="25"
                       stroke="{{progressColor}}"
-                      style="stroke-linecap: {{#if progress | greaterThan: 95}}round{{else}}butt{{/if}}"/>
+                      style="stroke-linecap: {{if(progress > 95, 'round', 'butt')}}"/>
             </g>
         </template>
     </svg>

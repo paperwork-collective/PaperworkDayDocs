@@ -153,11 +153,11 @@ The `stop-opacity` property can be dynamically controlled through data binding, 
 </style>
 <body>
     <svg width="600" height="250" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{#each regions}}">
+        <template data-bind="{{regions}}">
             <defs>
                 <linearGradient id="highlightGrad{{@index}}" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" stop-color="{{color}}" stop-opacity="{{#if emphasized}}0.8{{else}}0.3{{/if}}"/>
-                    <stop offset="100%" stop-color="{{color}}" stop-opacity="{{#if emphasized}}0.4{{else}}0.1{{/if}}"/>
+                    <stop offset="0%" stop-color="{{color}}" stop-opacity="{{emphasized ? '0.8' : '0.3'}}"/>
+                    <stop offset="100%" stop-color="{{color}}" stop-opacity="{{emphasized ? '0.4' : '0.1'}}"/>
                 </linearGradient>
             </defs>
             <rect class="highlight-area"

@@ -108,7 +108,7 @@ The `stroke-dashoffset` property can be dynamically bound to data values, enabli
 </style>
 <body>
     <svg width="600" height="200" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{#each metrics}}">
+        <template data-bind="{{metrics}}">
             <g transform="translate({{@index | multiply: 150 | add: 100}}, 100)">
                 <circle class="progress-bg" cx="0" cy="0" r="40"/>
                 <circle class="progress-value" cx="0" cy="0" r="40"
@@ -159,7 +159,7 @@ The `stroke-dashoffset` property can be dynamically bound to data values, enabli
 </style>
 <body>
     <svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{#each skills}}">
+        <template data-bind="{{skills}}">
             <g transform="translate(0, {{@index | multiply: 60}})">
                 <text x="10" y="30" font-size="14" fill="#374151">{{name}}</text>
                 <line class="skill-track" x1="120" y1="25" x2="370" y2="25"/>

@@ -106,7 +106,7 @@ The `counter-reset` property works seamlessly with data binding to create dynami
 </style>
 <body>
     <div class="document">
-        <template data-bind="{{#each sections}}">
+        <template data-bind="{{sections}}">
             <h2 class="section-heading">{{title}}</h2>
             <p>{{content}}</p>
         </template>
@@ -145,10 +145,10 @@ The `counter-reset` property works seamlessly with data binding to create dynami
 </style>
 <body>
     <div class="outline">
-        <template data-bind="{{#each chapters}}">
+        <template data-bind="{{chapters}}">
             <div class="chapter">
                 <h2 class="chapter-title">{{chapterName}}</h2>
-                <template data-bind="{{#each topics}}">
+                <template data-bind="{{topics}}">
                     <div class="topic">{{topicName}}</div>
                 </template>
             </div>
@@ -183,7 +183,7 @@ The `counter-reset` property works seamlessly with data binding to create dynami
 </style>
 <body>
     <div class="task-list">
-        <template data-bind="{{#each tasks}}">
+        <template data-bind="{{tasks}}">
             <div class="task-item">{{description}}</div>
         </template>
     </div>

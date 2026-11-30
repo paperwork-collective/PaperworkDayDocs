@@ -179,7 +179,7 @@ Use parentheses to override precedence:
 
 {% raw %}
 ```handlebars
-<div class="item {{#if model.stock > 0}}in-stock{{else}}out-of-stock{{/if}}">
+<div class="item {{model.stock > 0 ? 'in-stock' : 'out-of-stock'}}">
   <p>Price: ${{model.price}}</p>
   {{#if model.discount > 0}}
     <p class="sale">Save: ${{model.price * model.discount}}</p>
