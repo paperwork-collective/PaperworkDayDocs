@@ -102,7 +102,7 @@ The `dominant-baseline` property can be dynamically controlled through data bind
 </style>
 <body>
     <svg width="500" height="150" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{notifications}}">
+        {{#each notifications}}
             <circle class="badge-circle"
                     cx="{{@index | multiply: 100 | add: 60}}" cy="75" r="{{radius}}"
                     fill="{{badgeColor}}" stroke="{{borderColor}}"/>
@@ -111,7 +111,7 @@ The `dominant-baseline` property can be dynamically controlled through data bind
                   y="75"
                   fill="{{textColor}}"
                   style="dominant-baseline: middle">{{count}}</text>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```
@@ -131,13 +131,13 @@ The `dominant-baseline` property can be dynamically controlled through data bind
 <body>
     <svg width="600" height="200" xmlns="http://www.w3.org/2000/svg">
         <line class="timeline-line" x1="50" y1="100" x2="550" y2="100"/>
-        <template data-bind="{{events}}">
+        {{#each events}}
             <circle class="event-marker" cx="{{position}}" cy="100" r="6"/>
             <text class="event-label"
                   x="{{position}}"
                   y="{{labelY}}"
                   style="dominant-baseline: {{if(above, 'text-bottom', 'hanging')}}">{{eventName}}</text>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```
@@ -155,7 +155,7 @@ The `dominant-baseline` property can be dynamically controlled through data bind
 </style>
 <body>
     <svg width="500" height="300" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{chartData}}">
+        {{#each chartData}}
             <rect class="data-bar"
                   x="{{x}}" y="{{y}}" width="{{barWidth}}" height="{{height}}"/>
             <text class="value-label"
@@ -163,7 +163,7 @@ The `dominant-baseline` property can be dynamically controlled through data bind
                   y="{{labelY}}"
                   fill="{{labelColor}}"
                   style="dominant-baseline: {{if(insideBar, 'middle', 'alphabetic')}}">{{value}}</text>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```

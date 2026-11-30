@@ -97,12 +97,12 @@ The `stroke-linejoin` property can be dynamically controlled through data bindin
 </style>
 <body>
     <svg width="600" height="250" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{shapes}}">
+        {{#each shapes}}
             <polygon class="data-polygon"
                      points="{{pointsArray}}"
                      stroke="{{borderColor}}"
                      style="stroke-linejoin: {{joinStyle}}; fill: {{fillColor}}; fill-opacity: {{opacity}}"/>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```
@@ -121,14 +121,14 @@ The `stroke-linejoin` property can be dynamically controlled through data bindin
 </style>
 <body>
     <svg width="450" height="300" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{panels}}">
+        {{#each panels}}
             <rect class="ui-frame"
                   x="{{x}}" y="{{y}}" width="{{width}}" height="{{height}}"
                   stroke="{{stateColor}}"
                   fill="{{backgroundColor}}"
                   style="stroke-linejoin: {{if(selected, 'round', 'miter')}}"/>
             <text x="{{x | add: 10}}" y="{{y | add: 25}}" font-size="14">{{label}}</text>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```
@@ -148,13 +148,13 @@ The `stroke-linejoin` property can be dynamically controlled through data bindin
 </style>
 <body>
     <svg width="500" height="300" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{datasets}}">
+        {{#each datasets}}
             <polyline class="chart-area"
                       points="{{dataPath}}"
                       fill="{{areaColor}}"
                       stroke="{{lineColor}}"
                       style="stroke-linejoin: {{smoothCorners | ternary: 'round': 'miter'}}"/>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```

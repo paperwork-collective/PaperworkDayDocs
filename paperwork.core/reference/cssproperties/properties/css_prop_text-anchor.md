@@ -95,14 +95,14 @@ The `text-anchor` property can be dynamically controlled through data binding, e
 </style>
 <body>
     <svg width="500" height="300" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{dataPoints}}">
+        {{#each dataPoints}}
             <rect class="bar" x="{{x}}" y="{{y}}" width="{{width}}" height="{{height}}"/>
             <text class="data-label"
                   x="{{labelX}}"
                   y="{{labelY}}"
                   fill="{{textColor}}"
                   style="text-anchor: {{anchorPosition}}">{{value}}</text>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```
@@ -120,13 +120,13 @@ The `text-anchor` property can be dynamically controlled through data binding, e
 </style>
 <body>
     <svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{markers}}">
+        {{#each markers}}
             <circle class="data-point" cx="{{x}}" cy="{{y}}" r="5"/>
             <text class="point-label"
                   x="{{x}}"
                   y="{{y | subtract: 10}}"
                   style="text-anchor: {{if(x &lt; 100, 'start', if(x > 500, 'end', 'middle'))}}">{{label}}</text>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```
@@ -144,7 +144,7 @@ The `text-anchor` property can be dynamically controlled through data binding, e
 </style>
 <body>
     <svg width="500" height="400" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{nodes}}">
+        {{#each nodes}}
             <circle class="node"
                     cx="{{x}}" cy="{{y}}" r="{{radius}}"
                     fill="{{nodeColor}}"/>
@@ -153,7 +153,7 @@ The `text-anchor` property can be dynamically controlled through data binding, e
                   y="{{y}}"
                   fill="{{labelColor}}"
                   style="text-anchor: middle">{{name}}</text>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```

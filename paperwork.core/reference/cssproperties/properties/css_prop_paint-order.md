@@ -124,7 +124,7 @@ The `paint-order` property can be dynamically controlled through data binding, e
 </style>
 <body>
     <svg width="500" height="300" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{headings}}">
+        {{#each headings}}
             <text class="heading-text"
                   x="250"
                   y="{{@index | multiply: 70 | add: 60}}"
@@ -132,7 +132,7 @@ The `paint-order` property can be dynamically controlled through data binding, e
                   stroke="{{outlineColor}}"
                   stroke-width="{{outlineWidth}}"
                   style="paint-order: {{if(emphasized, 'stroke fill', 'normal')}}">{{title}}</text>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```
@@ -150,7 +150,7 @@ The `paint-order` property can be dynamically controlled through data binding, e
 </style>
 <body>
     <svg width="600" height="200" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{badges}}">
+        {{#each badges}}
             <g transform="translate({{@index | multiply: 150 | add: 75}}, 100)">
                 <rect class="badge-bg" x="-60" y="-30" width="120" height="60" rx="10"
                       fill="{{backgroundColor}}" stroke="{{borderColor}}"/>
@@ -161,7 +161,7 @@ The `paint-order` property can be dynamically controlled through data binding, e
                       stroke-width="3"
                       style="paint-order: {{if(highlight, 'stroke fill', 'normal')}}">{{status}}</text>
             </g>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```
@@ -182,7 +182,7 @@ The `paint-order` property can be dynamically controlled through data binding, e
 </style>
 <body>
     <svg width="500" height="350" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{signs}}">
+        {{#each signs}}
             <g transform="translate(250, {{@index | multiply: 100 | add: 70}})">
                 <rect x="-200" y="-40" width="400" height="80" rx="10"
                       fill="{{signBackground}}" stroke="{{signBorder}}" stroke-width="4"/>
@@ -193,7 +193,7 @@ The `paint-order` property can be dynamically controlled through data binding, e
                       stroke-width="{{strokeWidth}}"
                       style="paint-order: {{paintOrder}}">{{message}}</text>
             </g>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```

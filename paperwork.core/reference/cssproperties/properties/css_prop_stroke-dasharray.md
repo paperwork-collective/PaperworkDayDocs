@@ -113,12 +113,12 @@ The `stroke-dasharray` property can be dynamically controlled through data bindi
 </style>
 <body>
     <svg width="400" height="250" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{datasets}}">
+        {{#each datasets}}
             <polyline class="data-line"
                       points="{{points}}"
                       stroke="{{color}}"
                       style="stroke-dasharray: {{dashPattern}}"/>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```
@@ -165,13 +165,13 @@ The `stroke-dasharray` property can be dynamically controlled through data bindi
 </style>
 <body>
     <svg width="400" height="200" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{connections}}">
+        {{#each connections}}
             <line class="status-line"
                   x1="{{x1}}" y1="{{y1}}"
                   x2="{{x2}}" y2="{{y2}}"
                   stroke="{{statusColor}}"
                   style="stroke-dasharray: {{if(active, 'none', '5 3')}}"/>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```

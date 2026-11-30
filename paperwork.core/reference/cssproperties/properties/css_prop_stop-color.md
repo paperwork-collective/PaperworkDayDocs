@@ -14,6 +14,9 @@ has_toc: false
 
 The `stop-color` property specifies the color value at a gradient stop within SVG gradient definitions. This property is essential for creating linear and radial gradients by defining the colors at specific positions along the gradient vector.
 
+{: .important }
+{% raw %}**Known issue:** a bound `stop-color` draws as black, a bound `x1`, `y1`, `x2` or `y2` on a gradient is ignored, and a gradient defined inside a loop does not draw. Examples on this page that do any of these do not yet render as shown. Use literal gradient values, define each gradient once outside the loop, and choose between them with the shape's fill: `fill="{{if(active, 'url(#hot)', 'url(#cold)')}}"`.{% endraw %}
+
 ---
 
 {: .note }
@@ -133,9 +136,9 @@ The `stop-color` property can be dynamically controlled through data binding, en
     <svg width="500" height="300" xmlns="http://www.w3.org/2000/svg">
         <defs>
             <linearGradient id="dataGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-                <template data-bind="{{colorStops}}">
+                {{#each colorStops}}
                     <stop offset="{{position}}%" stop-color="{{color}}"/>
-                </template>
+                {{/each}}
             </linearGradient>
         </defs>
         <rect class="data-viz" width="500" height="300"/>

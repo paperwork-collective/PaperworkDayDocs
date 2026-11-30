@@ -14,6 +14,9 @@ has_toc: false
 
 The `x1`, `y1`, `x2`, and `y2` attributes define the start and end points of a linear gradient vector in SVG. These attributes control the direction and positioning of the gradient, allowing you to create horizontal, vertical, diagonal, and custom-angled gradients.
 
+{: .important }
+{% raw %}**Known issue:** a bound `stop-color` draws as black, a bound `x1`, `y1`, `x2` or `y2` on a gradient is ignored, and a gradient defined inside a loop does not draw. Examples on this page that do any of these do not yet render as shown. Use literal gradient values, define each gradient once outside the loop, and choose between them with the shape's fill: `fill="{{if(active, 'url(#hot)', 'url(#cold)')}}"`.{% endraw %}
+
 ---
 
 <details class='top-toc' markdown="block">
@@ -96,7 +99,7 @@ The gradient position attributes (`x1`, `y1`, `x2`, `y2`) can be dynamically con
 ```html
 <body>
     <svg width="500" height="300" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{gradientBars}}">
+        {{#each gradientBars}}
             <defs>
                 <linearGradient id="grad{{@index}}"
                                 x1="{{x1}}%" y1="{{y1}}%"
@@ -107,7 +110,7 @@ The gradient position attributes (`x1`, `y1`, `x2`, `y2`) can be dynamically con
             </defs>
             <rect x="{{x}}" y="{{y}}" width="{{width}}" height="{{height}}"
                   style="fill: url(#grad{{@index}})"/>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```
@@ -146,7 +149,7 @@ The gradient position attributes (`x1`, `y1`, `x2`, `y2`) can be dynamically con
 ```html
 <body>
     <svg width="500" height="350" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{sections}}">
+        {{#each sections}}
             <defs>
                 <linearGradient id="sectionGrad{{@index}}"
                                 x1="{{horizontal ? '0' : '50'}}%"
@@ -159,7 +162,7 @@ The gradient position attributes (`x1`, `y1`, `x2`, `y2`) can be dynamically con
             </defs>
             <rect x="{{posX}}" y="{{posY}}" width="{{boxWidth}}" height="{{boxHeight}}"
                   style="fill: url(#sectionGrad{{@index}})"/>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```

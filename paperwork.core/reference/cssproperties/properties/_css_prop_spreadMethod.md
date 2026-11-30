@@ -14,6 +14,9 @@ has_toc: false
 
 The `spreadMethod` attribute determines how a gradient behaves beyond its defined start and end points. This SVG attribute controls whether the gradient pads with the final color, reflects back and forth, or repeats the gradient pattern.
 
+{: .important }
+{% raw %}**Known issue:** a bound `stop-color` draws as black, a bound `x1`, `y1`, `x2` or `y2` on a gradient is ignored, and a gradient defined inside a loop does not draw. Examples on this page that do any of these do not yet render as shown. Use literal gradient values, define each gradient once outside the loop, and choose between them with the shape's fill: `fill="{{if(active, 'url(#hot)', 'url(#cold)')}}"`.{% endraw %}
+
 ---
 
 <details class='top-toc' markdown="block">
@@ -109,7 +112,7 @@ The `spreadMethod` attribute can be dynamically controlled through data binding,
 ```html
 <body>
     <svg width="500" height="250" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{backgrounds}}">
+        {{#each backgrounds}}
             <defs>
                 <linearGradient id="stripeGrad{{@index}}" x1="0%" y1="0%" x2="{{patternWidth}}%" y2="0%" spreadMethod="{{repeat ? 'repeat' : 'pad'}}">
                     <stop offset="0%" stop-color="{{primaryColor}}"/>
@@ -120,7 +123,7 @@ The `spreadMethod` attribute can be dynamically controlled through data binding,
             </defs>
             <rect x="{{x}}" y="{{y}}" width="{{width}}" height="{{height}}"
                   style="fill: url(#stripeGrad{{@index}})"/>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```

@@ -14,6 +14,9 @@ has_toc: false
 
 The `stop-opacity` property specifies the opacity (transparency) value at a gradient stop within SVG gradient definitions. This property enables creating gradients that fade to transparent, allowing backgrounds and underlying elements to show through.
 
+{: .important }
+{% raw %}**Known issue:** a bound `stop-color` draws as black, a bound `x1`, `y1`, `x2` or `y2` on a gradient is ignored, and a gradient defined inside a loop does not draw. Examples on this page that do any of these do not yet render as shown. Use literal gradient values, define each gradient once outside the loop, and choose between them with the shape's fill: `fill="{{if(active, 'url(#hot)', 'url(#cold)')}}"`.{% endraw %}
+
 ---
 
 {: .note }
@@ -153,7 +156,7 @@ The `stop-opacity` property can be dynamically controlled through data binding, 
 </style>
 <body>
     <svg width="600" height="250" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{regions}}">
+        {{#each regions}}
             <defs>
                 <linearGradient id="highlightGrad{{@index}}" x1="0%" y1="0%" x2="0%" y2="100%">
                     <stop offset="0%" stop-color="{{color}}" stop-opacity="{{emphasized ? '0.8' : '0.3'}}"/>
@@ -163,7 +166,7 @@ The `stop-opacity` property can be dynamically controlled through data binding, 
             <rect class="highlight-area"
                   x="{{x}}" y="{{y}}" width="{{width}}" height="{{height}}"
                   style="fill: url(#highlightGrad{{@index}})"/>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```

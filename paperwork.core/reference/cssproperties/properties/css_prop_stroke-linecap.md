@@ -96,12 +96,12 @@ The `stroke-linecap` property can be dynamically set through data binding to cre
 </style>
 <body>
     <svg width="500" height="250" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{series}}">
+        {{#each series}}
             <polyline class="chart-line"
                       points="{{dataPoints}}"
                       stroke="{{color}}"
                       style="stroke-linecap: {{lineCapStyle}}; stroke-dasharray: {{dashPattern}}"/>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```
@@ -120,13 +120,13 @@ The `stroke-linecap` property can be dynamically set through data binding to cre
 </style>
 <body>
     <svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{connections}}">
+        {{#each connections}}
             <line class="connector"
                   x1="{{startX}}" y1="{{startY}}"
                   x2="{{endX}}" y2="{{endY}}"
                   stroke="{{statusColor}}"
                   style="stroke-linecap: {{if(active, 'round', 'butt')}}; stroke-dasharray: {{if(active, 'none', '8 4')}}"/>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```
@@ -144,7 +144,7 @@ The `stroke-linecap` property can be dynamically set through data binding to cre
 </style>
 <body>
     <svg width="400" height="250" xmlns="http://www.w3.org/2000/svg">
-        <template data-bind="{{tasks}}">
+        {{#each tasks}}
             <g transform="translate(0, {{@index | multiply: 60}})">
                 <text x="10" y="30" font-size="14">{{taskName}}</text>
                 <line class="progress-track" x1="140" y1="25" x2="380" y2="25" stroke-linecap="round"/>
@@ -152,7 +152,7 @@ The `stroke-linecap` property can be dynamically set through data binding to cre
                       stroke="{{progressColor}}"
                       style="stroke-linecap: {{if(progress > 95, 'round', 'butt')}}"/>
             </g>
-        </template>
+        {{/each}}
     </svg>
 </body>
 ```
