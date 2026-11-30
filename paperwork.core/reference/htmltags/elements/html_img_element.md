@@ -250,7 +250,7 @@ The `width` and `height` attributes accept **integer pixel values** declaring th
 
 An image that does not fit the space left, but fits on a fresh page, moves there at its own size. An image is never split across pages.
 
-- **No height set:** an image that starts at the top of a page and is taller than the page is made smaller to fit, keeping its proportions. A message is written to the trace log.
+- **No height set:** an image that starts at the top of a page and is taller than the page is made smaller to fit, keeping its proportions. A message is written to the trace log, shown when the log level includes messages.
 - **Height set:** the image keeps that height and is clipped at the bottom of the page, with a warning in the log.
 - **Minimum scale:** an image is never made smaller than the minimum scale reduction (the `Scryber:Imaging:MinimumScaleReduction` setting, 0.249 by default). Beyond that it is clipped and reported.
 
