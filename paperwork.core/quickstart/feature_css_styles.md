@@ -298,7 +298,7 @@ These are valid CSS properties when styling SVG elements.
 | [stroke-linejoin](/paperwork.core/reference/cssproperties/properties/css_prop_stroke-linejoin) | **Supported** | `miter`, `round`, `bevel` |
 | [stroke-opacity](/paperwork.core/reference/cssproperties/properties/css_prop_stroke-opacity) | **Supported** | |
 | [stop-color](/paperwork.core/reference/cssproperties/properties/css_prop_stop-color) | **Supported** | For gradient stops |
-| [stop-opacity](/paperwork.core/reference/cssproperties/properties/css_prop_stop-opacity) | **Supported** | For gradient stops |
+| [stop-opacity](/paperwork.core/reference/cssproperties/properties/css_prop_stop-opacity) | **Not supported** | Accepted, but every stop is drawn fully opaque |
 | [paint-order](/paperwork.core/reference/cssproperties/properties/css_prop_paint-order) | **Supported** | |
 | [text-anchor](/paperwork.core/reference/cssproperties/properties/css_prop_text-anchor) | **Supported** | `start`, `middle`, `end` |
 | [dominant-baseline](/paperwork.core/reference/cssproperties/properties/css_prop_dominant-baseline) | **Supported** | |

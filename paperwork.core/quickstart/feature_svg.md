@@ -111,7 +111,7 @@ SVG content can be included in a template in three ways:
 |---------|-----|---------|-------|
 | [Linear Gradient](/paperwork.core/reference/svgelements/elements/svg_linearGradient_element) | `<linearGradient>` | **Supported** | Colour transitions along a line; multiple stops; `gradientUnits`, `x1`, `y1`, `x2`, `y2` |
 | [Radial Gradient](/paperwork.core/reference/svgelements/elements/svg_radialGradient_element) | `<radialGradient>` | **Supported** | Colour transitions from a centre point; `cx`, `cy`, `r`, `fx`, `fy` |
-| [Gradient Stop](/paperwork.core/reference/svgelements/elements/svg_stop_element) | `<stop>` | **Supported** | `offset`, `stop-color`, `stop-opacity` |
+| [Gradient Stop](/paperwork.core/reference/svgelements/elements/svg_stop_element) | `<stop>` | **Supported** | `offset`, `stop-color`. `stop-opacity` is not supported |
 | [Pattern](/paperwork.core/reference/svgelements/elements/svg_pattern_element) | `<pattern>` | **Supported** | Repeating tile pattern used as a fill |
 | [Marker](/paperwork.core/reference/svgelements/elements/svg_marker_element) | `<marker>` | **Supported** | Arrowheads and line-end decorators; `markerStart`, `markerMid`, `markerEnd` |
 
