@@ -39,7 +39,9 @@ Open the document you were sent, fill in the fields and save the PDF. About two 
 
 <div class="pw-shot"><span class="pw-shot-id">V2</span><span class="pw-shot-what">The Fill in panel open beside the document, with a text field, a date and a choice filled in.</span><span class="pw-shot-file">assets/images/viewer/v02-fill-in-panel.png</span></div>
 
-**4. Fill them in.** The document shows your values, so you can see the result before you save it. Some fields are required: those need a value, and the others can be left as they are.
+**4. Fill them in, then choose Create document.** The document is made from your values, so you can check it before you save it. To change a value, edit it and choose **Update document**. Some fields are required: those need a value, and the others can be left as they are. If a password has to be set first, the button says **Continue**.
+
+![The Fill in the details form, with a company and an invoice month chosen and the Update document button](/assets/images/viewer/v16-fill-in.png){: .pw-img }
 
 <div class="pw-shot"><span class="pw-shot-id">V21</span><span class="pw-shot-what">A required field left empty, showing the message that asks for a value.</span><span class="pw-shot-file">assets/images/viewer/v21-required-field.png</span></div>
 
@@ -49,7 +51,7 @@ Open the document you were sent, fill in the fields and save the PDF. About two 
 
 <div class="pw-shot"><span class="pw-shot-id">V3</span><span class="pw-shot-what">A document with a picture field and a map field filled in.</span><span class="pw-shot-file">assets/images/viewer/v03-image-and-map-fields.png</span></div>
 
-**5. Check the pages.** Scroll through the document, and use the zoom controls to read the detail. If the side panel is available, it shows the pages as thumbnails and the outline of the document.
+**5. Check the pages.** Once the document is made, scroll through it, and use the zoom controls to read the detail. If the side panel is available, it shows the pages as thumbnails and the outline of the document.
 
 **6. Choose Download.** The PDF is saved to your computer, ready to print, attach to an email or file.
 
@@ -79,7 +81,7 @@ The same steps work on a phone. The screen is narrower, so the toolbar and panel
 
 ## Check it worked
 
-- The document shows your values, not the example values.
+- After you choose **Create document** or **Update document**, the document shows your values, not the example values.
 - The downloaded PDF opens and matches what you saw on the screen.
 
 ## If something is wrong
