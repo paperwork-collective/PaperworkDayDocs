@@ -25,7 +25,7 @@ If someone sees a sign-in prompt, a "not available to you" message, missing cont
 - It starts when it scrolls into view, and the first one on a page can take a few seconds. Wait a moment.
 - Check the script is loaded: `https://paperwork.vu/er.js`.
 - Each viewer on a page needs its own `data-pw-container` name.
-- Check the template id is written `owner:name`, for example `paperwork:invoice-sample`.
+- Check the template id is written `owner:name`, for example `paperwork:invoice-summary`.
 
 <div class="pw-shot"><span class="pw-shot-id">V35</span><span class="pw-shot-what">An embedded viewer that is empty because its script did not load, with the console open.</span><span class="pw-shot-file">assets/images/viewer/v35-empty-embed.png</span></div>
 

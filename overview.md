@@ -53,22 +53,22 @@ That makes a template portable, which gives you two ways to work.
 
 ### Published
 
-Publish the template, then use its id from anywhere. The examples below all use the same published invoice summary, `paperwork:invoice-sample`. Two of its fields are set in each example: the company's name (`name`) and the month (`invoiceMonth`, 1 to 12). A third, `companyCode`, is required and uses its default when it is not given. Each field is set by the id it was given in the Designer.
+Publish the template, then use its id from anywhere. The examples below all use the same published invoice summary, `paperwork:invoice-summary`. Its two fields are set in each example: the client account (`companyCode`, `acme` or `globex`) and the month (`invoiceMonth`, 1 to 12). Each field is set by the id it was given in the Designer.
 
 Here it is, live. Use **Fill in** to change the company or the month.
 
-<div class="pdf-container" style="margin-bottom:20px" data-pw-container="overview-invoice" data-pw-template="paperwork:invoice-sample" data-pw-ui="Minimal" data-pw-zoom="FullWidth" data-pw-actions="Download,FillFields,ViewCode" data-pw-height="520px"></div>
+<div class="pdf-container" style="margin-bottom:20px" data-pw-container="overview-invoice" data-pw-template="paperwork:invoice-summary" data-pw-ui="Minimal" data-pw-zoom="FullWidth" data-pw-actions="Download,FillFields,ViewCode" data-pw-height="520px"></div>
 
 **In the Viewer.** Send a link. People open it, check the details, and download the PDF, on any device.
 
 ```text
-https://paperwork.vu/paperwork/invoice-sample?name=Acme&invoiceMonth=3
+https://paperwork.vu/paperwork/invoice-summary?companyCode=acme&invoiceMonth=3
 ```
 
 **In a frame.** Put the same link in an iframe on a page you already have, such as an intranet or a client portal. Viewer options, such as `ui`, go in the same link.
 
 ```html
-<iframe src="https://paperwork.vu/paperwork/invoice-sample?name=Acme&invoiceMonth=3&ui=Minimal"
+<iframe src="https://paperwork.vu/paperwork/invoice-summary?companyCode=acme&invoiceMonth=3&ui=Minimal"
         width="100%" height="800" title="Monthly invoice"></iframe>
 ```
 
@@ -80,8 +80,8 @@ https://paperwork.vu/paperwork/invoice-sample?name=Acme&invoiceMonth=3
 <script>
   pw.show({
     name: 'invoice',
-    template: 'paperwork:invoice-sample',
-    fields: { name: 'Acme', invoiceMonth: '3' }
+    template: 'paperwork:invoice-summary',
+    fields: { companyCode: 'acme', invoiceMonth: '3' }
   });
 </script>
 ```
@@ -89,8 +89,8 @@ https://paperwork.vu/paperwork/invoice-sample?name=Acme&invoiceMonth=3
 **From the command line.** Make the document in a script, a scheduled job or a pipeline.
 
 ```bash
-paperwork generate --template paperwork:invoice-sample \
-  --field name=Acme --field invoiceMonth=3 \
+paperwork generate --template paperwork:invoice-summary \
+  --field companyCode=acme --field invoiceMonth=3 \
   --output acme-march.pdf
 ```
 
@@ -129,7 +129,7 @@ pw.show({
   layouts: [{ name: 'main', content: invoiceHtml, format: 'html' }],
   styles:  [{ name: 'invoice.css', content: invoiceCss, format: 'css' }],
   datas:   [{ name: 'model', content: JSON.stringify(invoice), format: 'json' }],
-  fields:  { name: 'Acme', invoiceMonth: '3' }
+  fields:  { companyCode: 'acme', invoiceMonth: '3' }
 });
 ```
 

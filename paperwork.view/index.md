@@ -20,9 +20,7 @@ Because the document is made in the visitor's browser, each visitor gets their o
 
 Open it directly at [paperwork.vu](https://paperwork.vu/).
 
-<div class="pw-shot"><span class="pw-shot-id">V17</span><span class="pw-shot-what">paperwork.vu opened by someone who is not signed in.</span><span class="pw-shot-file">assets/images/viewer/v17-home-signed-out.png</span></div>
-
-<div class="pw-shot"><span class="pw-shot-id">V1</span><span class="pw-shot-what">A document open in the Viewer, default look: the toolbar across the top, the pages below.</span><span class="pw-shot-file">assets/images/viewer/v01-document-open.png</span></div>
+![An expense claim open in the Viewer: the toolbar across the top and the document below](/assets/images/viewer/v01-document-open.png){: .pw-img }
 
 ## Which of these are you?
 

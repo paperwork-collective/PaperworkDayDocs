@@ -69,7 +69,7 @@ Shows a template, or your own content, in a viewer.
 A published template:
 
 ```javascript
-pw.show({ name: 'invoice', template: 'paperwork:invoice-sample' });
+pw.show({ name: 'invoice', template: 'paperwork:invoice-summary' });
 ```
 
 A template in a private collection:

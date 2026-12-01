@@ -26,14 +26,14 @@ Share a published template as a web address. You will fill its fields from the l
 **1. Make the link.** A published template opens in the Viewer at an address made of its owner and its name:
 
 ```text
-https://paperwork.vu/paperwork/invoice-sample
+https://paperwork.vu/paperwork/invoice-summary
 ```
 
 There are three shapes of link:
 
 | Shape | Looks like | Use it for |
 |---|---|---|
-| Owner and template | `https://paperwork.vu/paperwork/invoice-sample` | A public or personal template. |
+| Owner and template | `https://paperwork.vu/paperwork/invoice-summary` | A public or personal template. |
 | Collection and template | `https://paperwork.vu/acme/hr/offer-letter` | A template in a collection. The collection `acme:hr` is written `acme/hr`. |
 | Template id only | `https://paperwork.vu/Ab12Cd34Ef56Gh78Ij90` | The older form of link. See below. |
 
@@ -47,18 +47,18 @@ Open the template in the Viewer and choose **More** > **Copy link** to get its a
 **2. Fill fields from the link.** Add each field's id and value after a `?`, joined with `&`. The ids are the ones given to the fields in the Designer:
 
 ```text
-https://paperwork.vu/paperwork/invoice-sample?name=Globex&invoiceMonth=3
+https://paperwork.vu/paperwork/invoice-summary?companyCode=globex&invoiceMonth=11
 ```
 
 {: .warning }
 > **A link can set any field.** Anyone who has the link can change a value in it, including a value you would prefer to leave fixed, and that includes fields you only meant to be set in the Designer. Use a link to give a starting value. Do not rely on it to keep a value from being changed.
 
-<div class="pw-shot"><span class="pw-shot-id">V16</span><span class="pw-shot-what">The invoice open for Globex and March, with the link in the address bar.</span><span class="pw-shot-file">assets/images/viewer/v16-link-with-values.png</span></div>
+![The invoice summary open for Globex Corporation and November](/assets/images/viewer/v16-link-with-values.png){: .pw-img }
 
 **3. Choose what the visitor sees.** Add the [viewer options](/paperwork.view/options.html) in the same way:
 
 ```text
-https://paperwork.vu/paperwork/invoice-sample?ui=Minimal&zoom=FullWidth
+https://paperwork.vu/paperwork/invoice-summary?ui=Minimal&zoom=FullWidth
 ```
 
 | Parameter | Values |

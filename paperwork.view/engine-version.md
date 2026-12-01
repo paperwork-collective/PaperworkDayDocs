@@ -33,10 +33,10 @@ You do not need to do anything for this to happen. You only need this page to co
 **1. Add `engine` and a version to the link.**
 
 ```text
-https://paperwork.vu/paperwork/invoice-sample?engine=9.9.0
+https://paperwork.vu/paperwork/invoice-summary?engine=9.11.0
 ```
 
-The version is written as three or four numbers separated by dots, such as `9.9.0`.
+The version is written as three or four numbers separated by dots, such as `9.11.0`.
 
 <div class="pw-shot"><span class="pw-shot-id">V38</span><span class="pw-shot-what">The same template opened with the default engine and with the engine parameter set to an earlier version.</span><span class="pw-shot-file">assets/images/viewer/v38-engine-param.png</span></div>
 
@@ -47,6 +47,8 @@ The version is written as three or four numbers separated by dots, such as `9.9.
 Open the browser console. The Viewer logs which engine it used, and whether it was asked for in the address or recorded by the template.
 
 If that engine is not available, the Viewer uses its own and shows a note: "This template was published on Paperwork {version}, which isn't available here, so it was created with {the Viewer's version}."
+
+If the version you asked for in the link is not available, the note reads: "Paperwork {version} isn't available here, so this was created with {the Viewer's version}."
 
 ## Next
 

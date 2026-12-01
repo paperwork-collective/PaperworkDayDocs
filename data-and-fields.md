@@ -42,7 +42,7 @@ Every field has a default value, stored in the template. A value you set when yo
 | You are using | Set a field with |
 |---|---|
 | The Designer preview | **Field values** |
-| The [Viewer](/paperwork.view/) from a link | The field id and value after a `?`, such as `?name=Globex`. See [Link to a document](/paperwork.view/links.html). |
+| The [Viewer](/paperwork.view/) from a link | The field id and value after a `?`, such as `?companyCode=globex`. See [Link to a document](/paperwork.view/links.html). |
 | The Viewer from JavaScript | A `fields` object. See [Embed with JavaScript](/paperwork.view/javascript.html). |
 | The [command line](/paperwork.cli/generate.html) | `--field date=2026-04-01` |
 | [Paperwork.Core](/paperwork.core/quickstart/builder) | `WithField("date", "2026-04-01")` |

@@ -29,7 +29,7 @@ Open the document you were sent, fill in the fields and save the PDF. About two 
 
 **1. Open the link.** The document appears on the page, already made from its template.
 
-<div class="pw-shot"><span class="pw-shot-id">V1</span><span class="pw-shot-what">A document open in the Viewer with the default look: the toolbar across the top and the document below.</span><span class="pw-shot-file">assets/images/viewer/v01-document-open.png</span></div>
+![An expense claim open in the Viewer: the toolbar across the top and the document below](/assets/images/viewer/v01-document-open.png){: .pw-img }
 
 **2. Sign in if you are asked.** Choose Microsoft, Google or GitHub, and sign in as you normally would. Paperwork never sees your password.
 
