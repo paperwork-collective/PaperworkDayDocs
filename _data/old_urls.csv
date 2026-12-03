@@ -452,8 +452,8 @@ paperwork.core/reference/selectors/css_universal_selector.html,/paperwork.core/r
 paperwork.core/reference/standards/iso8601.html,/paperwork.core/reference/
 paperwork.core/reference/structure.html,/paperwork.core/reference/
 paperwork.core/reference/styles.html,/paperwork.core/template-config/styles.html
-paperwork.core/reference/styles/borders.html,/paperwork.core/reference/cssproperties/
-paperwork.core/reference/styles/colors.html,/paperwork.core/reference/cssproperties/
+paperwork.core/reference/styles/borders.html,/paperwork.core/reference/cssproperties/properties/css_prop_border.html
+paperwork.core/reference/styles/colors.html,/paperwork.core/reference/cssproperties/properties/css_prop_color.html
 paperwork.core/reference/styles/fonts.html,/paperwork.core/learning/05-typography/
 paperwork.core/reference/styles/gradients.html,/paperwork.core/reference/cssproperties/
 paperwork.core/reference/styles/sizing.html,/paperwork.core/reference/cssproperties/
@@ -576,7 +576,7 @@ reference/htmlattributes/data-icon.html,/paperwork.core/reference/htmlattributes
 reference/htmlattributes/data-id.html,/paperwork.core/reference/htmlattributes/
 reference/htmlattributes/data-img.html,/paperwork.core/reference/htmlattributes/attributes/attr_data_img.html
 reference/htmlattributes/data-style-identifier.html,/paperwork.core/reference/htmlattributes/attributes/attr_data_style_identifier.html
-reference/htmlattributes/data-template.html,/paperwork.core/reference/htmlattributes/
+reference/htmlattributes/data-template.html,/paperwork.core/reference/htmlattributes/attributes/attr_data_template.html
 reference/htmlattributes/data-test.html,/paperwork.core/reference/htmlattributes/attributes/attr_data_test.html
 reference/htmlattributes/http-equiv.html,/paperwork.core/reference/htmlattributes/attributes/attr_http_equiv.html
 reference/htmlattributes/style.html,/paperwork.core/reference/htmlattributes/attributes/attr_style.html
@@ -639,12 +639,12 @@ reference/security/permissions.html,/paperwork.core/reference/
 reference/standards/bcp47.html,/paperwork.core/reference/
 reference/standards/iso8601.html,/paperwork.core/reference/
 reference/styles.html,/paperwork.core/template-config/styles.html
-reference/styles/borders.html,/paperwork.core/reference/cssproperties/
+reference/styles/borders.html,/paperwork.core/reference/cssproperties/properties/css_prop_border.html
 reference/styles/collection.html,/paperwork.core/reference/cssproperties/
-reference/styles/colors.html,/paperwork.core/reference/cssproperties/
+reference/styles/colors.html,/paperwork.core/reference/cssproperties/properties/css_prop_color.html
 reference/styles/fonts.html,/paperwork.core/learning/05-typography/
 reference/styles/gradients.html,/paperwork.core/reference/cssproperties/
-reference/styles/list-styles.html,/paperwork.core/reference/cssproperties/
+reference/styles/list-styles.html,/paperwork.core/reference/cssproperties/properties/css_prop_list-style.html
 reference/styles/lists.html,/paperwork.core/reference/cssproperties/
 reference/styles/media.html,/paperwork.core/reference/cssproperties/
 reference/styles/opacity.html,/paperwork.core/reference/cssproperties/properties/css_prop_opacity.html
@@ -662,7 +662,7 @@ reference/svgattributes/attributes/svg_attr_font-size.html,/paperwork.core/refer
 reference/svgattributes/attributes/svg_attr_fr.html,/paperwork.core/reference/svgattributes/
 reference/svgattributes/attributes/svg_attr_stop-opacity.html,/paperwork.core/reference/svgattributes/
 reference/svgattributes/attributes/svg_attr_width.html,/paperwork.core/reference/htmlattributes/attributes/attr_width_height.html
-reference/svgelements/elements/svg_markers_element.html,/paperwork.core/reference/svgelements/
+reference/svgelements/elements/svg_markers_element.html,/paperwork.core/reference/svgelements/elements/svg_marker_element.html
 reference/svgelements/title.html,/paperwork.core/reference/svgelements/
 reference/svgtags.html,/paperwork.core/reference/svgelements/
 reference/svgtags/a.html,/paperwork.core/reference/svgelements/elements/svg_a_element.html
@@ -677,7 +677,7 @@ reference/svgtags/linearGradient.html,/paperwork.core/reference/svgelements/elem
 reference/svgtags/lineargradient.html,/paperwork.core/reference/svgelements/elements/svg_linearGradient_element.html
 reference/svgtags/marker.html,/paperwork.core/reference/svgelements/elements/svg_marker_element.html
 reference/svgtags/pattern.html,/paperwork.core/reference/svgelements/elements/svg_pattern_element.html
-reference/svgtags/patterns.html,/paperwork.core/reference/svgelements/
+reference/svgtags/patterns.html,/paperwork.core/reference/svgelements/elements/svg_pattern_element.html
 reference/svgtags/polygon.html,/paperwork.core/reference/svgelements/elements/svg_polygon_element.html
 reference/svgtags/polyline.html,/paperwork.core/reference/svgelements/elements/svg_polyline_element.html
 reference/svgtags/shapes.html,/paperwork.core/reference/svgelements/
