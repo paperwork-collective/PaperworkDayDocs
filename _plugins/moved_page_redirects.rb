@@ -14,6 +14,10 @@ require 'set'
 #
 # The redirects are derived from the pages themselves, so there is no list to maintain: remove a
 # section from MOVED (or delete this file) once the old URLs no longer need to work.
+#
+# Older addresses that can't be derived (renamed pages, retired folders) are listed in
+# _data/old_urls.csv, one `file,to` row each: the old file to write and the page it goes to.
+# A row whose old address is already a page, or whose target no longer exists, is skipped.
 module PaperworkDocs
   class MovedPageRedirects < Jekyll::Generator
     safe true
@@ -45,9 +49,33 @@ module PaperworkDocs
 
       stubs.each { |old_html, new_url| site.pages << stub(site, old_html, new_url) }
       Jekyll.logger.info 'Redirects:', "#{stubs.size} moved-page redirects generated"
+      add_listed(site)
     end
 
     private
+
+    def add_listed(site)
+      taken = site.pages.map(&:url).to_set
+      added = 0
+
+      Array(site.data['old_urls']).each do |row|
+        old_html = row['file'].to_s
+        target = row['to'].to_s
+        old_url = "/#{old_html}".sub(%r{/index\.html\z}, '/')
+        next if old_html.empty? || taken.include?(old_url)
+
+        unless taken.include?(target)
+          Jekyll.logger.warn 'Redirects:', "no page at #{target}, skipped /#{old_html}"
+          next
+        end
+
+        site.pages << stub(site, old_html, target)
+        taken << old_url
+        added += 1
+      end
+
+      Jekyll.logger.info 'Redirects:', "#{added} listed redirects generated"
+    end
 
     def stub(site, old_html, new_url)
       dir = File.dirname(old_html)

@@ -33,7 +33,7 @@ Perform mathematical calculations on numeric values.
 | [*](./multiplication) | Multiplication | 4 | `{% raw %}{{model.quantity * model.price}}{% endraw %}` |
 | [/](./division) | Division | 4 | `{% raw %}{{model.total / model.count}}{% endraw %}` |
 | [%](./modulus) | Modulus (remainder) | 4 | `{% raw %}{{model.index % 2}}{% endraw %}` |
-| [^](./power) | Exponentiation | 3 | `{% raw %}{{model.base ^ model.exponent}}{% endraw %}` |
+| [&#94;](./power) | Exponentiation | 3 | `{% raw %}{{model.base ^ model.exponent}}{% endraw %}` |
 
 ---
 
