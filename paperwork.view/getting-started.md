@@ -34,7 +34,7 @@ https://paperwork.vu/paperwork/invoice-summary
 
 The Viewer opens an invoice summary, made in your browser, for the template's defaults: Acme Ltd, March.
 
-<div class="pw-shot"><span class="pw-shot-id">V39</span><span class="pw-shot-what">The invoice-summary template open in the Viewer, with the default company.</span><span class="pw-shot-file">assets/images/viewer/v39-invoice-summary.png</span></div>
+![The invoice summary open in the Viewer for Acme Ltd and March, with the default settings](/assets/images/viewer/v39-invoice-summary.png){: .pw-img }
 
 ## 2. Fill a field from the link
 
