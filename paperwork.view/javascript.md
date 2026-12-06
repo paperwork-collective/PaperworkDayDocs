@@ -32,7 +32,7 @@ Use the `pw` object to place a viewer, choose the template at run time, send you
 
 **2. Use the functions you need.** Each is described below.
 
-<div class="pw-shot"><span class="pw-shot-id">V37</span><span class="pw-shot-what">A page with its own buttons that choose a template and fill in values, and the viewer showing the result.</span><span class="pw-shot-file">assets/images/viewer/v37-javascript-page.png</span></div>
+![A page with its own buttons that choose a template and fill in values, and the viewer showing the result](/assets/images/viewer/v37-javascript-page.png){: .pw-img }
 
 ## pw.init
 

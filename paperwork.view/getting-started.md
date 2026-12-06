@@ -68,7 +68,7 @@ Here it is, working:
 
 <div class="pdf-container" style="margin-bottom:20px" data-pw-container="gs-invoice" data-pw-template="paperwork:invoice-summary" data-pw-ui="Minimal" data-pw-zoom="FullWidth" data-pw-height="520px"></div>
 
-<div class="pw-shot"><span class="pw-shot-id">V12</span><span class="pw-shot-what">A web page with the invoice open inside it, between a heading and some text.</span><span class="pw-shot-file">assets/images/viewer/v12-embed-on-page.png</span></div>
+![A web page with the invoice open inside it, between a heading and some text](/assets/images/viewer/v12-embed-on-page.png){: .pw-img }
 
 ## Check it worked
 

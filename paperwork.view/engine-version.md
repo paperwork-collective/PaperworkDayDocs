@@ -40,7 +40,7 @@ The version is written as three or four numbers separated by dots, such as `9.11
 
 <div class="pw-shot"><span class="pw-shot-id">V38</span><span class="pw-shot-what">The same template opened with the default engine and with the engine parameter set to an earlier version.</span><span class="pw-shot-file">assets/images/viewer/v38-engine-param.png</span></div>
 
-<div class="pw-shot"><span class="pw-shot-id">V15</span><span class="pw-shot-what">The note shown when the engine a template was published on is not available.</span><span class="pw-shot-file">assets/images/viewer/v15-engine-unavailable.png</span></div>
+![The note shown when the engine a template was published on is not available](/assets/images/viewer/v15-engine-unavailable.png){: .pw-img }
 
 ## Check it worked
 

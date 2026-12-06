@@ -40,7 +40,7 @@ There are three shapes of link:
 {: .note }
 > **Older links keep working.** Before templates had an owner and a name, a template was found by one long id. If your intranet, emails or documents still hold a link like that, it still opens the template, and you do not need to change it. New links should use the owner and template form, which is easier to read and to recognise.
 
-<div class="pw-shot"><span class="pw-shot-id">V32</span><span class="pw-shot-what">The More menu open in the Viewer with Copy link chosen.</span><span class="pw-shot-file">assets/images/viewer/v32-copy-link.png</span></div>
+![The More menu open in the Viewer with Copy link chosen](/assets/images/viewer/v32-copy-link.png){: .pw-img }
 
 Open the template in the Viewer and choose **More** > **Copy link** to get its address, when that action is available. See [Viewer options](/paperwork.view/options.html).
 

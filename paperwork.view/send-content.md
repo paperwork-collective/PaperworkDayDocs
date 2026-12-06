@@ -60,7 +60,7 @@ pw.show({
 });
 ```
 
-<div class="pw-shot"><span class="pw-shot-id">V36</span><span class="pw-shot-what">A viewer showing a document made from HTML, CSS and JSON sent from the page.</span><span class="pw-shot-file">assets/images/viewer/v36-own-content.png</span></div>
+![A viewer showing a document made from HTML, CSS and JSON sent from the page](/assets/images/viewer/v36-own-content.png){: .pw-img }
 
 ## Check it worked
 

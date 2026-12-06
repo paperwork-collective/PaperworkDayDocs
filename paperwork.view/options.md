@@ -26,7 +26,7 @@ A preset that sets the zoom, actions and side panel together. You can still chan
 | `Minimal` | `FullPage` | None | None | A clean read-only view with no controls. |
 | `Sample` | `FullPage` | All | Closed | Showing off a template, with every action available. |
 
-<div class="pw-shot"><span class="pw-shot-id">V7</span><span class="pw-shot-what">The same document three times: ui=Default, ui=Minimal and ui=Sample, each with its toolbar.</span><span class="pw-shot-file">assets/images/viewer/v07-ui-presets.png</span></div>
+![The same document three times: ui=Default, ui=Minimal and ui=Sample, each with its toolbar](/assets/images/viewer/v07-ui-presets.png){: .pw-img }
 
 ## zoom
 
@@ -37,7 +37,7 @@ A preset that sets the zoom, actions and side panel together. You can still chan
 | `Hidden` | Hide the zoom controls. |
 | A number | A zoom percentage, such as `75`. |
 
-<div class="pw-shot"><span class="pw-shot-id">V8</span><span class="pw-shot-what">The same document at zoom=FullPage and zoom=FullWidth.</span><span class="pw-shot-file">assets/images/viewer/v08-zoom.png</span></div>
+![The same document at zoom=FullPage and zoom=FullWidth](/assets/images/viewer/v08-zoom.png){: .pw-img }
 
 ## sidebar
 
@@ -49,7 +49,7 @@ A preset that sets the zoom, actions and side panel together. You can still chan
 | `Properties` | Open on the document details. |
 | `None` | No side panel at all. |
 
-<div class="pw-shot"><span class="pw-shot-id">V9</span><span class="pw-shot-what">The side panel open on Thumbs, Outline and Properties.</span><span class="pw-shot-file">assets/images/viewer/v09-sidebar.png</span></div>
+![The side panel open on Thumbs, Outline and Properties](/assets/images/viewer/v09-sidebar.png){: .pw-img }
 
 ## actions
 
@@ -66,15 +66,15 @@ A preset that sets the zoom, actions and side panel together. You can still chan
 
 The **More** menu is hidden when none of its four actions are on. If you do not give `actions`, an embedded viewer shows `Download` and `FillFields`, and a viewer opened directly shows everything.
 
-<div class="pw-shot"><span class="pw-shot-id">V4</span><span class="pw-shot-what">The More menu open with all four of its actions.</span><span class="pw-shot-file">assets/images/viewer/v04-more-menu.png</span></div>
+![The More menu open with all four of its actions](/assets/images/viewer/v04-more-menu.png){: .pw-img }
 
-<div class="pw-shot"><span class="pw-shot-id">V31</span><span class="pw-shot-what">The same document with actions=None and with the default Download and Fill in buttons.</span><span class="pw-shot-file">assets/images/viewer/v31-actions.png</span></div>
+![The same document with actions=None and with the default Download and Fill in buttons](/assets/images/viewer/v31-actions.png){: .pw-img }
 
 ## theme
 
 `light` or `dark` fixes the colours of the viewer and hides its own light and dark switch. Without it the visitor's own choice, or their system setting, is used. Any other single word is added as a class to the viewer's page, so you can target it from your own styles.
 
-<div class="pw-shot"><span class="pw-shot-id">V10</span><span class="pw-shot-what">The same document with theme=light and theme=dark.</span><span class="pw-shot-file">assets/images/viewer/v10-theme.png</span></div>
+![The same document with theme=light and theme=dark](/assets/images/viewer/v10-theme.png){: .pw-img }
 
 ## library
 
@@ -92,7 +92,7 @@ Which sign-in choices the viewer shows to a visitor who needs to sign in.
 | `None` | Show no sign-in choices. |
 | A list | Show only the ones named, separated by commas, such as `Google,GitHub`. |
 
-<div class="pw-shot"><span class="pw-shot-id">V14</span><span class="pw-shot-what">The sign-in choices shown with auth=All, and with a shorter list.</span><span class="pw-shot-file">assets/images/viewer/v14-sign-in-choices.png</span></div>
+![The sign-in choices shown with auth=All, and with a shorter list](/assets/images/viewer/v14-sign-in-choices.png){: .pw-img }
 
 ## On a phone
 
@@ -103,4 +103,4 @@ If you want a clean viewer on a phone that still has its actions, use `sidebar=N
 {: .note }
 > This is how the viewer behaves today, and it may change. Check your embed on a phone before you publish it.
 
-<div class="pw-shot"><span class="pw-shot-id">V11</span><span class="pw-shot-what">An embedded viewer on a phone (390 pixels wide) with ui=Minimal, and the same with sidebar=None.</span><span class="pw-shot-file">assets/images/viewer/v11-phone-minimal.png</span></div>
+![An embedded viewer on a phone (390 pixels wide) with ui=Minimal, and the same with sidebar=None](/assets/images/viewer/v11-phone-minimal.png){: .pw-img }

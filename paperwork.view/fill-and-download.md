@@ -33,7 +33,7 @@ Open the document you were sent, fill in the fields and save the PDF. About two 
 
 **2. Sign in if you are asked.** Choose Microsoft, Google or GitHub, and sign in as you normally would. Paperwork never sees your password.
 
-<div class="pw-shot"><span class="pw-shot-id">V14</span><span class="pw-shot-what">The sign-in choices: Microsoft, Google and GitHub.</span><span class="pw-shot-file">assets/images/viewer/v14-sign-in-choices.png</span></div>
+![The sign-in choices: Microsoft, Google and GitHub](/assets/images/viewer/v14-sign-in-choices.png){: .pw-img }
 
 **3. Choose Fill in.** The fields for this document open. Each one is a value that changes from one document to the next, such as a name, a date or a choice from a list.
 
@@ -69,15 +69,15 @@ If your document has a **More** menu, it can hold some of these:
 
 Which of these you see is decided by whoever put the document on the page, so you may see fewer.
 
-<div class="pw-shot"><span class="pw-shot-id">V4</span><span class="pw-shot-what">The More menu open, with Copy link, Open in a new tab and Document details.</span><span class="pw-shot-file">assets/images/viewer/v04-more-menu.png</span></div>
+![The More menu open, with Copy link, Open in a new tab and Document details](/assets/images/viewer/v04-more-menu.png){: .pw-img }
 
-<div class="pw-shot"><span class="pw-shot-id">V5</span><span class="pw-shot-what">Document details open in the side panel.</span><span class="pw-shot-file">assets/images/viewer/v05-document-details.png</span></div>
+![Document details open in the side panel](/assets/images/viewer/v05-document-details.png){: .pw-img }
 
 ## On a phone
 
 The same steps work on a phone. The screen is narrower, so the toolbar and panels are smaller.
 
-<div class="pw-shot"><span class="pw-shot-id">V24</span><span class="pw-shot-what">The document and the Fill in panel on a phone (390 pixels wide).</span><span class="pw-shot-file">assets/images/viewer/v24-phone-fill-in.png</span></div>
+![The document and the Fill in panel on a phone (390 pixels wide)](/assets/images/viewer/v24-phone-fill-in.png){: .pw-img }
 
 ## Check it worked
 

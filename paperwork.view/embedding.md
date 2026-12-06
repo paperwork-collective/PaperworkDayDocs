@@ -37,9 +37,9 @@ Put the Viewer on a web page with one script and an empty element described by `
 
 **2. Open the page.** When it loads, the library finds every element with `data-pw-container` and places the viewer inside it. A viewer is only started when its element scrolls into view, so a page with several of them stays quick, including on a phone.
 
-<div class="pw-shot"><span class="pw-shot-id">V29</span><span class="pw-shot-what">An intranet page with a document open in it, between a heading and some text.</span><span class="pw-shot-file">assets/images/viewer/v29-intranet-embed.png</span></div>
+![An intranet page with a document open in it, between a heading and some text](/assets/images/viewer/v29-intranet-embed.png){: .pw-img }
 
-<div class="pw-shot"><span class="pw-shot-id">V30</span><span class="pw-shot-what">A page with two viewers, each with its own name, one below the other.</span><span class="pw-shot-file">assets/images/viewer/v30-two-viewers.png</span></div>
+![A page with two viewers, each with its own name, one below the other](/assets/images/viewer/v30-two-viewers.png){: .pw-img }
 
 ## The attributes
 
