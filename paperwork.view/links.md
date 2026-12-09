@@ -80,7 +80,7 @@ When a link to a public template is shared in a chat or a social post, the previ
 
 See [Publish and share](/paperwork.design/publishing.html).
 
-![A link to a template pasted into a chat, showing the template name and its first page as the preview.](/assets/images/viewer/v13-share-card.png){: .pw-img }
+![A link to a template pasted into a chat, showing the template name and its first page as the preview.](/assets/images/viewer/v13-share-card.png){: .pw-img .pw-img-narrow }
 
 ## Check it worked
 

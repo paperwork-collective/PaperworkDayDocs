@@ -279,4 +279,7 @@ blockquote.highlight {
 .pw-shot-file { flex: 1 0 100%; font-size: 12px; }
 
 // A captured screenshot in a page
-img.pw-img { display: block; max-width: 100%; height: auto; margin: 16px 0 20px; border: 1px solid $pw-border; border-radius: 6px; }
+// screenshots fill the content column, like tables and frames, rather than stopping at the text measure
+img.pw-img { display: block; width: 100%; max-width: 100%; height: auto; margin: 16px 0 20px; border: 1px solid $pw-border; border-radius: 6px; }
+// small or tall shots (a phone, a link card) keep a natural size
+img.pw-img.pw-img-narrow { width: auto; max-width: min(100%, 420px); }
