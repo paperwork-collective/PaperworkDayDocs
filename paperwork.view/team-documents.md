@@ -36,7 +36,7 @@ This page is for the person who sets that up, often someone in IT. Your colleagu
 {: .note }
 > People who only fill in templates need no licence of their own beyond signing in. The **Writer** licence every account starts with is enough. See [Roles and access](/roles/).
 
-<div class="pw-shot"><span class="pw-shot-id">V25</span><span class="pw-shot-what">A Word template next to the same document opened in the Viewer: placeholders in Word, fields to fill in on the right.</span><span class="pw-shot-file">assets/images/viewer/v25-word-and-viewer.png</span></div>
+![The Tidewell customer letter as a Word template on the left, with its merge fields in place, and the same letter open in the Viewer on the right for Globex](/assets/images/viewer/v25-word-and-viewer.png){: .pw-img }
 
 ## Steps
 
