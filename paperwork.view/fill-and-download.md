@@ -55,7 +55,7 @@ Open the document you were sent, fill in the fields and save the PDF. About two 
 
 **6. Choose Download.** The PDF is saved to your computer, ready to print, attach to an email or file.
 
-<div class="pw-shot"><span class="pw-shot-id">V6</span><span class="pw-shot-what">The Download button, and the finished PDF opened from the downloads.</span><span class="pw-shot-file">assets/images/viewer/v06-download.png</span></div>
+![The Download button in the Viewer beside the finished Statement of account PDF opened from the downloads](/assets/images/viewer/v06-download.png){: .pw-img }
 
 ## More you can do
 
