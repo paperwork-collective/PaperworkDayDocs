@@ -49,7 +49,7 @@ Open the document you were sent, fill in the fields and save the PDF. About two 
 
 <div class="pw-shot"><span class="pw-shot-id">V23</span><span class="pw-shot-what">A choice field with the list of options open.</span><span class="pw-shot-file">assets/images/viewer/v23-choice-field.png</span></div>
 
-<div class="pw-shot"><span class="pw-shot-id">V3</span><span class="pw-shot-what">A document with a picture field and a map field filled in.</span><span class="pw-shot-file">assets/images/viewer/v03-image-and-map-fields.png</span></div>
+![The Fill in panel for the Tidewell site report, with the Site Map field (an address, a marker and Preview) beside the document and its cover photo](/assets/images/viewer/v03-image-and-map-fields.png){: .pw-img }
 
 **5. Check the pages.** Once the document is made, scroll through it, and use the zoom controls to read the detail. If the side panel is available, it shows the pages as thumbnails and the outline of the document.
 
