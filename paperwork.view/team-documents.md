@@ -61,7 +61,7 @@ This page is for the person who sets that up, often someone in IT. Your colleagu
 
 **6. Or put it on your intranet.** If you would rather people stay on a page they already use, put the Viewer in it. See [Embed with HTML](/paperwork.view/embedding.html).
 
-![An intranet page with a document open inside it, in the Default preset, with the Fill in and Download buttons](/assets/images/viewer/v29-intranet-embed.png){: .pw-img }
+![An intranet page with an account and month to choose, and the document open beneath them in the Default preset, with the Fill in and Download buttons](/assets/images/viewer/v29-intranet-embed.png){: .pw-img }
 
 ## Choose what people can do
 

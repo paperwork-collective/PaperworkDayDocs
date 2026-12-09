@@ -37,7 +37,7 @@ Put the Viewer on a web page with one script and an empty element described by `
 
 **2. Open the page.** When it loads, the library finds every element with `data-pw-container` and places the viewer inside it. A viewer is only started when its element scrolls into view, so a page with several of them stays quick, including on a phone.
 
-![An intranet page with a document open in it, between a heading and some text](/assets/images/viewer/v29-intranet-embed.png){: .pw-img }
+![An intranet page with an account and month to choose, and the document open beneath them](/assets/images/viewer/v29-intranet-embed.png){: .pw-img }
 
 ![A page with two viewers, each with its own name, one below the other](/assets/images/viewer/v30-two-viewers.png){: .pw-img }
 
