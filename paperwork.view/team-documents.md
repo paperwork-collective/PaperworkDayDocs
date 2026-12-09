@@ -52,7 +52,7 @@ To try it, download the sample [Tidewell customer letter](/assets/downloads/tide
 
 **4. Publish it to a collection.** A collection is a shared space for a team's templates, and only its members see them. Check the template in, then publish it to the collection. See [Publish and share](/paperwork.design/publishing.html).
 
-<div class="pw-shot"><span class="pw-shot-id">V27</span><span class="pw-shot-what">A collection in the Designer listing the published templates, such as Letter, Invoice, Contract.</span><span class="pw-shot-file">assets/images/viewer/v27-collection-templates.png</span></div>
+![The Tidewell Finance collection in the Designer, listing its published templates: Credit Note, Expense Claim and Statement of Account](/assets/images/viewer/v27-collection-templates.png){: .pw-img }
 
 **5. Give your people the address.** Two ways:
 
