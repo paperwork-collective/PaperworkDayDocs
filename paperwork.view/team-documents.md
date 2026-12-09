@@ -59,7 +59,7 @@ To try it, download the sample [Tidewell customer letter](/assets/downloads/tide
 - **A link to each template.** A template in a collection has an address made of the collection and the template, such as `https://paperwork.vu/acme/hr/offer-letter`. Put these on your intranet, in a pinned message or in a staff handbook. See [Link to a document](/paperwork.view/links.html).
 - **One address for everything.** When someone opens [paperwork.vu](https://paperwork.vu/) and signs in, the Viewer shows their own templates and the collections they belong to, so they can choose from there.
 
-<div class="pw-shot"><span class="pw-shot-id">V18</span><span class="pw-shot-what">paperwork.vu after signing in, showing the person's collections and the templates in them.</span><span class="pw-shot-file">assets/images/viewer/v18-library-signed-in.png</span></div>
+![paperwork.vu after signing in: the tabs for My Templates and each collection, with the Tidewell Finance templates listed and a Create document button on each](/assets/images/viewer/v18-library-signed-in.png){: .pw-img }
 
 **6. Or put it on your intranet.** If you would rather people stay on a page they already use, put the Viewer in it. See [Embed with HTML](/paperwork.view/embedding.html).
 
@@ -90,7 +90,7 @@ Ask a colleague who is a member of the collection, or open a private browser win
 - Filling in the fields changes the document, and **Download** saves a PDF.
 - Someone who is not a member of the collection does not see it.
 
-<div class="pw-shot"><span class="pw-shot-id">V19</span><span class="pw-shot-what">The collection template open in the Viewer for a signed-in member.</span><span class="pw-shot-file">assets/images/viewer/v19-collection-open.png</span></div>
+![A Tidewell Statement of account from the collection, open in the Viewer for a signed-in member, with the Fill in and Download buttons](/assets/images/viewer/v19-collection-open.png){: .pw-img }
 
 If something does not work, see [Troubleshooting](/paperwork.view/troubleshooting.html).
 

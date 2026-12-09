@@ -80,7 +80,7 @@ The **More** menu is hidden when none of its four actions are on. If you do not 
 
 Shows the signed-in visitor's own templates and collections inside an embedded viewer. It is always on when the viewer is opened directly.
 
-<div class="pw-shot"><span class="pw-shot-id">V18</span><span class="pw-shot-what">The viewer opened directly by a signed-in person, listing their templates and collections.</span><span class="pw-shot-file">assets/images/viewer/v18-library-signed-in.png</span></div>
+![paperwork.vu after signing in: the tabs for My Templates and each collection, with the Tidewell Finance templates listed and a Create document button on each](/assets/images/viewer/v18-library-signed-in.png){: .pw-img }
 
 ## auth
 
