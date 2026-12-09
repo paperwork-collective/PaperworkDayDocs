@@ -42,7 +42,9 @@ This page is for the person who sets that up, often someone in IT. Your colleagu
 
 **1. Bring a Word template in.** In the [Designer](/paperwork.design/), choose **Import**, then **Word document**, and choose the file. Styles, tables, headers and footers come across, and Word merge fields become template fields. Word import is a beta feature, so look closely at the result. See [Create and import](/paperwork.design/creating.html).
 
-<div class="pw-shot"><span class="pw-shot-id">V26</span><span class="pw-shot-what">The Import review step, listing what was found in the Word document, including the merge fields.</span><span class="pw-shot-file">assets/images/viewer/v26-import-review.png</span></div>
+To try it, download the sample [Tidewell customer letter](/assets/downloads/tidewell-customer-letter.dotx). It is a one-page letter with the logo in the header and twelve merge fields, such as the contact, the company and the date. Open it in Word, then import it.
+
+![The Import review step for a Word letter: twelve merge fields listed as template fields, with the header, including the logo, shown above the letter](/assets/images/viewer/v26-import-review.png){: .pw-img .pw-img-narrow }
 
 **2. Check the fields.** Each merge field is now a field. Give it a clear label, a type such as text, date or choice, and a default if one makes sense. Mark the ones that must always be filled in. See [Edit and preview](/paperwork.design/editing.html).
 
