@@ -24,10 +24,11 @@ If someone sees a sign-in prompt, a "not available to you" message, missing cont
 
 - It starts when it scrolls into view, and the first one on a page can take a few seconds. Wait a moment.
 - Check the script is loaded: `https://paperwork.vu/er.js`.
+- If the address is wrong, the console shows `SyntaxError: Unexpected token '<'` against the script. The server sent back a web page instead of the script.
 - Each viewer on a page needs its own `data-pw-container` name.
 - Check the template id is written `owner:name`, for example `paperwork:invoice-summary`.
 
-<div class="pw-shot"><span class="pw-shot-id">V35</span><span class="pw-shot-what">An embedded viewer that is empty because its script did not load, with the console open.</span><span class="pw-shot-file">assets/images/viewer/v35-empty-embed.png</span></div>
+![The embedded viewer left empty because the script address was wrong, with the browser console showing a SyntaxError for the script](/assets/images/viewer/v35-empty-embed.png){: .pw-img }
 
 ## The viewer asks the visitor to sign in
 
