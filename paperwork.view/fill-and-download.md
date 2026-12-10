@@ -35,7 +35,7 @@ Open the document you were sent, fill in the fields and save the PDF. About two 
 
 ![The sign-in choices: Microsoft, Google and GitHub](/assets/images/viewer/v14-sign-in-choices.png){: .pw-img }
 
-**3. Choose Fill in.** The fields for this document open. Each one is a value that changes from one document to the next, such as a name, a date or a choice from a list.
+**3. Fill in the details.** If the document has required fields that need a value, you are asked for them first. If not, the document opens with its default values, and you can change them by choosing **Fill in** in the toolbar. Each field is a value that changes from one document to the next, such as a name, a date or a choice from a list.
 
 ![The Fill in panel open beside the document, with a text field, a date and a choice filled in](/assets/images/viewer/v02-fill-in-panel.png){: .pw-img }
 
