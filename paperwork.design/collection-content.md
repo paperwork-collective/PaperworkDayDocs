@@ -11,13 +11,15 @@ description: "Blueprints, shared assets and fields that belong to a collection, 
 ---
 # Shared content in a collection
 
-A collection holds more than templates. It also holds the things its templates have in common. These are **read each time** a document is made or a template is opened, so you change something **once**, and everything in the collection is up to date.
+A collection holds more than templates. It also holds the things its templates have in common, such as the group's or the corporation's logos and its terms and conditions. These values are **set once for the collection**, and the templates read them each time a document is made. Change one and everything in the collection is up to date.
+
+**Only Editors and Publishers of the collection can change them.** Writers use them, but cannot change them.
 
 | Shared by | What | Who sees it |
 |---|---|---|
 | **Blueprints** | The masters of a template: something you can use as it is, or copy snippets from. | The members of the collection. |
-| **Shared assets** | Images, fonts and other files. | The members of the collection. |
-| **Fields** | The standard values and the values people fill in. | The templates in the collection. |
+| **Shared assets** | Images, fonts and other files, such as logos. | The members of the collection. |
+| **Fields** | Standard values, such as a company name or terms and conditions, and the values people fill in. | The templates in the collection. |
 
 ![A collection, with its owner, your role and its tabs](/assets/images/designer/designer-collection-templates.png){: .pw-img }
 

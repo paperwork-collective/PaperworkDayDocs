@@ -36,6 +36,14 @@ The editor has a menu on the left, the content in the middle, and the preview on
 
 Across the top of the content are its tabs: each layout, the **Field Values**, each style and each data source, with a list for any that do not fit. For example a template can have **Layout - main**, **Style - main** and **Data - model**.
 
+## The bar under the tabs
+
+Each tab has a bar under it. For a layout, a stylesheet or a data source the bar shows the name of the item, and:
+
+- **Search** finds content in the page you are looking at.
+- **Refresh** loads remote content again, so you can see the latest data from a feed or a request without leaving the editor.
+- On a data source, the **pencil** opens its id and type. See [Data sources](/paperwork.design/data.html).
+
 ## Edit the layout
 
 The content of a layout can be edited two ways, and you can switch between them at any point:
