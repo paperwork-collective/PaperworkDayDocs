@@ -85,7 +85,7 @@ Ask a colleague who is a member of the collection, or open a private browser win
 
 - The browser asks you to sign in, and the template opens when you do.
 
-<div class="pw-shot"><span class="pw-shot-id">V20</span><span class="pw-shot-what">A collection link opened in a private window, showing the sign-in choices before the document appears.</span><span class="pw-shot-file">assets/images/viewer/v20-collection-sign-in.png</span></div>
+![The sign-in step shown before a collection document opens, with GitHub, Google and Microsoft to choose from, and Not now](/assets/images/viewer/v20-collection-sign-in.png){: .pw-img }
 
 - Filling in the fields changes the document, and **Download** saves a PDF.
 - Someone who is not a member of the collection does not see it.

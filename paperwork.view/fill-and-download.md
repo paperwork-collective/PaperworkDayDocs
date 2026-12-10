@@ -47,7 +47,7 @@ Open the document you were sent, fill in the fields and save the PDF. About two 
 
 ![A date field with the date chosen](/assets/images/viewer/v22-date-field.png){: .pw-img }
 
-<div class="pw-shot"><span class="pw-shot-id">V23</span><span class="pw-shot-what">A choice field with the list of options open.</span><span class="pw-shot-file">assets/images/viewer/v23-choice-field.png</span></div>
+![A choice field, Roof Overall Status, with its list of options open: Good, OK, Needs Attention and Critical Issues](/assets/images/viewer/v23-choice-field.png){: .pw-img }
 
 ![The Fill in panel for the Tidewell site report, with the Site Map field (an address, a marker and Preview) beside the document and its cover photo](/assets/images/viewer/v03-image-and-map-fields.png){: .pw-img }
 

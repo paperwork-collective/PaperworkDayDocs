@@ -35,7 +35,7 @@ If someone sees a sign-in prompt, a "not available to you" message, missing cont
 - A personal template opens only for the person who published it, signed in.
 - Passing a collection for a public template also asks the visitor to sign in. For a public template, leave the collection out.
 
-<div class="pw-shot"><span class="pw-shot-id">V20</span><span class="pw-shot-what">The sign-in choices shown when a viewer needs a signed-in visitor.</span><span class="pw-shot-file">assets/images/viewer/v20-collection-sign-in.png</span></div>
+![The sign-in step shown before a collection document opens, with GitHub, Google and Microsoft to choose from, and Not now](/assets/images/viewer/v20-collection-sign-in.png){: .pw-img }
 
 ## A value in the link is ignored
 
