@@ -122,6 +122,8 @@ The variables change the colours of the Paperwork name and logo in the header, n
 - Open the **Fill in** form, the **More** menu and the side panel. These use the same variables.
 - Open the Viewer in a web page with an [embed](/paperwork.view/embedding.html). It is the same Viewer, so it shows the same look.
 
+![A web page with the Viewer embedded, showing the portal's custom colours, fonts and buttons around a credit note](/assets/images/viewer/customize-embedded.png){: .pw-img }
+
 ## If nothing changes
 
 - Check you chose **Save**, then reload the page. The browser may keep the earlier look until it is reloaded.
