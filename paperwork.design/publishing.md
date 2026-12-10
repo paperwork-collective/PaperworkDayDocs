@@ -4,7 +4,7 @@ render_with_liquid: false
 title: Publish and share
 parent: Paperwork.Design
 parent_url: /paperwork.design/
-nav_order: 9
+nav_order: 11
 has_children: false
 has_toc: false
 ---

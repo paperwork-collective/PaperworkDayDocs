@@ -4,8 +4,8 @@ render_with_liquid: false
 title: Fields
 parent: Paperwork.Design
 parent_url: /paperwork.design/
-nav_order: 4
-has_children: false
+nav_order: 6
+has_children: true
 has_toc: false
 description: "Define the values that change each time a Paperwork document is made: the 18 field types, the settings for each field, and how people fill them in."
 ---
@@ -43,26 +43,28 @@ Define the values that change each time a document is made, such as a date, a cu
 
 ## The field types
 
+Each type has its own page, with its settings and how it looks when someone fills it in.
+
 | Type | What it is |
 |---|---|
-| **Single Text Field** | A short textual value within a range. |
-| **Long Text Field** | A long textual value over multiple lines. |
-| **Number** | A number, positive or negative, optionally within a range. |
-| **Date** | A single date, with no time. |
-| **Time** | A single time, with no date. |
-| **Color** | A single colour in RGB or hex format, such as `rgb(255,255,255)` or `#ffffff`. |
-| **Url link** | A fully qualified address to an external resource. |
-| **Email Address** | An email address to a mailbox. |
-| **Dropdown List** | A list of key and value pairs to pick a single value from. |
-| **Multiple Choice List** | A list of key and value pairs to pick any number of values from. |
-| **Section** | A titled section heading within the document. |
-| **Single Group** | A single optional or required set of fields. |
-| **List Group** | A repeating group of fields, such as line items. |
-| **Table** | A repeating table of rows and columns, shown as a real grid, such as line items. |
-| **Value List** | A repeating list of single values, such as tags or phone numbers. |
-| **Rich Text** | Formatted text, edited with a basic rich text editor. |
-| **Image Asset File** | An image picked from, or uploaded to, the shared asset library. See [Assets](/paperwork.design/assets.html). |
-| **Map** | A map image with one or more markers, drawn from an address or location. |
+| [**Single Text Field**](/paperwork.design/fields/single-text.html) | A short textual value within a range. |
+| [**Long Text Field**](/paperwork.design/fields/long-text.html) | A long textual value over multiple lines. |
+| [**Number**](/paperwork.design/fields/number.html) | A number, positive or negative, optionally within a range. |
+| [**Date**](/paperwork.design/fields/date.html) | A single date, with no time. |
+| [**Time**](/paperwork.design/fields/time.html) | A single time, with no date. |
+| [**Color**](/paperwork.design/fields/color.html) | A single colour in RGB or hex format, such as `rgb(255,255,255)` or `#ffffff`. |
+| [**Url link**](/paperwork.design/fields/url.html) | A fully qualified address to an external resource. |
+| [**Email Address**](/paperwork.design/fields/email.html) | An email address to a mailbox. |
+| [**Dropdown List**](/paperwork.design/fields/dropdown.html) | A list of key and value pairs to pick a single value from. |
+| [**Multiple Choice List**](/paperwork.design/fields/multiple-choice.html) | A list of key and value pairs to pick any number of values from. |
+| [**Section**](/paperwork.design/fields/section.html) | A titled section heading within the document. |
+| [**Single Group**](/paperwork.design/fields/single.html) | A single optional or required set of fields. |
+| [**List Group**](/paperwork.design/fields/list.html) | A repeating group of fields, such as line items. |
+| [**Table**](/paperwork.design/fields/table.html) | A repeating table of rows and columns, shown as a real grid, such as line items. |
+| [**Value List**](/paperwork.design/fields/value-list.html) | A repeating list of single values, such as tags or phone numbers. |
+| [**Rich Text**](/paperwork.design/fields/richtext.html) | Formatted text, edited with a basic rich text editor. |
+| [**Image Asset File**](/paperwork.design/fields/image-asset.html) | An image picked from, or uploaded to, the shared asset library. See [Assets](/paperwork.design/assets.html). |
+| [**Map**](/paperwork.design/fields/map.html) | A map image with one or more markers, drawn from an address or location. |
 
 Groups and lists hold other fields. Use the **+** on a group in the list to add a field inside it.
 

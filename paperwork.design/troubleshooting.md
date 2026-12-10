@@ -4,7 +4,7 @@ render_with_liquid: false
 title: Troubleshooting
 parent: Paperwork.Design
 parent_url: /paperwork.design/
-nav_order: 12
+nav_order: 13
 has_children: false
 has_toc: false
 description: "Fix common problems in the Paperwork Designer: a run that fails, a dialog that is slow to open, a template that changed after an update, and a field that is not filled in from a link."

@@ -4,7 +4,7 @@ render_with_liquid: false
 title: The editor
 parent: Paperwork.Design
 parent_url: /paperwork.design/
-nav_order: 3
+nav_order: 5
 has_children: false
 has_toc: false
 description: "The Paperwork Designer editor: the menu, the layout, style, data and field values tabs, running a template, and the document properties."

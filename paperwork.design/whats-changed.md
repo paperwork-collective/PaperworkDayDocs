@@ -4,7 +4,7 @@ render_with_liquid: false
 title: What's changed in the Designer and Viewer
 parent: Paperwork.Design
 parent_url: /paperwork.design/
-nav_order: 13
+nav_order: 14
 has_children: false
 has_toc: false
 description: "What to expect the next time you publish a template, now that new work uses engine 9.11.0."

@@ -49,21 +49,22 @@ Open the designer at [paperwork.design](https://paperwork.design/).
 | Page | What it covers |
 |---|---|
 | [Find your way around](/paperwork.design/getting-started.html) | Sign in, the home page, the menu, and finding templates. |
+| [Collections and teams](/paperwork.design/collections.html) | Running a team as a Publisher: collections, adding people, and assigning, buying and reducing licences. |
+| [Licences and permissions](/paperwork.design/permissions.html) | What each licence can do in the Designer, feature by feature. |
 | [Create and import](/paperwork.design/creating.html) | A new template, importing a file, Word or pasted content, and blueprints. |
 | [The editor](/paperwork.design/editing.html) | The menu, the tabs, running a template, and the document properties. |
-| [Fields](/paperwork.design/fields.html) | The values that change each time, and the 18 field types. |
-| [Data sources](/paperwork.design/data.html) | Getting data into a template. |
+| [Fields](/paperwork.design/fields.html) | The values that change each time, with a page for each of the 18 field types. |
+| [Data sources](/paperwork.design/data.html) | Getting data into a template, with a page for each source type. |
 | [Assets](/paperwork.design/assets.html) | Images, fonts and other files. |
 | [Preview](/paperwork.design/preview.html) | Running a template, trying values, and the execution log. |
 | [Template details](/paperwork.design/template-details.html) | A template's page, its versions and its documents. |
 | [Publish and share](/paperwork.design/publishing.html) | Check in, publish, blueprints, embed and export. |
-| [Collections](/paperwork.design/collections.html) | Sharing with a team, and who can do what. |
 | [Waste basket](/paperwork.design/waste-basket.html) | Restoring or deleting for good. |
 | [Troubleshooting](/paperwork.design/troubleshooting.html) | When something does not work. |
 
 ## Accounts and licences
 
-Anyone can open a public template without an account. To build templates you sign in, and every account starts as a Writer. A Writer can publish their own templates to the public library; publishing a template just for yourself, unlisted, needs an Editor licence or above. Publishing to a collection needs a Publisher licence. See [Roles and access](/roles/) for what each licence can do.
+Anyone can open a public template without an account. To build templates you sign in, and every account starts as a Writer. A Writer can design, edit and preview templates of their own. Publishing a template, publicly or just for yourself, needs an Editor licence or above, and publishing to a collection needs a Publisher licence. See [Licences and permissions](/paperwork.design/permissions.html) for what each licence can do, and [Roles and access](/roles/) for the roles in plain words.
 
 ## The template language
 

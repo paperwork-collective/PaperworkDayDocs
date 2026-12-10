@@ -4,7 +4,7 @@ render_with_liquid: false
 title: Waste basket
 parent: Paperwork.Design
 parent_url: /paperwork.design/
-nav_order: 11
+nav_order: 12
 has_children: false
 has_toc: false
 description: "Restore a deleted Paperwork template or collection, or delete it for good, from the waste basket in the Designer."

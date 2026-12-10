@@ -25,7 +25,7 @@ Access in Paperwork is closed by default. Signing in shows nothing of your organ
 |---|---|---|
 | **Anyone** | Customers, the public | Open a public template and create a document from it, without an account. |
 | **Writer** | Staff, clients and partners who fill in documents | Fill in the templates shared with them and create documents. Have their own **My templates** collection for templates of their own. |
-| **Editor** | Designers and frontend developers | Build and change templates, check in versions, and publish a template personally. |
+| **Editor** | Designers and frontend developers | Build and change templates, check in versions, and publish a template publicly or personally. |
 | **Publisher** | Team leads, document owners | Create collections, publish templates to them, decide who is a member, and assign the licences they've bought. |
 | **Portal admin** | IT, the account owner | Manage the portal's settings, including the domains templates may call. |
 
@@ -36,7 +36,7 @@ Writer, Editor and Publisher are licences, and each can do everything the ones b
 Writers are the people who use your templates day to day. They sign in with an account they already have (Microsoft, Google or GitHub) and see only the collections they've been added to.
 
 - They fill in templates and create documents, in the [Viewer](/paperwork.view/) or the [Designer](/paperwork.design/).
-- They get their own **My templates** collection, for templates they make themselves. They can publish their own templates publicly, but never a collection's template.
+- They get their own **My templates** collection, for templates they make themselves. They cannot publish. Publishing a template publicly, or just for yourself, needs an Editor licence.
 - They can export their own templates, but never a collection's, so your approved templates don't multiply.
 
 ## Editors
@@ -45,7 +45,7 @@ Editors build the templates. Most often that's a designer or a frontend develope
 
 - They create templates, import them from Word (beta) or other sources, and edit them visually or in code.
 - They [check templates out and in](/paperwork.design/publishing.html), so every change is a saved version.
-- They can publish a template of their own **personally**: it isn't listed, and only they can use it, signed in. That's useful for testing a template before it goes to a collection.
+- They can publish a template of their own **publicly**, listed in the public templates, or **personally**: a personal template isn't listed, and only they can use it, signed in. That's useful for testing a template before it goes to a collection.
 - They can export their own templates as a single file, for use with the [CLI](/paperwork.cli/) or the [Core library](/paperwork.core/), including templates they created in a collection.
 
 An Editor needs an editor licence. To work on a collection's templates, they also need to be an editor of that collection.
