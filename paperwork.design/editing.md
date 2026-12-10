@@ -42,8 +42,10 @@ Each tab has a bar under it, with controls that show their purpose when you move
 
 - **Search** (the magnifier) finds content in the page you are looking at.
 - **Refresh** (on a data source that loads remote content) loads the data again, so you can see the latest from a feed or a request without leaving the editor. The bar shows the address the data comes from.
-- **The lock** at the right of a remote data source shows that it is read-only: the data comes from the address, not from the template. Move the mouse over it and it becomes a pencil, **Make content editable**. Choose it to edit the content here. Content you edit is editable content: it is part of the template, and no longer follows the address.
-- On a layout or a stylesheet the same place has the pencil, **Make content editable**, for working on it visually. On other data sources, the pencil opens the source's id and type. See [Data sources](/paperwork.design/data.html).
+- **The lock** at the right of a remote data source shows the data is read-only here: it comes from the address, not from the template. Move the mouse over it and it becomes a pencil.
+- **The pencil** edits the data source. Change a remote feed to static content, or static content to a remote feed, or change it completely: its id, its type and its address. See [Data sources](/paperwork.design/data.html).
+- On a layout or a stylesheet the pencil is **Make content editable**, for working on it visually.
+
 
 ## Edit the layout
 

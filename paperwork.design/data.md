@@ -39,7 +39,7 @@ Give a template data beyond single values, such as a list of line items or a cus
 | [**Remote Request (no CORS)**](/paperwork.design/data/no-cors.html) | A request made on your behalf, for an address that a browser would block from a web page. |
 | [**Shared Asset File**](/paperwork.design/data/shared-asset.html) | A data file from your [shared assets](/paperwork.design/assets.html), a layout, stylesheet, data file or image held in your account. |
 
-**4. Fill in the details.** Choose **Next**, then enter the address the data is loaded from. Use `{{handlebars}}` to put a field's value in the address. Choose the request method and the format of the response: JSON, a cascading style sheet, HTML or XHTML (valid XML content). The new source gets its own tab in the editor, where you can see the data it loaded.
+**4. Fill in the details.** Choose **Next**, then enter the address the data is loaded from. Use `{{handlebars}}` to put a field's value in the address, for example `https://example.com/data/{{$fields.companyCode}}.json`, so each person who fills in the field gets their own data. To change a data source afterwards, open its tab and choose the pencil: you can change it from remote to static or the other way, or change it completely. Choose the request method and the format of the response: JSON, a cascading style sheet, HTML or XHTML (valid XML content). The new source gets its own tab in the editor, where you can see the data it loaded.
 
 ![The second step of adding a data source, with the request method, the request address, the request parameters and the response format](/assets/images/designer/designer-add-data-location.png){: .pw-img .pw-img-natural }
 
