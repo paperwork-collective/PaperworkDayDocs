@@ -45,9 +45,9 @@ If someone sees a sign-in prompt, a "not available to you" message, missing cont
 
 ## A message says the current host domain is not supported
 
-The Viewer itself is running at an address that is not a Paperwork portal. This is not about the site that embeds the Viewer: nothing restricts which sites can embed or link a template. Open the Viewer from its normal address, `https://paperwork.vu/`, or the address your portal gave you.
+The message reads "The Paperwork editor / viewer is not supported on the current domain." The Viewer itself is running at an address that is not a Paperwork portal. This is not about the site that embeds the Viewer: nothing restricts which sites can embed or link a template. Open the Viewer from its normal address, `https://paperwork.vu/`, or the address your portal gave you.
 
-<div class="pw-shot"><span class="pw-shot-id">V34</span><span class="pw-shot-what">The message that the current host domain is not supported.</span><span class="pw-shot-file">assets/images/viewer/v34-host-domain.png</span></div>
+![The red message reading: The Paperwork editor / viewer is not supported on the current domain](/assets/images/viewer/v34-host-domain.png){: .pw-img }
 
 ## Part of the document is missing: a picture, a font or data
 
