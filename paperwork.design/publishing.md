@@ -4,7 +4,7 @@ render_with_liquid: false
 title: Publish and share
 parent: Paperwork.Design
 parent_url: /paperwork.design/
-nav_order: 3
+nav_order: 9
 has_children: false
 has_toc: false
 ---
@@ -13,13 +13,16 @@ has_toc: false
 
 ## Check out and check in
 
-A template is saved in versions. To change one, **check it out**. While it is checked out nobody else can change it, but any version already published can still be used.
+A template is saved in versions. To change one, **check it out**. On a checked-in template, **Edit** asks: "Do you want to check out version {n} to be able to edit the content? Whilst checked out, no-one else will be able to change the file, but any published versions can still be used." Choose **Check-out**.
 
-When you are happy, **check it in**. Checking in saves the version so that others who can edit the template can open it. You can keep the template checked out to carry on editing.
+When you are happy, **check it in**, from **Check in** in the editor's menu or from the template's page. The dialog says "Check in version {n} to be able to share it with others." Checking in saves the version so that others who can edit the file can get it. Documents are still created from the published version until this one is published.
+
+- Tick **Keep a check out to continue editing** to check in and carry on working.
+- If the last run of the template failed, the dialog tells you your latest edits have not been saved, and lets you check in your latest edits or keep the last version that ran. See [Troubleshooting](/paperwork.design/troubleshooting.html).
 
 ## Publish
 
-Choose to publish the version when you check it in. It becomes the new standard version that everyone uses by default. You choose where to publish it:
+Choose **Publish** in the editor's menu, or on the template's page. The dialog is headed "Publish version {n} to create the new standard!": this will be the new version everyone uses by default. You choose where to publish it:
 
 | Publish to | Who can use it |
 |---|---|
@@ -29,11 +32,26 @@ Choose to publish the version when you check it in. It becomes the new standard 
 
 Public and Personal are for your own templates in My templates. A collection's template is only ever published to its collection.
 
+**Include share-card** is ticked by default. It adds the template's preview picture, title and description, which show when a link to the template is pasted into Mail, LinkedIn, Slack, WhatsApp or Teams.
+
+{: .important }
+> **Use sample data on a public template.** The preview picture shows wherever the link is shared, so use sample data, not real names or contact details.
+
+A published template can be deleted later so that it is no longer shown, but its source remains, and others may have linked to it.
+
 Published templates are what the [viewer](/paperwork.view/) shows and what the [CLI](/paperwork.cli/) generates from with `--template`, `--personal` or `--collection`.
 
 ## Publish as a Blueprint
 
-A Blueprint is a template that others can import and use as a starting point. Publish your template as one to share it. You can create a new Blueprint, or replace one you published before. Give it a title and a description, and up to ten tags, separated by commas, to help people find it.
+A Blueprint is a template that others can import and use as a starting point. Choose **Make public blueprint** in the editor's menu to share yours. The dialog is headed "Publish as Reference Blueprint".
+
+| Setting | Description |
+|---|---|
+| **Publish to** | Where the blueprint goes, such as the Public Blueprints Library. |
+| **Replace existing blueprint** or **Create a new Blueprint** | Replace one you published before, or add a new one. |
+| **Title**, **Description** | How the blueprint is shown. |
+| **Tags** | Up to ten words or short phrases, separated by commas, to help people find it. |
+| **Include share-card** | The picture, title and description that show when a link is pasted into a message. |
 
 ## When the engine is newer
 
@@ -56,7 +74,7 @@ The [CLI](/paperwork.cli/) and [Paperwork.Core](/paperwork.core/) are not affect
 Every template has a unique reference you can use in the viewer, the CLI and your own pages. Choose to **embed** the template to see:
 
 - the **template reference**, and for a collection, the **collection reference**, each with a button to copy it;
-- a **link** that opens the template in the [viewer](/paperwork.view/links.html).
+- a **link** that opens the template in the [viewer](/paperwork.view/links.html). For a personal template the link has `/personal/` in it.
 
 The reference is the value for `data-pw-template` in [Embed with HTML](/paperwork.view/embedding.html), and for `--template` in the CLI.
 

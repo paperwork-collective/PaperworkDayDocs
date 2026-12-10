@@ -39,9 +39,27 @@ Open the designer at [paperwork.design](https://paperwork.design/).
 
 ## The workflow
 
-1. **[Create or import](/paperwork.design/creating.html)** a template: start blank, bring in a Word document, paste content, or start from a Blueprint.
-2. **[Edit it](/paperwork.design/editing.html)**: design visually or in code, add fields, data and assets, and watch the preview.
-3. **[Publish and share it](/paperwork.design/publishing.html)**: publicly, just for you, or privately to a collection, then embed it or generate from it with the [CLI](/paperwork.cli/).
+1. **[Find your way around](/paperwork.design/getting-started.html)**: sign in, the home page and the menu.
+2. **[Create or import](/paperwork.design/creating.html)** a template: start blank, bring in a Word document, paste content, or start from a Blueprint.
+3. **[Edit it](/paperwork.design/editing.html)**: design visually or in code, then add [fields](/paperwork.design/fields.html), [data](/paperwork.design/data.html) and [assets](/paperwork.design/assets.html), and watch the [preview](/paperwork.design/preview.html).
+4. **[Publish and share it](/paperwork.design/publishing.html)**: publicly, just for you, or privately to a [collection](/paperwork.design/collections.html), then embed it or generate from it with the [CLI](/paperwork.cli/).
+
+## In this section
+
+| Page | What it covers |
+|---|---|
+| [Find your way around](/paperwork.design/getting-started.html) | Sign in, the home page, the menu, and finding templates. |
+| [Create and import](/paperwork.design/creating.html) | A new template, importing a file, Word or pasted content, and blueprints. |
+| [The editor](/paperwork.design/editing.html) | The menu, the tabs, running a template, and the document properties. |
+| [Fields](/paperwork.design/fields.html) | The values that change each time, and the 18 field types. |
+| [Data sources](/paperwork.design/data.html) | Getting data into a template. |
+| [Assets](/paperwork.design/assets.html) | Images, fonts and other files. |
+| [Preview](/paperwork.design/preview.html) | Running a template, trying values, and the execution log. |
+| [Template details](/paperwork.design/template-details.html) | A template's page, its versions and its documents. |
+| [Publish and share](/paperwork.design/publishing.html) | Check in, publish, blueprints, embed and export. |
+| [Collections](/paperwork.design/collections.html) | Sharing with a team, and who can do what. |
+| [Waste basket](/paperwork.design/waste-basket.html) | Restoring or deleting for good. |
+| [Troubleshooting](/paperwork.design/troubleshooting.html) | When something does not work. |
 
 ## Accounts and licences
 

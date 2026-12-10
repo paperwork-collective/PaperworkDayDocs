@@ -4,35 +4,50 @@ render_with_liquid: false
 title: Create and import
 parent: Paperwork.Design
 parent_url: /paperwork.design/
-nav_order: 1
+nav_order: 2
 has_children: false
 has_toc: false
+description: "Start a new Paperwork template from a blank page, a Word document, pasted content, an exported template file or a blueprint."
 ---
 # Create and import
 {: .no_toc }
 
-You need to be signed in with a writer account to create a template.
+You need to be signed in to create a template.
 
 ## A new template
 
-Choose **Create** to start a new template. Give it a title, which is required, and an optional description. The title also decides the template's address, so if you already have a template with that title, a number is added to keep it unique.
+Choose **New blank template** in the menu, or **Start from scratch** on the home page. Fill in:
 
-The Designer opens your new template on a blank page, ready to design.
+| Setting | Description |
+|---|---|
+| **Title** | Required. The title also decides the template's address, so if you already have a template with that title, a number is added to keep it unique. |
+| **Description** | Optional. A short sentence about what the template makes. |
+| **Tags** | Optional. Up to ten words or short phrases, separated by commas. |
+| **Collection** | Required. **My Templates** keeps the template private to you until you publish it. A collection shares it only with the collection's members, and its owners decide who can see and edit it. |
+
+Choose **Create**. The Designer opens your new template on a blank page, ready to design. If the collection you need is not in the list, choose **Add New Collection**.
 
 ## Import
 
-Choose **Import** to bring in existing content as a new template. The import is in three steps: **Source**, **Review** and **Details**. There are three kinds of source:
+Choose **Import template** in the menu to bring in existing content as a new template. The import is in three steps: **Source**, **Review** and **Details**. There are three kinds of source:
 
 | Source | What it brings in |
 |---|---|
-| **Template file** | A Paperwork template that was exported from another portal. |
+| **Template file** | A Paperwork template that was exported from another portal. Choose the file, or drop it on the page. |
 | **Word document** (beta) | A `.docx` or `.dotx` file. Styles, tables, headers and footers come across, and Word merge fields become template fields. |
 | **Paste content** | HTML or rich text pasted from any web page, application or word processor. |
 
-You review what was found before you give the new template its title and description.
+In the **Review** step you see what was found before you name the new template. For a Word document, the merge fields are listed at the top as the fields the template will get, and the header, the main content and the footer each show in their own area. Check them, then choose **Next: Details** to give the template its title and description.
+
+For a worked example with a Word letter, see [Give your team one place for documents](/paperwork.view/team-documents.html).
 
 ## Blueprints
 
-A Blueprint is a published example template that you can copy as your own starting point, such as the examples throughout this documentation. Use **Import a Blueprint** to choose a source and a Blueprint, and a copy is created for you to edit.
+A Blueprint is a published example template that you can copy as your own starting point, such as the examples throughout this documentation. Choose **From a blueprint** on the home page, or browse **Public blueprints**, and a copy is created for you to edit. A collection's own blueprints are on its **Blueprints** tab, and **Import Blueprint** on the collection starts a template from one.
 
-You can turn your own template into a Blueprint too: see [Publishing and sharing](/paperwork.design/publishing.html).
+You can turn your own template into a Blueprint too: see [Publish and share](/paperwork.design/publishing.html).
+
+## Next
+
+- [The editor](/paperwork.design/editing.html), to design the template.
+- [Fields](/paperwork.design/fields.html), for the values that change each time.

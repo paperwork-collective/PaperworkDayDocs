@@ -46,7 +46,7 @@ To try it, download the sample [Tidewell customer letter](/assets/downloads/tide
 
 ![The Import review step for a Word letter: twelve merge fields listed as template fields, with the header and footer, including the logo and the rules, shown around the letter](/assets/images/viewer/v26-import-review.png){: .pw-img }
 
-**2. Check the fields.** Each merge field is now a field. Give it a clear label, a type such as text, date or choice, and a default if one makes sense. Mark the ones that must always be filled in. See [Edit and preview](/paperwork.design/editing.html).
+**2. Check the fields.** Each merge field is now a field. Give it a clear label, a type such as text, date or choice, and a default if one makes sense. Mark the ones that must always be filled in. See [Fields](/paperwork.design/fields.html).
 
 **3. Preview it.** Preview the template with sample data and compare it with the Word original, page by page.
 

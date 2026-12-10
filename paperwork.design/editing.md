@@ -1,55 +1,69 @@
 ---
 layout: default
 render_with_liquid: false
-title: Edit and preview
+title: The editor
 parent: Paperwork.Design
 parent_url: /paperwork.design/
-nav_order: 2
+nav_order: 3
 has_children: false
 has_toc: false
+description: "The Paperwork Designer editor: the menu, the layout, style, data and field values tabs, running a template, and the document properties."
 ---
-# Edit and preview
+# The editor
 {: .no_toc }
 
-A template is made of a layout, styles, data, fields and assets. The Designer shows the document as it will be generated, so you see the effect of each change.
+A template is made of a layout, styles, data, fields and assets. The editor shows the document as it will be generated, so you see the effect of each change.
 
-## Visual and code editing
+## Open the editor
 
-The content of the layout can be edited two ways, and you can switch between them at any point:
+Choose **Edit** on a template's page. If the template is checked in, you are asked first: "Do you want to check out version {n} to be able to edit the content?" While it is checked out nobody else can change it, but any published version can still be used. Choose **Check-out** to carry on. See [Publish and share](/paperwork.design/publishing.html).
+
+## What is on the screen
+
+The editor has a menu on the left, the content in the middle, and the preview on the right.
+
+| Menu group | Entries |
+|---|---|
+| **Template** | **Add stylesheet**, **Add data source** and **Add layout**. |
+| **Supporting content** | **Template fields**, **Shared assets** and **Document properties**. |
+| **Version** | **Check in**, **Publish**, **Export template** and **Make public blueprint**. |
+
+**Close** at the bottom leaves the editor.
+
+Across the top of the content are its tabs: each layout, the **Field Values**, each style and each data source, with a list for any that do not fit. For example a template can have **Layout - main**, **Style - main** and **Data - model**.
+
+## Edit the layout
+
+The content of a layout can be edited two ways, and you can switch between them at any point:
 
 - **Visually**, as a document. Use **Make content editable** to type and format directly in the page.
-- **In code**, as HTML and CSS. Use **Edit source** to work with the markup itself, with a search to **Find** terms in it.
+- **In code**, as HTML and CSS. Use **Edit source** to work with the markup itself, with line numbers and a search to find terms in it.
 
-Use **Add New** to add another layout or style to the template.
+A template can have more than one layout and more than one style. Use **Add layout** and **Add stylesheet** to add another. Each needs an id of its own, made of letters and underscores, and a source type. See [Data sources](/paperwork.design/data.html) for the source types.
 
-## Fields
+## Run the template
 
-Fields are the values that change each time a document is made: a date, a customer, a title, a logo. Open **Manage fields** to define them.
+Choose **Run** at the bottom right, or press the keyboard shortcut shown on it. The template is generated with its current content, fields and data, and the preview shows the result. The bar at the bottom says how it went, such as "Success, 8 pages, 6 seconds". See [Preview](/paperwork.design/preview.html).
+
+## Document properties
+
+**Document properties** sets what is stored in the generated PDF, and what people can do with it.
 
 | Setting | Description |
 |---|---|
-| **Display name** | The name people see when they fill in or generate the document. |
-| **Field identifier** | The id used in the template. It is read as `{{$fields.id}}`. |
-| **Description** | An optional short sentence to help people enter a right value. |
-| **Type** | The kind of value: for example text, date, number, colour, asset, map, select or rich text, or a group or list of other fields. |
+| **Title**, **Author**, **Subject**, **Keywords** | The information stored in the file. The title and author can use expressions, such as a company name from your data. The producer is set by Paperwork. |
+| **Allow** | What the PDF permits: printing, copying text and images, commenting, filling in forms, changing the document and accessibility tools for screen readers. |
+| **Owner password** | Set automatically by default. |
+| **Open password** | Tick **Require a password to open the downloaded document** to ask for one. |
+| **Attach** | Tick to attach the answers to the document. |
 
-Click a field in the list to insert it at the cursor position in your content.
+## When the engine is newer
 
-Fields are passed to the template when it is generated, so the same template can make many different documents. Use **Field values** in the preview to try different values.
+The Designer always runs the latest engine. If a template was designed on an older release, a notice appears at the top of the editor. See [Publish and share](/paperwork.design/publishing.html#when-the-engine-is-newer).
 
-## Data
+## Next
 
-Add a data source when the template needs more than single values, such as a list of line items. Each source has an id of its own, which is how the template refers to it (`{{order.total}}`). The id can only contain letters and underscores, must be unique within the template, and cannot be `fields`, `user` or `environment`, which are reserved.
-
-| Source type | Description |
-|---|---|
-| **Editable content** | JSON kept in the template, or provided when the document is generated. |
-| **Open data feed** | The address of a feed, loaded when the document is generated. |
-
-## Assets
-
-**Shared assets** holds the images and fonts a template uses. They are public, so anyone can read them, and only you can change them. Choose from **Mine** or **Recents**, or **Upload** a new one. There is a storage limit for your assets, and the dialog shows how much you have used.
-
-## Preview
-
-The preview generates the document with the current content, fields and data. Use **Scroll view** to read the pages one after another, instead of a page at a time.
+- [Fields](/paperwork.design/fields.html).
+- [Data sources](/paperwork.design/data.html).
+- [Assets](/paperwork.design/assets.html).
+- [Preview](/paperwork.design/preview.html).
