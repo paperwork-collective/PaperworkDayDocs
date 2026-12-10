@@ -38,11 +38,12 @@ Across the top of the content are its tabs: each layout, the **Field Values**, e
 
 ## The bar under the tabs
 
-Each tab has a bar under it. For a layout, a stylesheet or a data source the bar shows the name of the item, and:
+Each tab has a bar under it, with controls that show their purpose when you move the mouse over them.
 
-- **Search** finds content in the page you are looking at.
-- **Refresh** loads remote content again, so you can see the latest data from a feed or a request without leaving the editor.
-- On a data source, the **pencil** opens its id and type. See [Data sources](/paperwork.design/data.html).
+- **Search** (the magnifier) finds content in the page you are looking at.
+- **Refresh** (on a data source that loads remote content) loads the data again, so you can see the latest from a feed or a request without leaving the editor. The bar shows the address the data comes from.
+- **The lock** at the right of a remote data source shows that it is read-only: the data comes from the address, not from the template. Move the mouse over it and it becomes a pencil, **Make content editable**. Choose it to edit the content here. Content you edit is editable content: it is part of the template, and no longer follows the address.
+- On a layout or a stylesheet the same place has the pencil, **Make content editable**, for working on it visually. On other data sources, the pencil opens the source's id and type. See [Data sources](/paperwork.design/data.html).
 
 ## Edit the layout
 
