@@ -4,7 +4,7 @@ render_with_liquid: false
 title: Troubleshooting
 parent: Paperwork.Viewer
 parent_url: /paperwork.view/
-nav_order: 10
+nav_order: 11
 has_children: false
 has_toc: false
 description: "Fixes for the common problems building a Paperwork Viewer link or embed: an empty viewer, a sign-in prompt, ignored field values and a blocked domain."

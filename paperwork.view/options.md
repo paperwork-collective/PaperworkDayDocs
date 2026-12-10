@@ -76,6 +76,8 @@ The **More** menu is hidden when none of its four actions are on. If you do not 
 
 ![The same document with theme=light and theme=dark](/assets/images/viewer/v10-theme.png){: .pw-img }
 
+To change the colours and fonts of the Viewer itself, see [Change how the Viewer looks](/paperwork.view/customize-appearance.html).
+
 ## library
 
 Shows the signed-in visitor's own templates and collections inside an embedded viewer. It is always on when the viewer is opened directly.
