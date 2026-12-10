@@ -44,7 +44,7 @@ This page is for the person who sets that up, often someone in IT. Your colleagu
 
 To try it, download the sample [Tidewell customer letter](/assets/downloads/tidewell-customer-letter.dotx). It is a one-page letter with the logo in the header and twelve merge fields, such as the contact, the company and the date. Open it in Word, then import it.
 
-![The Import review step for a Word letter: twelve merge fields listed as template fields, with the header, including the logo, shown above the letter](/assets/images/viewer/v26-import-review.png){: .pw-img }
+![The Import review step for a Word letter: twelve merge fields listed as template fields, with the header and footer, including the logo and the rules, shown around the letter](/assets/images/viewer/v26-import-review.png){: .pw-img }
 
 **2. Check the fields.** Each merge field is now a field. Give it a clear label, a type such as text, date or choice, and a default if one makes sense. Mark the ones that must always be filled in. See [Edit and preview](/paperwork.design/editing.html).
 
