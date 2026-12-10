@@ -52,7 +52,7 @@ A collection needs a Publisher. The person who creates it is its owner, and the 
 | **Assets** | Files shared privately across every template in the collection. |
 | **Permissions** | Who can publish, edit or view the templates. |
 
-**5. Add people to the collection.** Open **Permissions**. There are three groups: Publishers, Editors (shown as Authors) and Writers.
+**5. Add people to the collection.** Open **Permissions**. There are three groups: Publishers, Editors and Writers.
 
 | Group | What they can do | Licence they need |
 |---|---|---|

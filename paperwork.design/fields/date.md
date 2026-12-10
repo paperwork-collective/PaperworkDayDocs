@@ -31,7 +31,7 @@ Besides the [settings every field has](/paperwork.design/fields.html):
 | Setting | What it does |
 |---|---|
 | Min Value, Max Value | The earliest and latest date allowed. Under **More Options**. |
-| Default value | Besides a fixed date, you can choose a date worked out when the document is made: today (the local date at the time of generation), yesterday, the first or last day of the current month, or the first or last day of the current year. |
+| Default value | Besides a fixed date, you can choose a date worked out when the document is made: today (the local date at the time of generation), yesterday, tomorrow, the first or last day of the current month, or the first or last day of the current year. |
 
 ## When someone fills it in
 
