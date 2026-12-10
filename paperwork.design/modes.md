@@ -1,0 +1,71 @@
+---
+layout: default
+render_with_liquid: false
+parent: Paperwork.Design
+parent_url: /paperwork.design/
+has_children: false
+has_toc: false
+title: Design or code
+nav_order: 5.5
+description: "The two ways to work in the Paperwork Designer editor: the visual designer, which needs no technical skill, and code view. And the one, two and three column layouts."
+---
+# Design or code
+
+The editor has **two modes**. Most people never need the second.
+
+| Mode | For | What you do |
+|---|---|---|
+| **Visual designer** | Everyone. No technical skill needed. | Edit the content and its styling on the page, and fill in the template's fields in a form. Sections can repeat. |
+| **Code view** | People who know HTML and CSS. | Edit the layout, the stylesheets and the data directly, in code. |
+
+The editor opens in the visual designer. Open the **layout menu** (the icon at the top right) to change.
+
+![The layout options menu, with the Code view switch and a lock, and the single, two column and three column views](/assets/images/designer/designer-layout-menu.png){: .pw-img .pw-img-natural }
+
+## The visual designer
+
+In the visual designer the tabs are **Design**, **Field Values** and **Preview**.
+
+![The visual designer: the document on the page with its fields, and the header and footer buttons above it](/assets/images/designer/designer-visual-design.png){: .pw-img }
+
+- **Design** shows the page. Change the content and its style on the page itself. A repeating part of the page is marked, for example with `Repeats: …`, so you can see what is produced once for each item of data.
+- The buttons above the page, **+ Header**, **+ Cont. Header**, **+ Cont. Footer** and **+ Footer**, add a header or footer. A continuation header or footer shows on every page after the first.
+- **Field Values** is a form with one row for each of the template's [fields](/paperwork.design/fields.html). You fill in the values here, without touching the layout.
+
+![The Field Values tab as a form: a list for the company and one for the month, each with its description](/assets/images/designer/designer-visual-field-values.png){: .pw-img }
+
+Headers, footers and the main content all work this way.
+
+### When a template cannot be designed
+
+Some templates use code the visual designer cannot show. The designer says so, and the toolbar changes:
+
+![A warning: This template cannot be designed here. Switch to Code view from the layout menu to edit it](/assets/images/designer/designer-cannot-design.png){: .pw-img .pw-img-natural }
+
+Choose **Code view** from the layout menu to edit it. This applies to the headers, the footers and the main content.
+
+## Code view
+
+Switch **Code view** on in the layout menu. You are asked to check you are sure, and then you are in.
+
+![The Code view message: Experience the true power. If you know HTML and CSS, come in and code away. Use the lock icon to stay that way.](/assets/images/designer/designer-code-view-prompt.png){: .pw-img .pw-img-natural }
+
+Tick **Don't show me again** and the message stops appearing. The **lock** beside the switch keeps the editor in code view every time you open a template. Use it if you know HTML and CSS, and you want to stay that way.
+
+In code view the menu on the left also has **Add stylesheet**, **Add data source** and **Add layout**, and there is a tab for each layout, stylesheet and data source. See [The editor](/paperwork.design/editing.html).
+
+## One, two or three columns
+
+The layout menu also chooses how much you see at once.
+
+| View | What it shows |
+|---|---|
+| **Single view** | All the content in a single column, one tab at a time. |
+| **2 Column view** | The code or the design on one side, and the preview on the other. |
+| **Triple Column** | Data and style, with the layout, then the preview. |
+
+![The two column view: the field values form on the left and the preview on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
+
+![The triple column view: the design, the field values and the preview side by side](/assets/images/designer/designer-three-column.png){: .pw-img }
+
+Use one column on a small screen, two to change something and see the result, and three when you are working with the data, the style and the layout together.

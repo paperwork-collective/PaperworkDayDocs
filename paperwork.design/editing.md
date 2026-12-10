@@ -10,6 +10,8 @@ has_toc: false
 description: "The Paperwork Designer editor: the menu, the layout, style, data and field values tabs, running a template, and the document properties."
 ---
 # The editor
+
+The editor works in two modes, the visual designer and code view. This page describes code view and the parts they share. See [Design or code](/paperwork.design/modes.html) first.
 {: .no_toc }
 
 A template is made of a layout, styles, data, fields and assets. The editor shows the document as it will be generated, so you see the effect of each change.
