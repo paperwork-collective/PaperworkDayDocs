@@ -65,6 +65,8 @@ To try it, download the sample [Tidewell customer letter](/assets/downloads/tide
 
 ![An intranet page with an account and month to choose, and the document open beneath them in the Default preset, with the Fill in and Download buttons](/assets/images/viewer/v29-intranet-embed.png){: .pw-img }
 
+To make the Viewer match your own colours and fonts, see [Change how the Viewer looks](/paperwork.view/customize-appearance.html).
+
 ## Choose what people can do
 
 A link or an embed can limit the toolbar, so people see only what they need. For example, to show Download and Fill in and nothing else:
