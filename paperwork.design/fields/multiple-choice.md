@@ -26,12 +26,18 @@ In the field form its type is **Multiple Choice List**.
 
 ## Settings
 
-Besides the [settings every field has](/paperwork.design/fields.html):
+![The Add Field form for a Multiple Choice List field, with the settings for that type](/assets/images/designer/designer-field-multiple-choice.png){: .pw-img .pw-img-natural }
 
-| Setting | What it does |
+A multiple choice list has no default value box. Its choices are rows under **More Options**:
+
+| Control | What it does |
 |---|---|
-| Item Value, Item Name | One row for each choice. The **Item Name** is required and is what people see. The **Item Value** is what the template receives. |
-| Clear all selections | Removes every choice that has been ticked. |
+| **Item Value** | What the template receives when the choice is ticked. |
+| **Item Name** | What people see. Required. |
+| The tick box at the start of a row | Makes that choice ticked by default. The box in the heading row clears all the choices. |
+| **+** | Adds a row. |
+| The red **x** | Removes a row. |
+| The handle at the left of a row | Drag it to reorder the choices. |
 
 ## When someone fills it in
 

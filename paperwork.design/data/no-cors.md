@@ -30,7 +30,7 @@ Designing a template with this source needs an Editor or Publisher licence. Peop
 
 ## Settings
 
-The location step has the same settings as an [Open data feed](/paperwork.design/data/open-data-feed.html). **Request Access** has **Private (or CORS) Feed** for addresses that need this.
+The location step has the same settings as an [Open data feed](/paperwork.design/data/open-data-feed.html).
 
 ## When someone makes a document
 

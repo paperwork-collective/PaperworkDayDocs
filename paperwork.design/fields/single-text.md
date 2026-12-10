@@ -26,12 +26,14 @@ In the field form its type is **Single Text Field**.
 
 ## Settings
 
-Besides the [settings every field has](/paperwork.design/fields.html):
+![The Add Field form for a Single Text Field field, with the settings for that type](/assets/images/designer/designer-field-single-text.png){: .pw-img .pw-img-natural }
+
+Besides the [settings every field has](/paperwork.design/fields.html), **More Options** has:
 
 | Setting | What it does |
 |---|---|
-| Min Length, Max Length | The shortest and longest text allowed. Under **More Options**. |
-| Reg-Ex | A pattern the text must match, such as a code in a fixed format. Under **More Options**. |
+| **Min Length**, **Max Length** | The shortest and longest text allowed. |
+| **Reg-Ex** | A pattern the text must match, such as a code in a fixed format. |
 
 ## When someone fills it in
 

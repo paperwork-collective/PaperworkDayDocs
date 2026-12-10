@@ -33,12 +33,11 @@ An address of a feed, which is loaded by the client at run time.
 | Setting | What it does |
 |---|---|
 | **Request Method** | How the address is called. **GET Request** is the one offered. |
-| **Request Url** | The address of the data. It must be a valid, fully qualified `http` or `https` address that can be reached. A **Smart Urls** menu helps to build it. |
-| **Request Access** | **Public Feed**, **Private (or CORS) Feed** or **Authenticated Feed**, for how the address is reached. |
-| **Request Parameters** | Values added to the request. |
+| **Request Url** | The address of the data. It must be a valid, fully qualified `http` or `https` address that can be reached. |
+| **Request Parameters** | Values you can put in the address with `{{handlebars}}`. The box lists the parameters available, which are the template's fields. Choose one to add it. |
 | **Response Format** | What comes back: **Json**, **Cascading Style-sheet**, **Html Content** or **X-Html Content** (valid XML content). |
 
-The dialog then says **Response received** once the address has answered, with **Check Again** if it has not, and "Could not connect" if it cannot be reached.
+![The second step of adding an open data feed, with the request method, the request address, the available parameters and the response format](/assets/images/designer/designer-add-data-location.png){: .pw-img .pw-img-natural }
 
 ## In your template
 

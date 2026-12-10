@@ -32,6 +32,10 @@ Add the images, fonts and other files a template uses, and refer to them from th
 - On **Mine**, choose a file from your library, as a grid or a list. Choose its radio button, and the **Selected Asset Path** shows the path to use. Choose **Insert** to put it in your content.
 - On **Upload**, choose files to add. Tick **Overwrite existing files** to replace a file of the same name.
 
+![The Shared Assets box on the Mine tab, with the files as a grid, the storage used and the selected asset path](/assets/images/designer/designer-shared-assets.png){: .pw-img .pw-img-natural }
+
+![The Upload tab of the Shared Assets box, with Choose files, Overwrite existing files and the list of supported types](/assets/images/designer/designer-shared-assets-upload.png){: .pw-img .pw-img-natural }
+
 **3. Check your storage.** The dialog shows how much of your storage you have used, such as "54.3Mb of 200.0Mb".
 
 ## The files you can upload

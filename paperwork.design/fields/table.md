@@ -26,12 +26,16 @@ In the field form its type is **Table**.
 
 ## Settings
 
-Besides the [settings every field has](/paperwork.design/fields.html):
+![The Add Field form for a Table field, with the settings for that type](/assets/images/designer/designer-field-table.png){: .pw-img .pw-img-natural }
+
+Besides the [settings every field has](/paperwork.design/fields.html), **More Options** has:
 
 | Setting | What it does |
 |---|---|
-| Min Rows, Max Rows | The fewest and most rows allowed. |
-| Edit in own view | Tick to edit it in a view of its own, opened from an **Edit** button, instead of in the form itself. |
+| **Min Rows**, **Max Rows** | The fewest and most rows allowed. |
+| **Edit in own view** | Tick to edit it in a view of its own, opened from an **Edit** button, instead of in the form itself. |
+
+Once the table is saved, add the columns that make up one row from the field list. Choose **+** on the table to add one.
 
 ## When someone fills it in
 

@@ -26,11 +26,13 @@ In the field form its type is **Number**.
 
 ## Settings
 
-Besides the [settings every field has](/paperwork.design/fields.html):
+![The Add Field form for a Number field, with the settings for that type](/assets/images/designer/designer-field-number.png){: .pw-img .pw-img-natural }
+
+Besides the [settings every field has](/paperwork.design/fields.html), **More Options** has:
 
 | Setting | What it does |
 |---|---|
-| Min Value, Max Value | The lowest and highest number allowed. Under **More Options**. |
+| **Min Value**, **Max Value** | The lowest and highest number allowed. |
 
 ## When someone fills it in
 

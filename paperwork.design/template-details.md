@@ -20,6 +20,8 @@ Find out the state of a template, and act on it, from its own page.
 
 **1. Open the template.** Choose a template in **My templates**, or in a collection. The page shows the title, a chip for its status, the description, and the first page of the last version.
 
+![The page for a published template: its details, the template fields, the version history and the documents made](/assets/images/designer/designer-template-details.png){: .pw-img }
+
 **2. Read the details.**
 
 | Row | What it tells you |
@@ -44,6 +46,8 @@ Find out the state of a template, and act on it, from its own page.
 At the top right, **Embed** gives you the template's reference and link, and **Export** saves the template as a file. See [Publish and share](/paperwork.design/publishing.html).
 
 **4. Read the template fields.** **Template Fields** lists each field with its id, type, description and current value. **Modify Values** changes the default values without opening the editor. The values are saved on the template, and a published version only uses them when it is published again.
+
+![The Modify Field Values box, saying the values are saved on the template and the published version picks them up when it is published again](/assets/images/designer/designer-modify-values.png){: .pw-img .pw-img-natural }
 
 **5. Check the data connections.** **Data Connections** lists the data sources that need access, and says whether each is valid and active for you.
 

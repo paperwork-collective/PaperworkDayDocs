@@ -25,6 +25,8 @@ Choose **New blank template** in the menu, or **Start from scratch** on the home
 | **Tags** | Optional. Up to ten words or short phrases, separated by commas. |
 | **Collection** | Required. **My Templates** keeps the template private to you until you publish it. A collection shares it only with the collection's members, and its owners decide who can see and edit it. |
 
+![The New template form, with title, description, tags and collection](/assets/images/designer/designer-new-template.png){: .pw-img }
+
 Choose **Create**. The Designer opens your new template on a blank page, ready to design. If the collection you need is not in the list, choose **Add New Collection**.
 
 ## Import
@@ -37,7 +39,11 @@ Choose **Import template** in the menu to bring in existing content as a new tem
 | **Word document** (beta) | A `.docx` or `.dotx` file. Styles, tables, headers and footers come across, and Word merge fields become template fields. |
 | **Paste content** | HTML or rich text pasted from any web page, application or word processor. |
 
+![The first step of an import, with the three kinds of source: Template file, Word document (beta) and Paste content](/assets/images/designer/designer-import-source.png){: .pw-img }
+
 In the **Review** step you see what was found before you name the new template. For a Word document, the merge fields are listed at the top as the fields the template will get, and the header, the main content and the footer each show in their own area. Check them, then choose **Next: Details** to give the template its title and description.
+
+![The Review step for a Word letter, with the merge fields listed and the header, main content and footer shown](/assets/images/viewer/v26-import-review.png){: .pw-img }
 
 For a worked example with a Word letter, see [Give your team one place for documents](/paperwork.view/team-documents.html).
 

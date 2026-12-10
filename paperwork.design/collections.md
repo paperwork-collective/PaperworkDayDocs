@@ -38,9 +38,15 @@ A collection needs a Publisher. The person who creates it is its owner, and the 
 
 **1. Find your collections.** **My collections** lists every collection you belong to, as an owner, editor or writer. **Shared collections** lists the ones shared with you. Each card shows the collection's icon, name, description and when it was last changed. Use the **Role** filter, the tags and the search to narrow the list.
 
+![My collections: a card for each collection, with its icon, name and description, and the New collection button](/assets/images/designer/designer-my-collections.png){: .pw-img }
+
 **2. Create a collection.** Choose **New collection**. Pick an icon from the list beside the box, enter a name, and choose **Add**. The new collection opens, ready for its description, its tags and its first template.
 
+![The New collection box, with an icon list, a name box, and Cancel and Add](/assets/images/designer/designer-new-collection.png){: .pw-img .pw-img-natural }
+
 **3. Set it up.** The page shows the name, description and tags, the owner, your role and the organisation. The pencil beside the name edits the collection's details. **Add New Template** makes a template in the collection, **Import Blueprint** starts one from a blueprint, and **Delete** deletes the whole collection.
+
+![A collection, showing its owner, your role, the five tabs, and its published templates](/assets/images/designer/designer-collection-templates.png){: .pw-img }
 
 **4. Use its tabs.**
 
@@ -62,15 +68,21 @@ A collection needs a Publisher. The person who creates it is its owner, and the 
 
 In the **Add members** box of a group, type one or more email addresses, separated by commas or semicolons, and choose the magnifier. Each address appears as a row you can tick. For someone who has not joined yet, the row says **Invite pending**, and "Invited as Editor. They join this group when they accept." Choose **Add Selected**. The person shows in the group with "Joins when they accept the invite", and becomes active when they accept.
 
+![The Permissions tab of a collection, with Collection Publishers, Collection Editors and Collection Writers, each with an Add members box](/assets/images/designer/designer-collection-permissions.png){: .pw-img }
+
 {: .note }
 > A member can only use a role their licence includes. A person added as an Editor who only holds a Writer licence works as a Writer until they have an Editor licence.
 
-**6. Give people their licences.** Choose **Manage Licenses** on the Permissions tab. The page lists your **Publisher**, **Editor** and **Writer** licences. Each card shows the total you hold, how many are still available, and who has each one.
+**6. Give people their licences.** Choose **Manage Licences** on the Permissions tab. The page lists your **Publisher**, **Editor** and **Writer** licences. Each card shows the total you hold, how many are still available, and who has each one.
 
 - To give someone a licence, type their address in **Add members** on that card, choose the magnifier and then **Invite**. An invitation that has not been accepted shows "The invitation is pending", with a button to send it again.
 - A person who holds a licence takes one seat. The seats still available are the ones you can give out.
 
-**7. Buy more licences, or fewer.** Choose **Buy** on a licence card. The box asks "How many Writer licenses would you like in total?" Enter the number you want to hold, not the number to add, and choose **Save**. Raise it to buy more seats, and lower it to give seats up. The card shows the new total after a moment. If it still shows the old number, reload the page.
+![The Assign licences page, with a Publisher, an Editor and a Writer card, each showing the total, how many are available and who holds one](/assets/images/designer/designer-assign-licences.png){: .pw-img }
+
+**7. Buy more licences, or fewer.** Choose **Buy** on a licence card. The box asks "How many Writer licences would you like in total?" Enter the number you want to hold, not the number to add, and choose **Save**. Raise it to buy more seats, and lower it to give seats up. The card shows the new total after a moment. If it still shows the old number, reload the page.
+
+![The box for Writer licences: How many Writer licences would you like in total?](/assets/images/designer/designer-buy-licences.png){: .pw-img .pw-img-natural }
 
 **8. Manage the subscription and payment.** Choose **Manage Billing** to open the payments page. Payments are handled by Stripe. It lists your plans, each with its price and the date the next payment is due, and the card it uses. Choose a plan to **Update plan**, **Cancel plan** or see the upcoming payment, and use **Change payment method** to change the card. Changing the number of seats part way through a billing period can show a part payment or a credit for the days left.
 

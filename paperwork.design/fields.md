@@ -24,7 +24,11 @@ Define the values that change each time a document is made, such as a date, a cu
 
 **1. Open the fields.** Choose **Template fields** in the editor's menu. The dialog lists the template's fields. Each row shows the display name, the id in brackets and the type, with a red star for a required field and a person for a field people can fill in. Drag a row to reorder it.
 
+![The Template fields box, listing each field with its name, id and type, a red star for a required field, and buttons to add, edit or delete](/assets/images/designer/designer-template-fields.png){: .pw-img }
+
 **2. Add a field.** Choose **Add Field** and fill in the form.
+
+![The Add Field form, with the display name, type, editing options and default value](/assets/images/designer/designer-add-field.png){: .pw-img .pw-img-natural }
 
 | Setting | Description |
 |---|---|
@@ -32,10 +36,10 @@ Define the values that change each time a document is made, such as a date, a cu
 | **Field identifier (ID)** | The id used in the template. It is read as `{{$fields.id}}`. |
 | **Description** | An optional short sentence to help people enter a right value. |
 | **Type** | Required. The kind of value. See the table below. Changing the type removes any existing data for the field. |
-| **A value is required** | The document cannot be made until the field has a value. |
-| **Is Designer editable only** | Marks the field as one only designers change. On its own it does not stop a value being set from a link: that is the next setting. |
-| **Allow setting via the link URL** | Ticked by default. A value can be sent in the address of the document. See [Link to a document](/paperwork.view/links.html). |
-| **Default value** | The value used until someone changes it. |
+| **A value is required** | The document cannot be made until the field has a value. A required field must have a default value. |
+| **Is Designer editable only** | Marks the field as one a Writer filling in the form cannot change. On its own it does not stop a value being set from a link: that is the next setting. |
+| **Allow setting via the link URL** | Ticked by default. A link can set the value, as `?fieldId=value`, separately from who can edit it. Leave it off for any value a link must not change. See [Link to a document](/paperwork.view/links.html). |
+| **Default value** | The value used until someone changes it. Leave it blank if it needs to be added when the document is made. |
 
 **3. Use the field in the template.** Click a field in the list to insert it at the cursor in your layout, or write it yourself as `{{$fields.id}}`. A field in a group is read through its group, as `{{$fields.group.child}}`.
 

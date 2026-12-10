@@ -26,12 +26,15 @@ In the field form its type is **Single Group**.
 
 ## Settings
 
-Besides the [settings every field has](/paperwork.design/fields.html):
+![The Add Field form for a Single Group field, with the settings for that type](/assets/images/designer/designer-field-single.png){: .pw-img .pw-img-natural }
+
+Besides the [settings every field has](/paperwork.design/fields.html), **More Options** has:
 
 | Setting | What it does |
 |---|---|
-| Edit in own view | Tick to edit it in a view of its own, opened from an **Edit** button, instead of in the form itself. |
-| Adding fields | In the field list, choose **+** on the group to add a field inside it. |
+| **Edit in own view** | Tick to edit it in a view of its own, opened from an **Edit** button, instead of in the form itself. |
+
+Once the group is saved, add the fields that make up the entry from the field list. Choose **+** on the group to add one.
 
 ## When someone fills it in
 

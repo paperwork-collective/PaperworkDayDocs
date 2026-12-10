@@ -26,11 +26,18 @@ In the field form its type is **Dropdown List**.
 
 ## Settings
 
-Besides the [settings every field has](/paperwork.design/fields.html):
+![The Add Field form for a Dropdown List field, with the settings for that type](/assets/images/designer/designer-field-dropdown.png){: .pw-img .pw-img-natural }
 
-| Setting | What it does |
+A dropdown list has no default value box. Its choices are rows under **More Options**:
+
+| Control | What it does |
 |---|---|
-| Item Value, Item Name | One row for each choice. The **Item Name** is required and is what people see. The **Item Value** is what the template receives. |
+| **Item Value** | What the template receives when the choice is picked. |
+| **Item Name** | What people see. Required. |
+| The circle at the start of a row | Makes that choice the default. The circle in the heading row clears the choice. |
+| **+** | Adds a row. |
+| The red **x** | Removes a row. |
+| The handle at the left of a row | Drag it to reorder the choices. |
 
 ## When someone fills it in
 

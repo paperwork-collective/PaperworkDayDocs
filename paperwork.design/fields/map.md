@@ -26,14 +26,16 @@ In the field form its type is **Map**.
 
 ## Settings
 
-Besides the [settings every field has](/paperwork.design/fields.html):
+![The Add Field form for a Map field, with the settings for that type](/assets/images/designer/designer-field-map.png){: .pw-img .pw-img-natural }
+
+Besides the [settings every field has](/paperwork.design/fields.html), **More Options** has:
 
 | Setting | What it does |
 |---|---|
-| Width (px), Height (px) | The size of the map image. The defaults are 600 by 400. |
-| Default Zoom | How close the map is. The default is 14. |
-| Map Type | Roadmap, Satellite, Terrain or Hybrid. |
-| Min Markers, Max Markers | The fewest and most markers allowed. The fewest is 1 by default. |
+| **Width (px)**, **Height (px)** | The size of the map image. The defaults are 600 by 400. |
+| **Default Zoom** | How close the map is. The default is 14. |
+| **Map Type** | **Roadmap**, **Satellite**, **Terrain** or **Hybrid**. |
+| **Min Markers**, **Max Markers** | The fewest and most markers allowed. The fewest is 1 by default. |
 
 ## When someone fills it in
 

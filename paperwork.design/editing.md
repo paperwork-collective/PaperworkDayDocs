@@ -30,6 +30,8 @@ The editor has a menu on the left, the content in the middle, and the preview on
 
 **Close** at the bottom leaves the editor.
 
+![The editor: the menu on the left, the layout in code in the middle, and the preview of the generated document on the right](/assets/images/designer/designer-editor.png){: .pw-img }
+
 Across the top of the content are its tabs: each layout, the **Field Values**, each style and each data source, with a list for any that do not fit. For example a template can have **Layout - main**, **Style - main** and **Data - model**.
 
 ## Edit the layout
@@ -49,13 +51,17 @@ Choose **Run** at the bottom right, or press the keyboard shortcut shown on it. 
 
 **Document properties** sets what is stored in the generated PDF, and what people can do with it.
 
+![The Document properties box: the information stored in the file, what people can do with the document, the open password and the form data option](/assets/images/designer/designer-doc-properties.png){: .pw-img .pw-img-natural }
+
 | Setting | Description |
 |---|---|
-| **Title**, **Author**, **Subject**, **Keywords** | The information stored in the file. The title and author can use expressions, such as a company name from your data. The producer is set by Paperwork. |
-| **Allow** | What the PDF permits: printing, copying text and images, commenting, filling in forms, changing the document and accessibility tools for screen readers. |
-| **Owner password** | Set automatically by default. |
-| **Open password** | Tick **Require a password to open the downloaded document** to ask for one. |
-| **Attach** | Tick to attach the answers to the document. |
+| **Title**, **Author**, **Subject**, **Keywords** | The information shown in a PDF reader's document properties. These come from the main layout's `<title>` and `<meta>` tags, so `{{fields}}` can be used in them. The producer is set by Paperwork. |
+| **Allow** | What people can do with a document made from the template: printing, copying text and images, commenting, filling in forms, changing the document and accessibility tools for screen readers. All are ticked. Untick anything to restrict it. |
+| **Open password** | Tick **Require a password to open the downloaded document**. The person making the document chooses the password when they download it. |
+| **Attach** | Tick **Attach the answers to the document** to include the fields people fill in as an attachment, so a document can be filled in again from the file alone. |
+
+{: .important }
+> **Anyone who can open the document can read the attached answers,** so leave **Attach** off for anything sensitive.
 
 ## When the engine is newer
 

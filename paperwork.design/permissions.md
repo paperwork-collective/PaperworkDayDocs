@@ -29,9 +29,13 @@ Find out which licence a person needs for a task, and what they can do in the De
 
 Each licence includes everything in the ones before it. A person who joins a team keeps the licence they bought: the team's Publisher invites them to one of their seats, and their own templates stay with them. See [Collections and teams](/paperwork.design/collections.html).
 
+![Licence options: the Writer, Editor and Publisher licences and the Portal subscription, each with what it includes](/assets/images/designer/designer-licence-options.png){: .pw-img }
+
 ## What each licence can do
 
 **Yes** means the licence includes it.
+
+![Feature comparison by role: the features of the Designer in groups, with a tick or a cross for the Writer, Editor and Publisher licences](/assets/images/designer/designer-licence-comparison.png){: .pw-img }
 
 ### Making documents
 

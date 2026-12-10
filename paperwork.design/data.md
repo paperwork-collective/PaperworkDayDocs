@@ -27,6 +27,8 @@ Give a template data beyond single values, such as a list of line items or a cus
 
 **2. Give it an id.** The id is how the template refers to the data, such as `{{order.total}}`. It can only contain letters and underscores, must be unique within the template, and cannot be `fields`, `user` or `environment`, which are reserved.
 
+![The first step of adding a data source, with the source id and the source type](/assets/images/designer/designer-add-data-source.png){: .pw-img .pw-img-natural }
+
 **3. Choose the source type.** Each type has its own page.
 
 | Source type | What it is |
@@ -37,7 +39,9 @@ Give a template data beyond single values, such as a list of line items or a cus
 | [**Remote Request (no CORS)**](/paperwork.design/data/no-cors.html) | A request made on your behalf, for an address that a browser would block from a web page. |
 | [**Shared Asset File**](/paperwork.design/data/shared-asset.html) | A data file from your [shared assets](/paperwork.design/assets.html), a layout, stylesheet, data file or image held in your account. |
 
-**4. Fill in the details.** For a remote request, choose the request method and the format of the response: JSON, a cascading style sheet, HTML or XHTML (valid XML content). The new source gets its own tab in the editor, where you can see the data it loaded.
+**4. Fill in the details.** Choose **Next**, then enter the address the data is loaded from. Use `{{handlebars}}` to put a field's value in the address. Choose the request method and the format of the response: JSON, a cascading style sheet, HTML or XHTML (valid XML content). The new source gets its own tab in the editor, where you can see the data it loaded.
+
+![The second step of adding a data source, with the request method, the request address, the request parameters and the response format](/assets/images/designer/designer-add-data-location.png){: .pw-img .pw-img-natural }
 
 **5. Run the template.** Choose **Run**, and check the data appears.
 

@@ -15,14 +15,20 @@ has_toc: false
 
 A template is saved in versions. To change one, **check it out**. On a checked-in template, **Edit** asks: "Do you want to check out version {n} to be able to edit the content? Whilst checked out, no-one else will be able to change the file, but any published versions can still be used." Choose **Check-out**.
 
+![The check out box: Do you want to check out the next version to be able to edit the content?](/assets/images/designer/designer-check-out.png){: .pw-img .pw-img-natural }
+
 When you are happy, **check it in**, from **Check in** in the editor's menu or from the template's page. The dialog says "Check in version {n} to be able to share it with others." Checking in saves the version so that others who can edit the file can get it. Documents are still created from the published version until this one is published.
+
+![The check in box, with a tick box to keep a check out to continue editing](/assets/images/designer/designer-check-in.png){: .pw-img .pw-img-natural }
 
 - Tick **Keep a check out to continue editing** to check in and carry on working.
 - If the last run of the template failed, the dialog tells you your latest edits have not been saved, and lets you check in your latest edits or keep the last version that ran. See [Troubleshooting](/paperwork.design/troubleshooting.html).
 
 ## Publish
 
-Choose **Publish** in the editor's menu, or on the template's page. The dialog is headed "Publish version {n} to create the new standard!": this will be the new version everyone uses by default. You choose where to publish it:
+Choose **Publish** in the editor's menu, or on the template's page. The dialog is headed "Publish version {n} to create the new standard!": this will be the new version everyone uses by default. ![The Publish box: Publish to a public or a personal template, the share card tick box and the notes on what each does](/assets/images/designer/designer-publish.png){: .pw-img .pw-img-natural }
+
+You choose where to publish it:
 
 | Publish to | Who can use it |
 |---|---|
@@ -53,6 +59,8 @@ A Blueprint is a template that others can import and use as a starting point. Ch
 | **Tags** | Up to ten words or short phrases, separated by commas, to help people find it. |
 | **Include share-card** | The picture, title and description that show when a link is pasted into a message. |
 
+![The Publish as Reference Blueprint box, with where to publish, replace or create new, title, description, tags and the share card](/assets/images/designer/designer-blueprint.png){: .pw-img .pw-img-natural }
+
 ## When the engine is newer
 
 The engine is the part of Paperwork that lays out and writes the document. Each template you publish records the engine release it was published on, and the [Viewer](/paperwork.view/engine-version.html) always makes the document on that release. Published links do not change when Paperwork is updated.
@@ -72,6 +80,8 @@ The [CLI](/paperwork.cli/) and [Paperwork.Core](/paperwork.core/) are not affect
 ## Embed and link
 
 Every template has a unique reference you can use in the viewer, the CLI and your own pages. Choose to **embed** the template to see:
+
+![The Embed your template box, with the template reference and the link that opens it in the Viewer, each with a copy button](/assets/images/designer/designer-embed.png){: .pw-img .pw-img-natural }
 
 - the **template reference**, and for a collection, the **collection reference**, each with a button to copy it;
 - a **link** that opens the template in the [viewer](/paperwork.view/links.html). For a personal template the link has `/personal/` in it.

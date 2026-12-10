@@ -26,12 +26,14 @@ In the field form its type is **Date**.
 
 ## Settings
 
+![The Add Field form for a Date field, with the settings for that type](/assets/images/designer/designer-field-date.png){: .pw-img .pw-img-natural }
+
 Besides the [settings every field has](/paperwork.design/fields.html):
 
 | Setting | What it does |
 |---|---|
-| Min Value, Max Value | The earliest and latest date allowed. Under **More Options**. |
-| Default value | Besides a fixed date, you can choose a date worked out when the document is made: today (the local date at the time of generation), yesterday, tomorrow, the first or last day of the current month, or the first or last day of the current year. |
+| **Default value** | A fixed date, or one worked out when the document is made, from the calendar button beside the box: today (the local date at the time of generation), yesterday, tomorrow, the first or last day of the current month, or the first or last day of the current year. |
+| **Min Value**, **Max Value** | The earliest and latest date allowed, chosen from a list that starts at **None**. Under **More Options**. |
 
 ## When someone fills it in
 

@@ -26,11 +26,13 @@ In the field form its type is **Image Asset File**.
 
 ## Settings
 
-Besides the [settings every field has](/paperwork.design/fields.html):
+![The Add Field form for a Image Asset File field, with the settings for that type](/assets/images/designer/designer-field-image-asset.png){: .pw-img .pw-img-natural }
+
+Besides the [settings every field has](/paperwork.design/fields.html), **More Options** has:
 
 | Setting | What it does |
 |---|---|
-| Allow upload of new files | Ticked by default. People can upload a new image as well as pick one from the library. |
+| **Allow upload of new files** | Unticked by default. Tick it so people can upload a new image as well as pick one from the library. |
 
 ## When someone fills it in
 

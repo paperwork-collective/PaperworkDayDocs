@@ -26,13 +26,15 @@ In the field form its type is **Value List**.
 
 ## Settings
 
-Besides the [settings every field has](/paperwork.design/fields.html):
+![The Add Field form for a Value List field, with the settings for that type](/assets/images/designer/designer-field-value-list.png){: .pw-img .pw-img-natural }
+
+Besides the [settings every field has](/paperwork.design/fields.html), **More Options** has:
 
 | Setting | What it does |
 |---|---|
-| Min Count, Max Count | The fewest and most values allowed. |
-| Value Type | The kind of value each entry is: a single text field, a long text field, a number, a date, a time, a colour, a url link or an email address. |
-| Edit in own view | Tick to edit it in a view of its own, opened from an **Edit** button, instead of in the form itself. |
+| **Min Count**, **Max Count** | The fewest and most values allowed. |
+| **Value Type** | The kind of value each entry is: a single text field, a long text field, a number, a date, a time, a colour, a url link or an email address. |
+| **Edit in own view** | Tick to edit it in a view of its own, opened from an **Edit** button, instead of in the form itself. |
 
 ## When someone fills it in
 

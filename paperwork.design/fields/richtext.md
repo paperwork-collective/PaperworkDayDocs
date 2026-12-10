@@ -26,11 +26,15 @@ In the field form its type is **Rich Text**.
 
 ## Settings
 
-Besides the [settings every field has](/paperwork.design/fields.html):
+![The Add Field form for a Rich Text field, with the settings for that type](/assets/images/designer/designer-field-richtext.png){: .pw-img .pw-img-natural }
+
+Besides the [settings every field has](/paperwork.design/fields.html), **More Options** has:
 
 | Setting | What it does |
 |---|---|
-| Edit in own view | Tick to edit it in a view of its own, opened from an **Edit** button, instead of in the form itself. |
+| **Edit in own view** | Ticked by default. The text is edited in a view of its own, opened from an **Edit** button. Untick it to edit the text in the form itself. |
+
+A rich text field has no default value box.
 
 ## When someone fills it in
 

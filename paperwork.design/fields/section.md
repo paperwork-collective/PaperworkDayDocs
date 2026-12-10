@@ -26,7 +26,9 @@ In the field form its type is **Section**.
 
 ## Settings
 
-This type has no settings of its own. It has the [settings every field has](/paperwork.design/fields.html).
+![The Add Field form for a Section field, with the settings for that type](/assets/images/designer/designer-field-section.png){: .pw-img .pw-img-natural }
+
+A section has only a **Display name**, a **Description** and the **Type**. It holds no value, so it has none of the editing options and no default value.
 
 ## When someone fills it in
 

@@ -26,12 +26,14 @@ In the field form its type is **Time**.
 
 ## Settings
 
+![The Add Field form for a Time field, with the settings for that type](/assets/images/designer/designer-field-time.png){: .pw-img .pw-img-natural }
+
 Besides the [settings every field has](/paperwork.design/fields.html):
 
 | Setting | What it does |
 |---|---|
-| Min Value, Max Value | The earliest and latest time allowed. Under **More Options**. |
-| Default value | Besides a fixed time, you can choose the local time at the time of generation. |
+| **Default value** | A fixed time, or the local time at the time of generation, from the clock button beside the box. |
+| **Min Value**, **Max Value** | The earliest and latest time allowed, chosen from a list that starts at **None**. Under **More Options**. |
 
 ## When someone fills it in
 

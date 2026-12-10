@@ -35,6 +35,8 @@ Sign in to the Designer, and learn where your templates, your team's collections
 | **Paste any content** | HTML or rich text pasted from another page or application. |
 | **From a blueprint** | A published example, copied as your starting point. |
 
+![The Designer home page, with five ways to start a new template and the templates you worked on most recently](/assets/images/designer/designer-home.png){: .pw-img }
+
 **3. Use the menu.** The menu on the left is the same on every page.
 
 | Menu | Entries |
@@ -56,11 +58,17 @@ Each page lists its templates or collections as a grid or a list. They share the
 
 **My templates** are private to you until you publish them. Each card shows a chip for how it is published: **Published** for the public library, or **Personal** for just you. A template you have checked out shows **Checked out** with its version, and the line under it says when it was last changed and whether it is checked in. Open a card to see its [template details](/paperwork.design/template-details.html).
 
+![My Templates as a grid, each card with a chip for how it is published, the version checked out to you, and buttons to see the details, run, edit or delete it](/assets/images/designer/designer-my-templates.png){: .pw-img }
+
 **My collections** shows every collection you belong to, as an owner, editor or writer, and **Shared collections** shows the ones shared with you. See [Collections](/paperwork.design/collections.html).
 
 **Public templates** are published for anyone to use. People can make documents from them without signing in, and you can copy one to make it your own. Use **Show only my templates** to see the ones you published.
 
+![Public Templates, listing the templates published for anyone to use](/assets/images/designer/designer-public-templates.png){: .pw-img }
+
 **Public blueprints** are samples, reference templates and shared content to start your own templates from. Create a template from one and make it your own, or copy content from inside it. Tags help you find the one you want.
+
+![Public Blueprints as a list, each with its description, tags, and buttons to see it, run it or create a copy](/assets/images/designer/designer-public-blueprints.png){: .pw-img }
 
 ## Check it worked
 

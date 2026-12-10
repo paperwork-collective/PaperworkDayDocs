@@ -31,7 +31,11 @@ Generate the document as you work, check it page by page, try different values, 
 | **Download** | Save the PDF. |
 | **Field Values** | Open the field values, below. |
 
+![The editor after a run: the layout in code on the left and the generated cover page in the preview on the right](/assets/images/designer/designer-editor.png){: .pw-img }
+
 **3. Try different values.** Choose **Field Values** to open a panel over the preview with every field of the template. Change a value, such as a date, a choice, a list or the address on a map, and run the template again. **Reset to defaults** puts the template's own values back. The panel can be made larger, or closed.
+
+![The Field Values panel over the preview, listing each field with an Edit button or a box, and the Roofs Surveyed list](/assets/images/designer/designer-preview-field-values.png){: .pw-img }
 
 **4. See where the time goes.** Choose the bug icon at the left of the bar at the bottom to open the **Execution Log**. It shows a timeline of each step, with how long it took:
 
@@ -45,6 +49,8 @@ Generate the document as you work, check it page by page, try different values, 
 | **Generating file** | Writing the PDF. |
 
 The log also has a **Log level** setting and a **Show overlay grid** tick box.
+
+![The Execution Log under the editor, with a timeline of loading the template, building, binding data, laying out pages and generating the file](/assets/images/designer/designer-execution-log.png){: .pw-img }
 
 ## When a run fails
 

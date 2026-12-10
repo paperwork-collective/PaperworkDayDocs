@@ -26,12 +26,15 @@ In the field form its type is **Long Text Field**.
 
 ## Settings
 
-Besides the [settings every field has](/paperwork.design/fields.html):
+![The Add Field form for a Long Text Field field, with the settings for that type](/assets/images/designer/designer-field-long-text.png){: .pw-img .pw-img-natural }
+
+Besides the [settings every field has](/paperwork.design/fields.html), **More Options** has:
 
 | Setting | What it does |
 |---|---|
-| Min Length, Max Length | The shortest and longest text allowed. Under **More Options**. |
-| Reg-Ex | A pattern the text must match. Under **More Options**. |
+| **Min Length**, **Max Length** | The shortest and longest text allowed. |
+
+The default value is a box of several lines.
 
 ## When someone fills it in
 

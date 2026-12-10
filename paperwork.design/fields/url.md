@@ -26,7 +26,13 @@ In the field form its type is **Url link**.
 
 ## Settings
 
-This type has no settings of its own. It has the [settings every field has](/paperwork.design/fields.html).
+![The Add Field form for a Url link field, with the settings for that type](/assets/images/designer/designer-field-url.png){: .pw-img .pw-img-natural }
+
+Besides the [settings every field has](/paperwork.design/fields.html), **More Options** has:
+
+| Setting | What it does |
+|---|---|
+| **Reg-Ex** | A pattern the address must match. |
 
 ## When someone fills it in
 

@@ -26,7 +26,15 @@ In the field form its type is **Color**.
 
 ## Settings
 
-This type has no settings of its own. It has the [settings every field has](/paperwork.design/fields.html).
+![The Add Field form for a Color field, with the settings for that type](/assets/images/designer/designer-field-color.png){: .pw-img .pw-img-natural }
+
+Besides the [settings every field has](/paperwork.design/fields.html):
+
+| Setting | What it does |
+|---|---|
+| **Default value** | A colour, chosen with a colour picker. It shows as a bar of the chosen colour. |
+
+This type has no other settings.
 
 ## When someone fills it in
 

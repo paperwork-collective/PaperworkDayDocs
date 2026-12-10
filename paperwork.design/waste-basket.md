@@ -26,6 +26,8 @@ Put back a template or a collection that was deleted, or remove it for good.
 
 **2. Find the item.** Each row shows the title, the collection, when it was last changed and the owner. Use **Refresh** to update the list.
 
+![The waste basket, with the Templates and Collections tabs, and Restore and Delete forever for each deleted template](/assets/images/designer/designer-waste-basket.png){: .pw-img }
+
 **3. Restore it or delete it.**
 
 - **Restore** puts it back where it was.

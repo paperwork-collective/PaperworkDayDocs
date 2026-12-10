@@ -26,13 +26,16 @@ In the field form its type is **List Group**.
 
 ## Settings
 
-Besides the [settings every field has](/paperwork.design/fields.html):
+![The Add Field form for a List Group field, with the settings for that type](/assets/images/designer/designer-field-list.png){: .pw-img .pw-img-natural }
+
+Besides the [settings every field has](/paperwork.design/fields.html), **More Options** has:
 
 | Setting | What it does |
 |---|---|
-| Min Count, Max Count | The fewest and most rows allowed. |
-| Edit in own view | Tick to edit it in a view of its own, opened from an **Edit** button, instead of in the form itself. |
-| Adding fields | In the field list, choose **+** on the list to define what each row holds. |
+| **Min Count**, **Max Count** | The fewest and most rows allowed. |
+| **Edit in own view** | Tick to edit it in a view of its own, opened from an **Edit** button, instead of in the form itself. |
+
+Once the list is saved, add the fields that make up one entry from the field list. Choose **+** on the list to add one.
 
 ## When someone fills it in
 
