@@ -16,19 +16,32 @@
       Two compiled colour schemes. By default the visitor's system setting decides which applies;
       a saved choice (localStorage "pw-theme") overrides it, set here before first paint.
     {%- endcomment %}
-    <link rel="stylesheet" id="pw-css-light" href="{{ '/assets/css/just-the-docs-paperwork-light.css' | relative_url }}" media="(prefers-color-scheme: light)">
-    <link rel="stylesheet" id="pw-css-dark" href="{{ '/assets/css/just-the-docs-paperwork-dark.css' | relative_url }}" media="(prefers-color-scheme: dark)">
+    {%- comment -%}
+      The two schemes are written by this script, with the right media already set, so that the one
+      in use blocks the first paint. Changing the media after the page has started to parse left the
+      page unstyled for a moment (the icons showed at full size) when a saved choice differed from
+      the system setting. The ids are kept: pw-site.js switches them when the visitor changes theme.
+    {%- endcomment %}
     <script>
       (function () {
         var t = null;
         try { t = localStorage.getItem('pw-theme'); } catch (e) {}
+        var lm = '(prefers-color-scheme: light)', dm = '(prefers-color-scheme: dark)';
         if (t === 'light' || t === 'dark') {
-          document.getElementById('pw-css-light').media = t === 'light' ? 'all' : 'not all';
-          document.getElementById('pw-css-dark').media = t === 'dark' ? 'all' : 'not all';
+          lm = t === 'light' ? 'all' : 'not all';
+          dm = t === 'dark' ? 'all' : 'not all';
           document.documentElement.setAttribute('data-theme', t);
         }
+        document.write(
+          '<link rel="stylesheet" id="pw-css-light" href="{{ '/assets/css/just-the-docs-paperwork-light.css' | relative_url }}" media="' + lm + '">' +
+          '<link rel="stylesheet" id="pw-css-dark" href="{{ '/assets/css/just-the-docs-paperwork-dark.css' | relative_url }}" media="' + dm + '">'
+        );
       }());
     </script>
+    <noscript>
+      <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-paperwork-light.css' | relative_url }}" media="(prefers-color-scheme: light)">
+      <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-paperwork-dark.css' | relative_url }}" media="(prefers-color-scheme: dark)">
+    </noscript>
     <link rel="preload" href="{{ '/assets/fonts/barlow-400-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="{{ '/assets/fonts/barlow-condensed-600-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   
