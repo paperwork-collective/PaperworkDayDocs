@@ -23,11 +23,28 @@ Choose **New blank template** in the menu, or **Start from scratch** on the home
 | **Title** | Required. The title also decides the template's address, so if you already have a template with that title, a number is added to keep it unique. |
 | **Description** | Optional. A short sentence about what the template makes. |
 | **Tags** | Optional. Up to ten words or short phrases, separated by commas. |
-| **Collection** | Required. **My Templates** keeps the template private to you until you publish it. A collection shares it only with the collection's members, and its owners decide who can see and edit it. |
+| **Collection** | Required. Where the template lives. **My Templates** is always there. What else you see depends on your licence. See [Where the template goes](#where-the-template-goes) below. |
 
 ![The New template form, with title, description, tags and collection](/assets/images/designer/designer-new-template.png){: .pw-img }
 
-Choose **Create**. The Designer opens your new template on a blank page, ready to design. If the collection you need is not in the list, choose **Add New Collection**.
+Choose **Create**. The Designer opens your new template on a blank page, ready to design.
+
+### Where the template goes
+
+Everyone has **My Templates**. A template there is private to you until you publish it.
+
+What else you can choose depends on your [licence](/paperwork.design/permissions.html):
+
+| Licence | Where you can create a template |
+|---|---|
+| **Writer** | **My Templates**. |
+| **Editor** | **My Templates**, and a **private collection** you are a member of. A template in a collection is shared with the members of that collection. |
+| **Publisher** | **My Templates**, a private collection, and a **new collection** of your own. |
+
+Only **Publishers** can create a new collection. Choose **Add New Collection** in the list, and the collection is made with you as its only member. You then add the people who work in it, and give them their licences. See [Collections and teams](/paperwork.design/collections.html).
+
+If the collection you need is not in the list, you are not a member of it. Ask the Publisher who runs it to add you.
+
 
 ## Import
 
