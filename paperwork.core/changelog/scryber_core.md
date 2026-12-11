@@ -29,6 +29,19 @@ render_with_liquid: false
 
 ## Version 9
 
+### 9.12.1 - 11 December 2026
+
+A small release of fixes. There are no breaking changes, and Scryber.Core.OpenType stays at 9.12.0.
+
+#### Fixes
+
+- **Two expressions in one value** - an attribute, `<title>` or `<meta content>` that started and ended with an expression and held more than one, such as `title="{{model.first}} {{model.last}}"` or `"{{model.code}}{{model.number}}"`, failed to bind. The expressions, and any text between them, are now joined - as they already were when the value started or ended with text.
+
+#### Changes
+
+- **SVG rotate about a point** - the svg transform `rotate(angle cx cy)` turns a shape about the point `cx, cy`, e.g. `transform="rotate(45 50 50)"`. Only `rotate(angle)`, about the origin, was supported.
+- **A clear error for a literal `data-value`** - the `data-value` of a `<var>` only takes an expression. A literal value, such as `data-value="12"`, now fails with a message that says so and how to write it - `data-value="{{12}}"`, or `data-value="{{'text'}}"` for text. It failed with *Object reference not set to an instance of an object*.
+
 ### 9.12.0 - 30 November 2026
 
 Table rows that split across pages, after the 9.12.0-beta.1 of 26 November. Templates with tall table rows, and tightly fitted text, can look different: read the changes below before moving a template to it.
