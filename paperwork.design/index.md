@@ -14,6 +14,8 @@ description: "The Paperwork template designer: build or import a document templa
 
 A template is an HTML and CSS layout, JSON data, and fields for the values that change each time. In the Designer you build one visually or in code, preview it with your data, check each change in as a version, and publish it. Once it's published, people, scripts and AI can all make documents from that one version.
 
+![My Templates in the Designer, with a card for each template, its status, and buttons to see the details, run, edit or delete it](/assets/images/designer/designer-my-templates.png){: .pw-img }
+
 ### Who it is for
 
 - Designers and frontend developers who build templates (Editors).
@@ -36,6 +38,10 @@ A template is an HTML and CSS layout, JSON data, and fields for the values that 
 | Claude to write a template or make a document for you | [Paperwork.Skill](/paperwork.skill/) |
 
 Open the designer at [paperwork.design](https://paperwork.design/).
+
+![The visual designer: a letter being designed on the left, and the generated letter in the preview on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
+
+You design a template on the page, with a toolbar like a word processor, and the preview shows the document you get. If you know HTML and CSS you can [work in code](/paperwork.design/modes.html) instead.
 
 ## The workflow
 

@@ -58,6 +58,16 @@ Tick **Don't show me again** and the message stops appearing. The **lock** besid
 
 ![Code view in two columns: the layout in code on the left and the preview on the right](/assets/images/designer/designer-editor.png){: .pw-img }
 
+### Help while you code
+
+In code view a **question mark** appears at the top, beside the layout menu. Choose it to open the Paperwork help beside the editor, so you can look up a tag, a style or an expression without leaving the template.
+
+![Code view with the Paperwork help open beside it, listing Tags and attributes, Supported Styles, Binding Expressions and SVG Drawing support](/assets/images/designer/designer-context-help.png){: .pw-img }
+
+The help lists the supported tags and their attributes, the supported styles, the binding expressions and functions, and the SVG drawing support. Choose a section to go into it, and use the arrows and the list at the top to move around.
+
+![The help opened at Tags and attributes, with the document tags, meta data tags, standard tags and headings](/assets/images/designer/designer-context-help-tags.png){: .pw-img }
+
 In code view the menu on the left also has **Add stylesheet**, **Add data source** and **Add layout**, and there is a tab for each layout, stylesheet and data source. See [The editor](/paperwork.design/editing.html).
 
 ## One, two or three columns
