@@ -32,7 +32,7 @@ In the visual designer the tabs are **Design**, **Field Values** and **Preview**
 
 ![The Fields list in the toolbar, with each of the template's fields, Custom expression and Add new field](/assets/images/designer/designer-visual-fields-list.png){: .pw-img }
 
-- **Field Values** is a form with one row for each of the template's fields. You fill in the values here, without touching the layout.
+- **Field Values** is a form with each of the template's fields. You fill in the values here, without touching the layout. They are used in the preview, and they are the default values in any published template. See [Fields](/paperwork.design/fields.html) for the options on field types, visibility, groups and validation.
 
 ![The Field Values tab as a form, with a box for each of the template's fields](/assets/images/designer/designer-visual-field-values.png){: .pw-img }
 
