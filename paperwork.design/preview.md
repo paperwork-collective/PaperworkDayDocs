@@ -31,7 +31,7 @@ Generate the document as you work, check it page by page, try different values, 
 | **Download** | Save the PDF. |
 | **Field Values** | Open the field values, below. |
 
-![The editor after a run: the layout in code on the left and the generated cover page in the preview on the right](/assets/images/designer/designer-editor.png){: .pw-img }
+![The editor after a run: the design on the left and the generated letter in the preview on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
 
 **3. Try different values.** Choose **Field Values** to open a panel over the preview with every field of the template. Change a value, such as a date, a choice, a list or the address on a map, and run the template again. **Reset to defaults** puts the template's own values back. The panel can be made larger, or closed.
 

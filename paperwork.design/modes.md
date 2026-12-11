@@ -26,13 +26,17 @@ The editor opens in the visual designer. Open the **layout menu** (the icon at t
 
 In the visual designer the tabs are **Design**, **Field Values** and **Preview**.
 
-![The visual designer: the document on the page with its fields, and the header and footer buttons above it](/assets/images/designer/designer-visual-design.png){: .pw-img }
+![The visual designer: a letter with its header, main content and footer, and the editing toolbar above it](/assets/images/designer/designer-visual-design.png){: .pw-img }
 
-- **Design** shows the page. Change the content and its style on the page itself. A repeating part of the page is marked, for example with `Repeats: …`, so you can see what is produced once for each item of data.
-- The buttons above the page, **+ Header**, **+ Cont. Header**, **+ Cont. Footer** and **+ Footer**, add a header or footer. A continuation header or footer shows on every page after the first.
-- **Field Values** is a form with one row for each of the template's [fields](/paperwork.design/fields.html). You fill in the values here, without touching the layout.
+- **Design** shows the page, with its **header**, **main content** and **footer**. Change the content and its style on the page itself, with the toolbar above it: paragraph styles, fonts, colours, lists, links, tables, images and more. A repeating part of the page is marked, for example with `Repeats: …`, so you can see what is produced once for each item of data.
+- The buttons above the page, **+ Header**, **+ Cont. Header**, **+ Cont. Footer** and **+ Footer**, add a header or footer that is not there yet. A continuation header or footer shows on every page after the first.
+- The **Fields** list in the toolbar puts one of the template's [fields](/paperwork.design/fields.html) in the page where the cursor is, as `{{$fields.name}}`. It also has **Custom expression…** and **Add new field…**.
 
-![The Field Values tab as a form: a list for the company and one for the month, each with its description](/assets/images/designer/designer-visual-field-values.png){: .pw-img }
+![The Fields list in the toolbar, with each of the template's fields, Custom expression and Add new field](/assets/images/designer/designer-visual-fields-list.png){: .pw-img }
+
+- **Field Values** is a form with one row for each of the template's fields. You fill in the values here, without touching the layout.
+
+![The Field Values tab as a form, with a box for each of the template's fields](/assets/images/designer/designer-visual-field-values.png){: .pw-img }
 
 Headers, footers and the main content all work this way.
 
@@ -52,6 +56,8 @@ Switch **Code view** on in the layout menu. You are asked to check you are sure,
 
 Tick **Don't show me again** and the message stops appearing. The **lock** beside the switch keeps the editor in code view every time you open a template. Use it if you know HTML and CSS, and you want to stay that way.
 
+![Code view in two columns: the layout in code on the left and the preview on the right](/assets/images/designer/designer-editor.png){: .pw-img }
+
 In code view the menu on the left also has **Add stylesheet**, **Add data source** and **Add layout**, and there is a tab for each layout, stylesheet and data source. See [The editor](/paperwork.design/editing.html).
 
 ## One, two or three columns
@@ -62,10 +68,10 @@ The layout menu also chooses how much you see at once.
 |---|---|
 | **Single view** | All the content in a single column, one tab at a time. |
 | **2 Column view** | The code or the design on one side, and the preview on the other. |
-| **Triple Column** | Data and style, with the layout, then the preview. |
+| **Triple Column** | In the visual designer: the design, the field values and the preview side by side. In code view: data and style, with the layout, then the preview. |
 
-![The two column view: the field values form on the left and the preview on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
+![The two column view: the design of the letter on the left and the generated letter on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
 
-![The triple column view: the design, the field values and the preview side by side](/assets/images/designer/designer-three-column.png){: .pw-img }
+![The triple column view: the design, the field values form and the preview, side by side](/assets/images/designer/designer-three-column.png){: .pw-img }
 
 Use one column on a small screen, two to change something and see the result, and three when you are working with the data, the style and the layout together.

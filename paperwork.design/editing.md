@@ -32,7 +32,7 @@ The editor has a menu on the left, the content in the middle, and the preview on
 
 **Close** at the bottom leaves the editor.
 
-![The editor: the menu on the left, the layout in code in the middle, and the preview of the generated document on the right](/assets/images/designer/designer-editor.png){: .pw-img }
+![The editor: the menu on the left, the design of a letter in the middle, and the preview of the generated letter on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
 
 Across the top of the content are its tabs: each layout, the **Field Values**, each style and each data source, with a list for any that do not fit. For example a template can have **Layout - main**, **Style - main** and **Data - model**.
 

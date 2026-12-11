@@ -15,7 +15,7 @@ has_toc: false
 
 A template is saved in versions. To change one, **check it out**. On a checked-in template, **Edit** asks: "Do you want to check out version {n} to be able to edit the content? Whilst checked out, no-one else will be able to change the file, but any published versions can still be used." Choose **Check-out**.
 
-![The check out box: Do you want to check out the next version to be able to edit the content?](/assets/images/designer/designer-check-out.png){: .pw-img .pw-img-natural }
+![The check out box, with a picture of the template and the question: Do you want to check out version 1.2 to be able to edit the content?](/assets/images/designer/designer-check-out.png){: .pw-img .pw-img-natural }
 
 When you are happy, **check it in**, from **Check in** in the editor's menu or from the template's page. The dialog says "Check in version {n} to be able to share it with others." Checking in saves the version so that others who can edit the file can get it. Documents are still created from the published version until this one is published.
 
