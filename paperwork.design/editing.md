@@ -92,9 +92,22 @@ The layout menu also chooses how much you see at once.
 | **2 Column view** | The code or the design on one side, and the preview on the other. |
 | **Triple Column** | In the visual designer: the design, the field values and the preview side by side. In code view: data and style, with the layout, then the preview. |
 
-![The two column view: the design of the letter on the left and the generated letter on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
+In code view, two columns put the layout, the field values or a style on one side, and the preview on the other:
 
-![The triple column view: the design, the field values form and the preview, side by side](/assets/images/designer/designer-three-column.png){: .pw-img }
+![Code view in two columns: the layout in code on the left, and the generated letter in the preview on the right](/assets/images/designer/designer-code-two-column.png){: .pw-img }
+
+Three columns put the data and the style on the left, the layout in the middle, and the preview on the right. Each column has its own tabs, so you can see the field values or a stylesheet, the layout, and the result together:
+
+![Code view in three columns: the field values as JSON, the layout in HTML, and the generated letter in the preview](/assets/images/designer/designer-code-three-column.png){: .pw-img }
+
+### Dynamic sizing
+
+The columns fit the window you have.
+
+- **The window decides how many columns you get.** If there is not room for the view you choose, the editor shows fewer columns. Code needs more room than the visual designer: in a narrow window code view stays in one column, in a wider one it can show two, and in a wide one three. The visual designer can show three columns in a narrower window.
+- **Drag the divider to resize.** Drag the line between two columns to give one more room and the other less. For example, make the preview narrower to make room for the code.
+
+![Code view in three columns after the divider beside the preview was dragged to the left, so the preview is wider and the layout narrower](/assets/images/designer/designer-code-resized.jpg){: .pw-img }
 
 Use one column on a small screen, two to change something and see the result, and three when you are working with the data, the style and the layout together.
 
