@@ -62,9 +62,11 @@ The editor has a menu on the left, the content in the middle, and the preview on
 
 ![The editor: the menu on the left, the design of a letter in the middle, and the preview of the generated letter on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
 
+## The tabs and the bar
+
 Across the top of the content are its tabs: each layout, the **Field Values**, each style and each data source, with a list for any that do not fit. For example a template can have **Layout - main**, **Style - main** and **Data - model**.
 
-## The bar under the tabs
+![The tabs across the top of the content, and the bar under them, with search, refresh, the address of a remote data source, and the pencil](/assets/images/designer/designer-tabs-and-bar.png){: .pw-img }
 
 Each tab has a bar under it, with controls that show their purpose when you move the mouse over them.
 
