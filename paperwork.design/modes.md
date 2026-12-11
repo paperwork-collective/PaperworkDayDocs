@@ -5,22 +5,20 @@ parent: Paperwork.Design
 parent_url: /paperwork.design/
 has_children: false
 has_toc: false
-title: Design or code
-nav_order: 5.5
-description: "The two ways to work in the Paperwork Designer editor: the visual designer, which needs no technical skill, and code view. And the one, two and three column layouts."
+title: The template designer
+nav_order: 4.5
+description: "The two ways to work on a template in the Paperwork Designer: a word processor style visual designer, and a code editor for the layout, style and data. And the one, two and three column views."
 ---
-# Design or code
+# The template designer
 
-The editor has **two modes**. Most people never need the second.
+The editor has two modes. The first is a word processor style **visual designer**, which can easily be used to refactor, update and modify templates, specifically those imported from Word. The second is a fully featured **code editor** for the HTML layout(s), CSS style(s) and JSON data.
 
 | Mode | For | What you do |
 |---|---|---|
 | **Visual designer** | Everyone. No technical skill needed. | Edit the content and its styling on the page, and fill in the template's fields in a form. Sections can repeat. |
 | **Code view** | People who know HTML and CSS. | Edit the layout, the stylesheets and the data directly, in code. |
 
-The editor opens in the visual designer. Open the **layout menu** (the icon at the top right) to change.
-
-![The layout options menu, with the Code view switch and a lock, and the single, two column and three column views](/assets/images/designer/designer-layout-menu.png){: .pw-img .pw-img-natural }
+The editor opens in the visual designer. To change, see [Switching between modes](/paperwork.design/editing.html#switching-between-modes).
 
 ## The visual designer
 
@@ -46,15 +44,11 @@ Some templates use code the visual designer cannot show. The designer says so, a
 
 ![A warning: This template cannot be designed here. Switch to Code view from the layout menu to edit it](/assets/images/designer/designer-cannot-design.png){: .pw-img .pw-img-natural }
 
-Choose **Code view** from the layout menu to edit it. This applies to the headers, the footers and the main content.
+Choose **Code view** from the layout menu to edit it (see [Switching between modes](/paperwork.design/editing.html#switching-between-modes)). This applies to the headers, the footers and the main content.
 
 ## Code view
 
-Switch **Code view** on in the layout menu. You are asked to check you are sure, and then you are in.
-
-![The Code view message: Experience the true power. If you know HTML and CSS, come in and code away. Use the lock icon to stay that way.](/assets/images/designer/designer-code-view-prompt.png){: .pw-img .pw-img-natural }
-
-Tick **Don't show me again** and the message stops appearing. The **lock** beside the switch keeps the editor in code view every time you open a template. Use it if you know HTML and CSS, and you want to stay that way.
+To switch to code view, see [Switching between modes](/paperwork.design/editing.html#switching-between-modes).
 
 ![Code view in two columns: the layout in code on the left and the preview on the right](/assets/images/designer/designer-editor.png){: .pw-img }
 
@@ -68,7 +62,7 @@ The help lists the supported tags and their attributes, the supported styles, th
 
 ![The help opened at Tags and attributes, with the document tags, meta data tags, standard tags and headings](/assets/images/designer/designer-context-help-tags.png){: .pw-img }
 
-In code view the menu on the left also has **Add stylesheet**, **Add data source** and **Add layout**, and there is a tab for each layout, stylesheet and data source. See [The editor](/paperwork.design/editing.html).
+In code view the menu on the left also has **Add stylesheet**, **Add data source** and **Add layout**, and there is a tab for each layout, stylesheet and data source. See [The template editor](/paperwork.design/editing.html).
 
 ## One, two or three columns
 

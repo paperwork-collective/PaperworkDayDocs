@@ -72,5 +72,5 @@ You can turn your own template into a Blueprint too: see [Publish and share](/pa
 
 ## Next
 
-- [The editor](/paperwork.design/editing.html), to design the template.
+- [The template editor](/paperwork.design/editing.html), to design the template.
 - [Fields](/paperwork.design/fields.html), for the values that change each time.

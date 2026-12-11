@@ -97,6 +97,6 @@ Adding a connection in the Designer needs an Editor licence or above.
 
 ## Next
 
-- [The editor](/paperwork.design/editing.html), [Fields](/paperwork.design/fields.html) and [Data sources](/paperwork.design/data.html): defining fields and data in the Designer.
+- [The template editor](/paperwork.design/editing.html), [Fields](/paperwork.design/fields.html) and [Data sources](/paperwork.design/data.html): defining fields and data in the Designer.
 - [Glossary](/glossary/).
 - [Reference: expressions](/paperwork.core/reference/binding/), for the `{{ }}` language.

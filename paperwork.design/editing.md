@@ -1,7 +1,7 @@
 ---
 layout: default
 render_with_liquid: false
-title: The editor
+title: The template editor
 parent: Paperwork.Design
 parent_url: /paperwork.design/
 nav_order: 5
@@ -9,12 +9,24 @@ has_children: false
 has_toc: false
 description: "The Paperwork Designer editor: the menu, the layout, style, data and field values tabs, running a template, and the document properties."
 ---
-# The editor
+# The template editor
 
-The editor works in two modes, the visual designer and code view. This page describes code view and the parts they share. See [Design or code](/paperwork.design/modes.html) first.
+The editor works in two modes, the visual designer and code view. This page covers switching between them, and the parts they share. For the modes themselves, see [The template designer](/paperwork.design/modes.html).
 {: .no_toc }
 
 A template is made of a layout, styles, data, fields and assets. The editor shows the document as it will be generated, so you see the effect of each change.
+
+## Switching between modes
+
+Open the **layout menu** (the icon at the top right) to switch between the visual designer and code view.
+
+![The layout options menu, with the Code view switch and a lock, and the single, two column and three column views](/assets/images/designer/designer-layout-menu.png){: .pw-img .pw-img-natural }
+
+Switch **Code view** on in the layout menu. You are asked to check you are sure, and then you are in. Switch it off to go back to the visual designer.
+
+![The Code view message: Experience the true power. If you know HTML and CSS, come in and code away. Use the lock icon to stay that way.](/assets/images/designer/designer-code-view-prompt.png){: .pw-img .pw-img-natural }
+
+Tick **Don't show me again** and the message stops appearing. The **lock** beside the switch keeps the editor in code view every time you open a template. Use it if you know HTML and CSS, and you want to stay that way.
 
 ## Open the editor
 
