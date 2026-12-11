@@ -7,18 +7,18 @@ has_children: false
 has_toc: false
 title: The template designer
 nav_order: 4.5
-description: "The two ways to work on a template in the Paperwork Designer: a word processor style visual designer, and a code editor for the layout, style and data. And the one, two and three column views."
+description: "The visual designer in the Paperwork Designer: a word processor style editor for refactoring and updating templates, adding fields, and setting the document properties."
 ---
 # The template designer
 
-The editor has two modes. The first is a word processor style **visual designer**, which can easily be used to refactor, update and modify templates, specifically those imported from Word. The second is a fully featured **code editor** for the HTML layout(s), CSS style(s) and JSON data.
+The editor has two modes. The first is a word processor style **visual designer**, which can easily be used to refactor, update, and modify templates, specifically those imported from Word. The second is a fully featured **code editor** for the HTML layout(s), CSS style(s) and JSON data.
 
 | Mode | For | What you do |
 |---|---|---|
 | **Visual designer** | Everyone. No technical skill needed. | Edit the content and its styling on the page, and fill in the template's fields in a form. Sections can repeat. |
 | **Code view** | People who know HTML and CSS. | Edit the layout, the stylesheets and the data directly, in code. |
 
-The editor opens in the visual designer. To change, see [Switching between modes](/paperwork.design/editing.html#switching-between-modes).
+This page is about the visual designer, which is how the editor opens. For the code editor, the help, and adding data sources, stylesheets and layouts, see [The template editor](/paperwork.design/editing.html). To switch between the two, see [Switching between modes](/paperwork.design/editing.html#switching-between-modes).
 
 ## The visual designer
 
@@ -46,36 +46,30 @@ Some templates use code the visual designer cannot show. The designer says so, a
 
 Choose **Code view** from the layout menu to edit it (see [Switching between modes](/paperwork.design/editing.html#switching-between-modes)). This applies to the headers, the footers and the main content.
 
-## Code view
+## Fields, and adding them
 
-To switch to code view, see [Switching between modes](/paperwork.design/editing.html#switching-between-modes).
+The values that change each time a document is made are the template's [fields](/paperwork.design/fields.html). You can work with them without leaving the designer:
 
-![Code view in two columns: the layout in code on the left and the preview on the right](/assets/images/designer/designer-editor.png){: .pw-img }
+- **Template fields…**, in the menu on the left, lists every field, and adds, edits or deletes them.
+- **Add new field…**, at the bottom of the **Fields** list in the toolbar, adds one while you are designing.
+- The **Fields** list puts a field in the page where the cursor is.
 
-### Help while you code
+See [Fields](/paperwork.design/fields.html) for the field types, and the options for visibility, groups and validation.
 
-In code view a **question mark** appears at the top, beside the layout menu. Choose it to open the Paperwork help beside the editor, so you can look up a tag, a style or an expression without leaving the template.
+![The Template fields box, listing each field with its name, id and type, a red star for a required field, and buttons to add, edit or delete](/assets/images/designer/designer-template-fields.png){: .pw-img .pw-img-natural }
 
-![Code view with the Paperwork help open beside it, listing Tags and attributes, Supported Styles, Binding Expressions and SVG Drawing support](/assets/images/designer/designer-context-help.png){: .pw-img }
+## Document properties
 
-The help lists the supported tags and their attributes, the supported styles, the binding expressions and functions, and the SVG drawing support. Choose a section to go into it, and use the arrows and the list at the top to move around.
+**Document properties** sets what is stored in the generated PDF, and what people can do with it.
 
-![The help opened at Tags and attributes, with the document tags, meta data tags, standard tags and headings](/assets/images/designer/designer-context-help-tags.png){: .pw-img }
+![The Document properties box: the information stored in the file, what people can do with the document, the open password and the form data option](/assets/images/designer/designer-doc-properties.png){: .pw-img .pw-img-natural }
 
-In code view the menu on the left also has **Add stylesheet**, **Add data source** and **Add layout**, and there is a tab for each layout, stylesheet and data source. See [The template editor](/paperwork.design/editing.html).
-
-## One, two or three columns
-
-The layout menu also chooses how much you see at once.
-
-| View | What it shows |
+| Setting | Description |
 |---|---|
-| **Single view** | All the content in a single column, one tab at a time. |
-| **2 Column view** | The code or the design on one side, and the preview on the other. |
-| **Triple Column** | In the visual designer: the design, the field values and the preview side by side. In code view: data and style, with the layout, then the preview. |
+| **Title**, **Author**, **Subject**, **Keywords** | The information shown in a PDF reader's document properties. These come from the main layout's `<title>` and `<meta>` tags, so `{{fields}}` can be used in them. The producer is set by Paperwork. |
+| **Allow** | What people can do with a document made from the template: printing, copying text and images, commenting, filling in forms, changing the document and accessibility tools for screen readers. All are ticked. Untick anything to restrict it. |
+| **Open password** | Tick **Require a password to open the downloaded document**. The person making the document chooses the password when they download it. |
+| **Attach** | Tick **Attach the answers to the document** to include the fields people fill in as an attachment, so a document can be filled in again from the file alone. |
 
-![The two column view: the design of the letter on the left and the generated letter on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
-
-![The triple column view: the design, the field values form and the preview, side by side](/assets/images/designer/designer-three-column.png){: .pw-img }
-
-Use one column on a small screen, two to change something and see the result, and three when you are working with the data, the style and the layout together.
+{: .important }
+> **Anyone who can open the document can read the attached answers,** so leave **Attach** off for anything sensitive.

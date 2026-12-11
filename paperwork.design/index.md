@@ -58,8 +58,8 @@ You design a template on the page, with a toolbar like a word processor, and the
 | [Collections and teams](/paperwork.design/collections.html) | Running a team as a Publisher: collections, adding people, and assigning, buying and reducing licences. |
 | [Licences and permissions](/paperwork.design/permissions.html) | What each licence can do in the Designer, feature by feature. |
 | [Create and import](/paperwork.design/creating.html) | A new template, importing a file, Word or pasted content, and blueprints. |
-| [The template designer](/paperwork.design/modes.html) | The visual designer, code view, and the one, two and three column views. |
-| [The template editor](/paperwork.design/editing.html) | Switching modes, the menu, the tabs, running a template, and the document properties. |
+| [The template designer](/paperwork.design/modes.html) | The visual designer, adding fields, and the document properties. |
+| [The template editor](/paperwork.design/editing.html) | The code editor: switching modes, the help, layouts, stylesheets and data sources, the columns, and running a template. |
 | [Fields](/paperwork.design/fields.html) | The values that change each time, with a page for each of the 18 field types. |
 | [Data sources](/paperwork.design/data.html) | Getting data into a template, with a page for each source type. |
 | [Assets](/paperwork.design/assets.html) | Images, fonts and other files. |

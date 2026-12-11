@@ -7,11 +7,11 @@ parent_url: /paperwork.design/
 nav_order: 5
 has_children: false
 has_toc: false
-description: "The Paperwork Designer editor: the menu, the layout, style, data and field values tabs, running a template, and the document properties."
+description: "The code editor in the Paperwork Designer: switching modes, the context help, and adding layouts, stylesheets and data sources."
 ---
 # The template editor
 
-The editor works in two modes, the visual designer and code view. This page covers switching between them, and the parts they share. For the modes themselves, see [The template designer](/paperwork.design/modes.html).
+The editor works in two modes, the visual designer and code view. This page is about the code editor, and switching between the modes. For the visual designer, see [The template designer](/paperwork.design/modes.html).
 {: .no_toc }
 
 A template is made of a layout, styles, data, fields and assets. The editor shows the document as it will be generated, so you see the effect of each change.
@@ -31,6 +31,22 @@ Tick **Don't show me again** and the message stops appearing. The **lock** besid
 ## Open the editor
 
 Choose **Edit** on a template's page. If the template is checked in, you are asked first: "Do you want to check out version {n} to be able to edit the content?" While it is checked out nobody else can change it, but any published version can still be used. Choose **Check-out** to carry on. See [Publish and share](/paperwork.design/publishing.html).
+
+## Code view
+
+In code view you edit the layout in HTML, the styles in CSS and the data in JSON. A tab holds each one.
+
+![Code view in two columns: the layout in code on the left and the preview on the right](/assets/images/designer/designer-editor.png){: .pw-img }
+
+### Help while you code
+
+In code view a **question mark** appears at the top, beside the layout menu. Choose it to open the Paperwork help beside the editor, so you can look up a tag, a style or an expression without leaving the template.
+
+![Code view with the Paperwork help open beside it, listing Tags and attributes, Supported Styles, Binding Expressions and SVG Drawing support](/assets/images/designer/designer-context-help.png){: .pw-img }
+
+The help lists the supported tags and their attributes, the supported styles, the binding expressions and functions, and the SVG drawing support. Choose a section to go into it, and use the arrows and the list at the top to move around.
+
+![The help opened at Tags and attributes, with the document tags, meta data tags, standard tags and headings](/assets/images/designer/designer-context-help-tags.png){: .pw-img }
 
 ## What is on the screen
 
@@ -58,35 +74,31 @@ Each tab has a bar under it, with controls that show their purpose when you move
 - **The pencil** edits the data source. Change a remote feed to static content, or static content to a remote feed, or change it completely: its id, its type and its address. See [Data sources](/paperwork.design/data.html).
 - On a layout or a stylesheet the pencil is **Make content editable**, for working on it visually.
 
+## Layouts, stylesheets and data sources
 
-## Edit the layout
+A template can have more than one layout, more than one stylesheet, and more than one data source (data model). In code view, use **Add layout**, **Add stylesheet** and **Add data source** in the **Template** group of the menu to add another. Each needs an id of its own, made of letters and underscores, and a source type. Each one gets a tab, such as **Layout - main**, **Style - design** and **Data - model**.
 
-The content of a layout can be edited two ways, and you can switch between them at any point:
+A data source can be editable content, a feed, a Jira connection, a remote request or a shared asset file, and its address can include field values. See [Data sources](/paperwork.design/data.html) for each source type.
 
-- **Visually**, as a document. Use **Make content editable** to type and format directly in the page.
-- **In code**, as HTML and CSS. Use **Edit source** to work with the markup itself, with line numbers and a search to find terms in it.
+## One, two or three columns
 
-A template can have more than one layout and more than one style. Use **Add layout** and **Add stylesheet** to add another. Each needs an id of its own, made of letters and underscores, and a source type. See [Data sources](/paperwork.design/data.html) for the source types.
+The layout menu also chooses how much you see at once.
+
+| View | What it shows |
+|---|---|
+| **Single view** | All the content in a single column, one tab at a time. |
+| **2 Column view** | The code or the design on one side, and the preview on the other. |
+| **Triple Column** | In the visual designer: the design, the field values and the preview side by side. In code view: data and style, with the layout, then the preview. |
+
+![The two column view: the design of the letter on the left and the generated letter on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
+
+![The triple column view: the design, the field values form and the preview, side by side](/assets/images/designer/designer-three-column.png){: .pw-img }
+
+Use one column on a small screen, two to change something and see the result, and three when you are working with the data, the style and the layout together.
 
 ## Run the template
 
 Choose **Run** at the bottom right, or press the keyboard shortcut shown on it. The template is generated with its current content, fields and data, and the preview shows the result. The bar at the bottom says how it went, such as "Success, 8 pages, 6 seconds". See [Preview](/paperwork.design/preview.html).
-
-## Document properties
-
-**Document properties** sets what is stored in the generated PDF, and what people can do with it.
-
-![The Document properties box: the information stored in the file, what people can do with the document, the open password and the form data option](/assets/images/designer/designer-doc-properties.png){: .pw-img .pw-img-natural }
-
-| Setting | Description |
-|---|---|
-| **Title**, **Author**, **Subject**, **Keywords** | The information shown in a PDF reader's document properties. These come from the main layout's `<title>` and `<meta>` tags, so `{{fields}}` can be used in them. The producer is set by Paperwork. |
-| **Allow** | What people can do with a document made from the template: printing, copying text and images, commenting, filling in forms, changing the document and accessibility tools for screen readers. All are ticked. Untick anything to restrict it. |
-| **Open password** | Tick **Require a password to open the downloaded document**. The person making the document chooses the password when they download it. |
-| **Attach** | Tick **Attach the answers to the document** to include the fields people fill in as an attachment, so a document can be filled in again from the file alone. |
-
-{: .important }
-> **Anyone who can open the document can read the attached answers,** so leave **Attach** off for anything sensitive.
 
 ## When the engine is newer
 
