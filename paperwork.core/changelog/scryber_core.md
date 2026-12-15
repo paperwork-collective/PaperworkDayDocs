@@ -29,6 +29,16 @@ render_with_liquid: false
 
 ## Version 9
 
+### 9.12.2 - 15 December 2026
+
+Font fixes, contributed by twofatmonkeys (pull requests #203 and #204). There are no breaking changes, and Scryber.Core.OpenType stays at 9.12.0.
+
+#### Fixes
+
+- **The widths of simple TrueType fonts** - an embedded TrueType font that is written as a simple font had no `/FirstChar`, `/LastChar` or `/Widths`, which the PDF specification requires, so Acrobat could reject the font. These are fonts with a Mac Roman character map but no Unicode 2.0 map, such as Century Gothic. Browsers drew them from the font's own widths, so the problem did not show there.
+- **Accented letters and punctuation in those fonts** - text outside ASCII drew the wrong glyphs: an accented letter as two other characters, and curly quotes, dashes, the ellipsis and the euro sign as `?`. A font that also has a Windows Unicode map is now written with the WinAnsi encoding against that map, which is the map text is measured with, so all the characters of windows-1252 draw as themselves. A font with no Windows map is written as before.
+- **Font descriptors** - the descriptor of every embedded TrueType font claimed a weight of 700, whatever the font, and on simple fonts carried the page's resource name instead of the font's name. Its ascent (scaled by 0.6), descent, cap height, x-height and average width were in the font's own units rather than the 1000 units of a PDF glyph. The weight now comes from the font, and the metrics are converted. Layout is unchanged.
+
 ### 9.12.1 - 11 December 2026
 
 A small release of fixes. There are no breaking changes, and Scryber.Core.OpenType stays at 9.12.0.
