@@ -60,6 +60,14 @@ A collection needs a Publisher. The person who creates it is its owner, and the 
 | **Assets** | Files shared privately across every template in the collection. |
 | **Permissions** | Who can publish, edit or view the templates. |
 
+What you see depends on your role in the collection:
+
+| Role | What it shows |
+|---|---|
+| **Publisher** | All five tabs, with **Add New Template**. |
+| **Editor** | **Templates**, **Blueprints**, **Custom Fields** and **Assets**, with **Add New Template**. There is no **Permissions** tab. On **Custom Fields** an Editor can choose **Edit Fields**, and on **Assets** an Editor can **Upload** files. |
+| **Writer** | **Templates** only, with no **Add New Template**. Each template card shows its details and **Create document**, but not **Edit**. |
+
 **5. Add people to the collection.** Open **Permissions**. There are three groups: Publishers, Editors and Writers.
 
 | Group | What they can do | Licence they need |
