@@ -42,7 +42,7 @@ Sign in to the Designer, and learn where your templates, your team's collections
 | Menu | Entries |
 |---|---|
 | **Create** | New blank template, and Import template. |
-| **Library** | **My templates**, your own templates, and **My collections**, the collections of your organisation that you belong to. **My collections** only shows once your account has an organisation. |
+| **Library** | **My templates**, your own templates, and **My collections**, the collections of your organisation that you belong to. Without an organisation, **My collections** is greyed out with a lock, and its tooltip says a Publisher subscription is needed to add collections. |
 | **Shared** | **Shared collections**, the ones shared with you. This is always there, because you can be invited to a collection without belonging to an organisation. |
 | **Public** | **Public templates**, published for anyone to use, and **Public blueprints**. |
 | **Admin** | **Waste basket**, and **Portal configuration**. These are for portal admins. |

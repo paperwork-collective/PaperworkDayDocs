@@ -37,8 +37,6 @@ Each licence includes everything in the ones before it. A person who joins a tea
 
 **Yes** means the licence includes it.
 
-![Feature comparison by role: the features of the Designer in groups, with a tick or a cross for the Writer, Editor and Publisher licences](/assets/images/designer/designer-licence-comparison.png){: .pw-img }
-
 ### Making documents
 
 | Feature | Writer | Editor | Publisher |
