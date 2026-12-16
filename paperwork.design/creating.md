@@ -25,11 +25,11 @@ Choose **New blank template** in the menu, or **Start from scratch** on the home
 | **Title** | Required. The title also decides the template's address, so if you already have a template with that title, a number is added to keep it unique. |
 | **Description** | Optional. A short sentence about what the template makes. |
 | **Tags** | Optional. Up to ten words or short phrases, separated by commas. |
-| **Collection** | Required. Where the template lives. **My Templates** is always there. What else you see depends on your licence. See [Where the template goes](#where-the-template-goes) below. |
+| **Collection** | Required. Where the template lives. **My Templates** is always there. If you belong to any collection you choose where it goes; if you do not, **My Templates** is already chosen. What else you see depends on your licence. See [Where the template goes](#where-the-template-goes) below. |
 
 ![The New template form, with title, description, tags and collection](/assets/images/designer/designer-new-template.png){: .pw-img }
 
-Choose **Create**. The Designer opens the template's own page, with the template checked out to you at version 1.0. It starts with a short example, a "Hello" heading and one field called Name, so there is something to change. Choose **Edit** to open it in the editor.
+Choose **Create**. The Designer opens the template's own page. It starts with a short example, a "Hello" heading and one field called Name, so there is something to change. Choose **Edit** to open it in the editor. With an Editor or Publisher licence the template is also checked out to you at version 1.0; a Writer's template has no check in or check out.
 
 ### Where the template goes
 

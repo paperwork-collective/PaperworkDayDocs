@@ -26,7 +26,7 @@ An account with Microsoft, Google or GitHub. You do not need to buy anything. Se
 
 **1. Sign in.** Open [paperwork.design](https://paperwork.design/) and choose **Sign-in**. See [Find your way around](/paperwork.design/getting-started.html).
 
-**2. Start a template.** On the home page, choose **Start from scratch**. Give it a **Title**, choose **My Templates** in **Collection**, and choose **Create**. The template's page opens, with a short example already in it: a "Hello" heading and a field called Name. Choose **Edit** to open it in the editor.
+**2. Start a template.** On the home page, choose **Start from scratch**. Give it a **Title**, check the **Collection** says **My Templates**, and choose **Create**. If you belong to a collection you choose where the template goes; with none, **My Templates** is already chosen. The template's page opens, with a short example already in it: a "Hello" heading and a field called Name. Choose **Edit** to open it in the editor.
 
 ![The Designer home page, with five ways to start a new template and the templates you worked on most recently](/assets/images/designer/designer-home.png){: .pw-img }
 
@@ -40,16 +40,16 @@ If you would rather change an example than start blank, choose **From a blueprin
 
 ![The editor after a run: the design on the left and the generated letter in the preview on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
 
-**6. Save a version.** In the menu, under **Version**, choose **Check in**. Your template is saved as a version, and only you can see it. See [Publish and share](/paperwork.design/publishing.html).
+**6. Find it again.** Your template is in **My templates**, in the Library part of the menu, private to you until you publish it. See [Template details](/paperwork.design/template-details.html).
 
 ## Check it worked
 
 - The preview shows your text with the value from **Field Values**, and changes when you change the value and run again.
-- Your template is in **My templates**, with the version you checked in.
+- Your template is in **My templates**.
 
 ## Next
 
 - [Fields](/paperwork.design/fields.html): the 18 types, from text and dates to tables and maps.
 - [Data sources](/paperwork.design/data.html): bring in a list or data from somewhere else.
-- [Publish and share](/paperwork.design/publishing.html): let other people use it. Publishing publicly needs an Editor licence.
+- [Publish and share](/paperwork.design/publishing.html): let other people use it. Publishing publicly needs an Editor licence. Editors check templates in and out as versions.
 - Working with a team? See [Licences and permissions](/paperwork.design/permissions.html).

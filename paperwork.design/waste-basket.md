@@ -32,7 +32,7 @@ Put back a template or a collection that was deleted, or remove it for good.
 
 **3. Restore it or delete it.**
 
-- **Restore** puts it back where it was.
+- **Restore** puts it back where it was. Only a Publisher can restore a deleted collection.
 - **Delete forever** removes it for good. This cannot be undone.
 
 ## Check it worked

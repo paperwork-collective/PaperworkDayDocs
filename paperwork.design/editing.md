@@ -28,7 +28,7 @@ Switch **Code view** on in the layout menu. You are asked to check you are sure,
 
 ![The Code view message: Experience the true power. If you know HTML and CSS, come in and code away. Use the lock icon to stay that way.](/assets/images/designer/designer-code-view-prompt.png){: .pw-img .pw-img-natural }
 
-Tick **Don't show me again** and the message stops appearing. The **lock** beside the switch keeps the editor in code view every time you open a template. Use it if you know HTML and CSS, and you want to stay that way.
+Tick **Don't show me again** and the message stops appearing. The **lock** beside the switch keeps the editor in code view every time you open a template. Use it if you know HTML and CSS, and you want to stay that way. The lock is your preferred editor, so it stays when you switch between the views. Click the lock again and the editor goes back to the visual designer.
 
 ## Open the editor
 

@@ -30,9 +30,9 @@ Start filling in a document, leave it, and carry on later. The Viewer keeps what
 
 **1. Start a document.** Open a template and choose **Create new document**, then fill it in. As you work, the Viewer keeps the document as a draft.
 
-**2. Come back to it.** Open the same template from your library. Under the template you see **Drafts on your desk**, with each draft's name, the date and time it was last kept, and the version of the template it was made from. A template with no drafts says "Nothing from this template yet."
+**2. Come back to it.** Open the same template from your library. Under the template you see **Drafts on your desk**, with each draft's name, the date and time it was last kept, and the version of the template it was made from. The name is the title of the document you made, such as "Expense claim - Jordan Reeves", not the title of the template. A template with no drafts says "Nothing from this template yet."
 
-![The Tidewell Expense Claim template with one draft on the desk, named for the person on the claim, with its date and version and buttons to fill it in, make it again or remove it](/assets/images/viewer/v40-drafts-on-desk.png){: .pw-img }
+![The Tidewell Expense Claim template with one draft on the desk, named for the document, with its date and version and buttons to fill it in, make it again or remove it](/assets/images/viewer/v40-drafts-on-desk.png){: .pw-img }
 
 **3. Choose what to do with a draft.** Each draft has three buttons:
 
@@ -46,7 +46,11 @@ Start filling in a document, leave it, and carry on later. The Viewer keeps what
 
 ## Carry on from a PDF
 
-The library also has a **Carry on from a Paperwork PDF** button, next to the search box. Choose a PDF that Paperwork made, and carry on from it.
+A draft stays on one device. A PDF can go anywhere. If the template was set to **attach the answers**, the PDF Paperwork makes carries the values you filled in, inside the file. The library then offers **Carry on from a Paperwork PDF**, next to the search box.
+
+Choose it and pick a PDF you made earlier. If Paperwork can find the template, and you are allowed to create documents with it, the document opens with the values from the PDF. You can change them and make it again.
+
+This is a design option, chosen by whoever built the template, under **Attach** in the document properties. See [The template designer](/paperwork.design/modes.html#document-properties). If it is off, the PDF carries no values and there is nothing to carry on from.
 
 ## Check it worked
 
@@ -55,7 +59,7 @@ The library also has a **Carry on from a Paperwork PDF** button, next to the sea
 
 ## If a draft is missing
 
-- **You are on a different device or browser.** Drafts stay where they were made. Open the same browser on the same device.
+- **You are on a different device or browser.** Drafts stay where they were made. Open the same browser on the same device, or carry on from a PDF.
 - **You cleared your browser data.** That removes the drafts. Safari also removes them after 7 days away.
 
 ## Next
