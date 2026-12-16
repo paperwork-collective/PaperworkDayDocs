@@ -2,11 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Waste basket
-parent: Build your portal
-parent_url: /paperwork.design/portal-admin.html
+parent: Design and build templates
+parent_url: /paperwork.design/build.html
 grand_parent: Paperwork.Design
 grand_parent_url: /paperwork.design/
-nav_order: 1
+nav_order: 10
 has_children: false
 has_toc: false
 description: "Restore a deleted Paperwork template or collection, or delete it for good, from the waste basket in the Designer."
@@ -20,11 +20,11 @@ Put back a template or a collection that was deleted, or remove it for good.
 
 ## Before you start
 
-- This page describes the portal admin's view. The waste basket is in the **Admin** part of the menu.
+- The waste basket is in the **Admin** part of the menu, and everyone who is signed in has it. What you see depends on who you are: your own deleted templates, or, for a portal admin, every template deleted in the portal.
 
 ## Steps
 
-**1. Open the waste basket.** Choose **Waste basket** in the menu. As a portal admin you see every template deleted in this portal in the last 30 days, newest first. The **Templates** and **Collections** tabs show how many there are.
+**1. Open the waste basket.** Choose **Waste basket** in the menu. You see the templates you deleted in the last 30 days, newest first. A portal admin sees every template deleted in this portal. The **Templates** and **Collections** tabs show how many there are.
 
 **2. Find the item.** Each row shows the title, the collection, when it was last changed and the owner. Use **Refresh** to update the list.
 

@@ -26,7 +26,7 @@ An account with Microsoft, Google or GitHub. You do not need to buy anything. Se
 
 **1. Sign in.** Open [paperwork.design](https://paperwork.design/) and choose **Sign-in**. See [Find your way around](/paperwork.design/getting-started.html).
 
-**2. Start a template.** On the home page, choose **Start from scratch**. Give it a **Title**, leave the **Collection** as **My Templates**, and choose **Create**. Your template opens, ready to design.
+**2. Start a template.** On the home page, choose **Start from scratch**. Give it a **Title**, choose **My Templates** in **Collection**, and choose **Create**. The template's page opens, with a short example already in it: a "Hello" heading and a field called Name. Choose **Edit** to open it in the editor.
 
 ![The Designer home page, with five ways to start a new template and the templates you worked on most recently](/assets/images/designer/designer-home.png){: .pw-img }
 
@@ -34,9 +34,9 @@ If you would rather change an example than start blank, choose **From a blueprin
 
 **3. Write the letter.** The editor is a visual designer, like a word processor. Type your text, and use the toolbar to format it. See [The template designer](/paperwork.design/modes.html).
 
-**4. Add a field.** A field is a value that changes each time, such as a name or a date. In the toolbar, open the **Fields** list and choose **Add new field...**. Give it a name and a type, then place it in your text. See [Fields](/paperwork.design/fields.html).
+**4. Add a field.** A field is a value that changes each time, such as a name or a date. Your template already has one, Name. To add another, in the toolbar, open the **Fields** list and choose **Add new field...**. Give it a name and a type, then place it in your text. See [Fields](/paperwork.design/fields.html).
 
-**5. Run it.** Choose **Run** at the bottom right. The document appears in the preview. Open the **Field Values** tab, change the value, and run it again to see the change. See [Preview](/paperwork.design/preview.html).
+**5. Run it.** Choose **Run** at the bottom right. The document appears in the preview. Open the **Field Values** tab, change the value, and run it again to see the change. A run takes a few seconds, and the bar at the bottom says how it went. See [Preview](/paperwork.design/preview.html).
 
 ![The editor after a run: the design on the left and the generated letter in the preview on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
 

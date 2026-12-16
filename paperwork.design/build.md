@@ -43,6 +43,7 @@ The full comparison is in [Licences and permissions](/paperwork.design/permissio
 | [Preview](/paperwork.design/preview.html) | Running a template, trying values, and the execution log. |
 | [Template details](/paperwork.design/template-details.html) | A template's page, its versions and its documents. |
 | [Publish and share](/paperwork.design/publishing.html) | Check in, publish, blueprints, embed and export. |
+| [Waste basket](/paperwork.design/waste-basket.html) | Restoring a deleted template, or deleting it for good. |
 
 ## Reference
 

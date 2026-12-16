@@ -57,9 +57,9 @@ You design a template on the page, with a toolbar like a word processor, and the
 | Page | What it covers |
 |---|---|
 | [Find your way around](/paperwork.design/getting-started.html) | Sign in, the home page, the menu, and finding templates. |
-| [Design and build templates](/paperwork.design/build.html) | Create and import, the designer and the editor, shared content, assets, preview, template details, and publishing. |
+| [Design and build templates](/paperwork.design/build.html) | Create and import, the designer and the editor, shared content, assets, preview, template details, publishing and the waste basket. |
 | [Manage team templates](/paperwork.design/manage.html) | Collections and teams, and licences and permissions. |
-| [Build your portal](/paperwork.design/portal-admin.html) | What a portal admin looks after, and the waste basket. |
+| [Build your portal](/paperwork.design/portal-admin.html) | What a portal admin looks after. |
 | [Fields](/paperwork.design/fields.html) | The values that change each time, with a page for each of the 18 field types. |
 | [Data sources](/paperwork.design/data.html) | Getting data into a template, with a page for each source type. |
 | [Troubleshooting](/paperwork.design/troubleshooting.html) | When something does not work. |

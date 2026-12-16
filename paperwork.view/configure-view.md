@@ -6,7 +6,7 @@ parent: Team templates
 parent_url: /paperwork.view/team-documents.html
 grand_parent: Paperwork.Viewer
 grand_parent_url: /paperwork.view/
-nav_order: 6
+nav_order: 7
 has_children: false
 has_toc: false
 description: "Choose which buttons and panels your people see in the Paperwork Viewer: Download, Fill in, the More menu and the side panel."

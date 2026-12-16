@@ -37,6 +37,7 @@ This section is for the person who sets that up, often someone in IT. Your colle
 | **1. Bring a Word template in** and check its fields | [Import and view a Word template](/paperwork.view/word-template.html) |
 | **2. Publish it to a collection** and give your people the address | [Access collections](/paperwork.view/collections-access.html) |
 | **3. Your people fill it in** and download the PDF | [Fill in a document and download it](/paperwork.view/fill-and-download.html) |
+| **Carry on later** from drafts kept on the device | [Drafts on your desk](/paperwork.view/drafts.html) |
 | **Share a document** with a web address, with values already filled in | [Link to a document](/paperwork.view/links.html) |
 | **Keep people on a page they already use** | [Add to your intranet](/paperwork.view/intranet.html) |
 | **Choose which buttons people see** | [Configure the view](/paperwork.view/configure-view.html) |

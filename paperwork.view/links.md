@@ -6,7 +6,7 @@ parent: Team templates
 parent_url: /paperwork.view/team-documents.html
 grand_parent: Paperwork.Viewer
 grand_parent_url: /paperwork.view/
-nav_order: 4
+nav_order: 5
 has_children: false
 has_toc: false
 description: "Share a published Paperwork template as a web address, fill its fields from the link and choose what the visitor sees."

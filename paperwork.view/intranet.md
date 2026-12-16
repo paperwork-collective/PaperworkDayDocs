@@ -6,7 +6,7 @@ parent: Team templates
 parent_url: /paperwork.view/team-documents.html
 grand_parent: Paperwork.Viewer
 grand_parent_url: /paperwork.view/
-nav_order: 5
+nav_order: 6
 has_children: false
 has_toc: false
 description: "Put a Paperwork template on an intranet page, so your people fill it in without leaving the page they already use."
