@@ -75,7 +75,7 @@ A person who makes a document from a template that uses an authenticated feed mu
 | Design with remote requests without CORS, and with oAuth API access | No | Yes | Yes |
 | Check in and check out versions | No | Yes | Yes |
 | View individual versions, and undo or delete versions | No | Yes | Yes |
-| Publish public templates | No | Yes | Yes |
+| Publish public templates | Yes | Yes | Yes |
 | Publish private templates, to a collection | No | No | Yes |
 
 In the data source dialog, the Designer says it too: "Please upgrade your account to Editor to use our authenticated feeds, along with many other features."
@@ -103,7 +103,7 @@ The menu has **Create**, **Library**, **Shared**, **Public** and **Admin** group
 
 What changes with the licence is what the pages let you do:
 
-- A Writer can design, edit and preview templates of their own, but cannot check them in or out, or publish them.
+- A Writer can design, edit and preview templates of their own, and publish them for anyone to use. A Writer has no separate check in, because publishing saves the version, and cannot publish just for themselves.
 - An Editor can also check in and out, keep versions, add authenticated data feeds, and publish publicly or for themselves.
 - A Publisher can also create collections and publish to them, and manage the people in them.
 

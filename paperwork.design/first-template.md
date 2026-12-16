@@ -40,16 +40,19 @@ If you would rather change an example than start blank, choose **From a blueprin
 
 ![The editor after a run: the design on the left and the generated letter in the preview on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
 
-**6. Find it again.** Your template is in **My templates**, in the Library part of the menu, private to you until you publish it. See [Template details](/paperwork.design/template-details.html).
+**6. Publish it.** Choose **Publish** on the template's page. A Writer has no separate **Check-in**: Publish saves the version and makes it ready to use. Leave **Public** chosen, then **Publish**. See [Publish and share](/paperwork.design/publishing.html).
+
+**7. Make a document.** The template's page now has **Create document**. Choose it to make a document from your template. Your template stays in **My templates**. To change it later, choose **Edit** and then **Check-out**, which starts the next version, and **Publish** again when you are done.
 
 ## Check it worked
 
 - The preview shows your text with the value from **Field Values**, and changes when you change the value and run again.
+- The template's page says **Published**, and **Create document** is available.
 - Your template is in **My templates**.
 
 ## Next
 
 - [Fields](/paperwork.design/fields.html): the 18 types, from text and dates to tables and maps.
 - [Data sources](/paperwork.design/data.html): bring in a list or data from somewhere else.
-- [Publish and share](/paperwork.design/publishing.html): let other people use it. Publishing publicly needs an Editor licence. Editors check templates in and out as versions.
+- [Publish and share](/paperwork.design/publishing.html): let other people use it. Publishing just for yourself, and checking templates in and out as versions, need an Editor licence.
 - Working with a team? See [Licences and permissions](/paperwork.design/permissions.html).

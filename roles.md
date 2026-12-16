@@ -36,7 +36,7 @@ Writer, Editor and Publisher are licences, and each can do everything the ones b
 Writers are the people who use your templates day to day. They sign in with an account they already have (Microsoft, Google or GitHub) and see only the collections they've been added to.
 
 - They fill in templates and create documents, in the [Viewer](/paperwork.view/) or the [Designer](/paperwork.design/).
-- They get their own **My templates** collection, for templates they make themselves. They cannot publish. Publishing a template publicly, or just for yourself, needs an Editor licence.
+- They get their own **My templates** collection, for templates they make themselves. They can publish them for anyone to use. Publishing a template just for yourself needs an Editor licence.
 - They can export their own templates, but never a collection's, so your approved templates don't multiply.
 
 ## Editors

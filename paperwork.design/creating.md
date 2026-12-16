@@ -29,7 +29,7 @@ Choose **New blank template** in the menu, or **Start from scratch** on the home
 
 ![The New template form, with title, description, tags and collection](/assets/images/designer/designer-new-template.png){: .pw-img }
 
-Choose **Create**. The Designer opens the template's own page. It starts with a short example, a "Hello" heading and one field called Name, so there is something to change. Choose **Edit** to open it in the editor. With an Editor or Publisher licence the template is also checked out to you at version 1.0; a Writer's template has no check in or check out.
+Choose **Create**. The Designer opens the template's own page. It starts with a short example, a "Hello" heading and one field called Name, so there is something to change. Choose **Edit** to open it in the editor. With an Editor or Publisher licence you check templates in and out as versions. A Writer has no separate **Check-in**: they choose **Publish**, which saves the version.
 
 ### Where the template goes
 

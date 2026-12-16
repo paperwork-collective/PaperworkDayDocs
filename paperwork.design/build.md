@@ -12,7 +12,7 @@ description: "Make a Paperwork template: start one, design it visually or in cod
 # Design and build templates
 {: .no_toc }
 
-**Everything you do to make a template is here. It is for Writers and Editors: anyone who signs in can build templates of their own, and an Editor can build them for a team and publish them.**
+**Everything you do to make a template is here. It is for Writers and Editors: anyone who signs in can build templates of their own and publish them, and an Editor can also build them for a team and keep versions.**
 
 ## Start here
 
@@ -26,7 +26,9 @@ New to Paperwork? [Make your first template](/paperwork.design/first-template.ht
 |---|---|---|
 | Make templates, design them and preview them, in My templates | Yes | Yes |
 | Make templates in a private collection | No | Yes |
-| Publish a template publicly | No | Yes |
+| Publish a template for anyone to use | Yes | Yes |
+| Publish a template just for yourself | No | Yes |
+| Check templates in as versions, and keep a check out | No | Yes |
 
 The full comparison is in [Licences and permissions](/paperwork.design/permissions.html). Every account starts as a Writer.
 

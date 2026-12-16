@@ -35,7 +35,7 @@ You choose where to publish it:
 | Publish to | Who can use it |
 |---|---|
 | **Public** | Anyone. It is listed in the published templates. |
-| **Personal** | Only you, signed in. It is not listed. Needs an editor or publisher licence. |
+| **Personal** | Only you, signed in. It is not listed. Needs an Editor or Publisher licence. A Writer is told so, and can choose Public instead. |
 | **A collection** | Private to the members of the collection. |
 
 Public and Personal are for your own templates in My templates. A collection's template is only ever published to its collection.

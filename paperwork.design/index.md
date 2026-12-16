@@ -67,7 +67,7 @@ You design a template on the page, with a toolbar like a word processor, and the
 
 ## Accounts and licences
 
-Anyone can open a public template without an account. To build templates you sign in, and every account starts as a Writer. A Writer can design, edit and preview templates of their own. Publishing a template, publicly or just for yourself, needs an Editor licence or above, and publishing to a collection needs a Publisher licence. See [Licences and permissions](/paperwork.design/permissions.html) for what each licence can do, and [Roles and access](/roles/) for the roles in plain words.
+Anyone can open a public template without an account. To build templates you sign in, and every account starts as a Writer. A Writer can design, edit and preview templates of their own, and publish them for anyone to use. Publishing a template just for yourself needs an Editor licence, and publishing to a collection needs a Publisher licence. See [Licences and permissions](/paperwork.design/permissions.html) for what each licence can do, and [Roles and access](/roles/) for the roles in plain words.
 
 ## The template language
 
