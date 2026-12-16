@@ -24,7 +24,7 @@ Put back a template or a collection that was deleted, or remove it for good.
 
 ## Steps
 
-**1. Open the waste basket.** Choose **Waste basket** in the menu. You see the templates you deleted in the last 30 days, newest first. A portal admin sees every template deleted in this portal. The **Templates** and **Collections** tabs show how many there are.
+**1. Open the waste basket.** Choose **Waste basket** in the menu. You see the templates you deleted in the last 30 days, newest first. A portal admin sees every template deleted in this portal. The **Templates** tab shows how many there are. A Publisher or portal admin also has a **Collections** tab.
 
 **2. Find the item.** Each row shows the title, the collection, when it was last changed and the owner. Use **Refresh** to update the list.
 
@@ -32,7 +32,7 @@ Put back a template or a collection that was deleted, or remove it for good.
 
 **3. Restore it or delete it.**
 
-- **Restore** puts it back where it was. Only a Publisher can restore a deleted collection. If you are not one, the Collections tab says so: ask a Publisher who owns the collection, or your portal admin.
+- **Restore** puts it back where it was. Only a Publisher or a portal admin can restore a deleted collection, and only they see the **Collections** tab. If you are not one of them, ask a Publisher who owns the collection, or your portal admin.
 - **Delete forever** removes it for good. This cannot be undone.
 
 ## Check it worked
