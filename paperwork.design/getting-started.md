@@ -42,8 +42,8 @@ Sign in to the Designer, and learn where your templates, your team's collections
 | Menu | Entries |
 |---|---|
 | **Create** | New blank template, and Import template. |
-| **Library** | **My templates**, your own templates, and **My collections**, the collections you belong to. |
-| **Shared** | **Shared collections**. |
+| **Library** | **My templates**, your own templates, and **My collections**, the collections of your organisation that you belong to. **My collections** only shows once your account has an organisation. |
+| **Shared** | **Shared collections**, the ones shared with you. This is always there, because you can be invited to a collection without belonging to an organisation. |
 | **Public** | **Public templates**, published for anyone to use, and **Public blueprints**. |
 | **Admin** | **Waste basket**, and **Portal configuration**. These are for portal admins. |
 
