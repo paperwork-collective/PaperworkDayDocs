@@ -1,12 +1,14 @@
 ---
 layout: default
 render_with_liquid: false
-parent: Paperwork.Design
-parent_url: /paperwork.design/
+parent: Design and build templates
+parent_url: /paperwork.design/build.html
+grand_parent: Paperwork.Design
+grand_parent_url: /paperwork.design/
 has_children: false
 has_toc: false
 title: Shared content in a collection
-nav_order: 2.5
+nav_order: 5
 description: "Blueprints, shared assets and fields that belong to a collection, and are read each time, so changing one changes everything in the collection."
 ---
 # Shared content in a collection

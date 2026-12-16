@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Create and import
-parent: Paperwork.Design
-parent_url: /paperwork.design/
-nav_order: 4
+parent: Design and build templates
+parent_url: /paperwork.design/build.html
+grand_parent: Paperwork.Design
+grand_parent_url: /paperwork.design/
+nav_order: 2
 has_children: false
 has_toc: false
 description: "Start a new Paperwork template from a blank page, a Word document, pasted content, an exported template file or a blueprint."

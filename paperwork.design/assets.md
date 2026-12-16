@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Assets
-parent: Paperwork.Design
-parent_url: /paperwork.design/
-nav_order: 8
+parent: Design and build templates
+parent_url: /paperwork.design/build.html
+grand_parent: Paperwork.Design
+grand_parent_url: /paperwork.design/
+nav_order: 6
 has_children: false
 has_toc: false
 description: "Add images, fonts and other files to a Paperwork template from your shared assets or a collection's assets, and choose them in a field or a layout."

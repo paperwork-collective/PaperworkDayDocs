@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Waste basket
-parent: Paperwork.Design
-parent_url: /paperwork.design/
-nav_order: 12
+parent: Build your portal
+parent_url: /paperwork.design/portal-admin.html
+grand_parent: Paperwork.Design
+grand_parent_url: /paperwork.design/
+nav_order: 1
 has_children: false
 has_toc: false
 description: "Restore a deleted Paperwork template or collection, or delete it for good, from the waste basket in the Designer."

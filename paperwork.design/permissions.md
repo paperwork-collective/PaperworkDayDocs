@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Licences and permissions
-parent: Paperwork.Design
-parent_url: /paperwork.design/
-nav_order: 3
+parent: Manage team templates
+parent_url: /paperwork.design/manage.html
+grand_parent: Paperwork.Design
+grand_parent_url: /paperwork.design/
+nav_order: 2
 has_children: false
 has_toc: false
 description: "What the Writer, Editor, Publisher and portal licences let people do in the Paperwork Designer, feature by feature."

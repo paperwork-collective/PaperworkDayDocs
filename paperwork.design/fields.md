@@ -4,7 +4,7 @@ render_with_liquid: false
 title: Fields
 parent: Paperwork.Design
 parent_url: /paperwork.design/
-nav_order: 6
+nav_order: 5
 has_children: true
 has_toc: false
 description: "Define the values that change each time a Paperwork document is made: the 18 field types, the settings for each field, and how people fill them in."

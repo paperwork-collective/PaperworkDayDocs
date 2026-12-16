@@ -4,7 +4,7 @@ render_with_liquid: false
 title: Data sources
 parent: Paperwork.Design
 parent_url: /paperwork.design/
-nav_order: 7
+nav_order: 6
 has_children: true
 has_toc: false
 description: "Add data to a Paperwork template: editable content, an open data feed, a Jira connection, a remote request with no CORS, or a file from your shared assets."

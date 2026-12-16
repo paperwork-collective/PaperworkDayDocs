@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Template details
-parent: Paperwork.Design
-parent_url: /paperwork.design/
-nav_order: 10
+parent: Design and build templates
+parent_url: /paperwork.design/build.html
+grand_parent: Paperwork.Design
+grand_parent_url: /paperwork.design/
+nav_order: 8
 has_children: false
 has_toc: false
 description: "A template's page in the Paperwork Designer: its status, fields, data connections, version history and documents, and what you can do from it."

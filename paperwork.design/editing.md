@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: The template editor
-parent: Paperwork.Design
-parent_url: /paperwork.design/
-nav_order: 5
+parent: Design and build templates
+parent_url: /paperwork.design/build.html
+grand_parent: Paperwork.Design
+grand_parent_url: /paperwork.design/
+nav_order: 4
 has_children: false
 has_toc: false
 description: "The code editor in the Paperwork Designer: switching modes, the context help, and adding layouts, stylesheets and data sources."

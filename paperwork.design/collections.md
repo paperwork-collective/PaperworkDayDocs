@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Collections and teams
-parent: Paperwork.Design
-parent_url: /paperwork.design/
-nav_order: 2
+parent: Manage team templates
+parent_url: /paperwork.design/manage.html
+grand_parent: Paperwork.Design
+grand_parent_url: /paperwork.design/
+nav_order: 1
 has_children: false
 has_toc: false
 description: "Share Paperwork templates with a team in a collection: the Publisher role, creating a collection, adding people, and assigning, buying and reducing licences."

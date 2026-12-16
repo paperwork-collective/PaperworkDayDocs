@@ -43,31 +43,27 @@ Open the designer at [paperwork.design](https://paperwork.design/).
 
 You design a template on the page, with a toolbar like a word processor, and the preview shows the document you get. If you know HTML and CSS you can [work in code](/paperwork.design/modes.html) instead.
 
-## The workflow
+## Start with the one that sounds like you
 
-1. **[Find your way around](/paperwork.design/getting-started.html)**: sign in, the home page and the menu.
-2. **[Create or import](/paperwork.design/creating.html)** a template: start blank, bring in a Word document, paste content, or start from a Blueprint.
-3. **[Edit it](/paperwork.design/editing.html)**: design visually or in code, then add [fields](/paperwork.design/fields.html), [data](/paperwork.design/data.html) and [assets](/paperwork.design/assets.html), and watch the [preview](/paperwork.design/preview.html).
-4. **[Publish and share it](/paperwork.design/publishing.html)**: publicly, just for you, or privately to a [collection](/paperwork.design/collections.html), then embed it or generate from it with the [CLI](/paperwork.cli/).
+| You are... | You want to... | Start with |
+|---|---|---|
+| **New to Paperwork** | Make a first template and see a document | [Make your first template](/paperwork.design/first-template.html) |
+| **A Writer or an Editor** | Design and build templates, with fields, data and assets, and publish them | [Design and build templates](/paperwork.design/build.html) |
+| **A Publisher** | Run a team: collections, people and licences | [Manage team templates](/paperwork.design/manage.html) |
+| **A portal admin** | Set up and look after the portal | [Build your portal](/paperwork.design/portal-admin.html) |
 
 ## In this section
 
 | Page | What it covers |
 |---|---|
 | [Find your way around](/paperwork.design/getting-started.html) | Sign in, the home page, the menu, and finding templates. |
-| [Collections and teams](/paperwork.design/collections.html) | Running a team as a Publisher: collections, adding people, and assigning, buying and reducing licences. |
-| [Licences and permissions](/paperwork.design/permissions.html) | What each licence can do in the Designer, feature by feature. |
-| [Create and import](/paperwork.design/creating.html) | A new template, importing a file, Word or pasted content, and blueprints. |
-| [The template designer](/paperwork.design/modes.html) | The visual designer, adding fields, and the document properties. |
-| [The template editor](/paperwork.design/editing.html) | The code editor: switching modes, the help, layouts, stylesheets and data sources, the columns, and running a template. |
+| [Design and build templates](/paperwork.design/build.html) | Create and import, the designer and the editor, shared content, assets, preview, template details, and publishing. |
+| [Manage team templates](/paperwork.design/manage.html) | Collections and teams, and licences and permissions. |
+| [Build your portal](/paperwork.design/portal-admin.html) | What a portal admin looks after, and the waste basket. |
 | [Fields](/paperwork.design/fields.html) | The values that change each time, with a page for each of the 18 field types. |
 | [Data sources](/paperwork.design/data.html) | Getting data into a template, with a page for each source type. |
-| [Assets](/paperwork.design/assets.html) | Images, fonts and other files. |
-| [Preview](/paperwork.design/preview.html) | Running a template, trying values, and the execution log. |
-| [Template details](/paperwork.design/template-details.html) | A template's page, its versions and its documents. |
-| [Publish and share](/paperwork.design/publishing.html) | Check in, publish, blueprints, embed and export. |
-| [Waste basket](/paperwork.design/waste-basket.html) | Restoring or deleting for good. |
 | [Troubleshooting](/paperwork.design/troubleshooting.html) | When something does not work. |
+| [What's changed](/paperwork.design/whats-changed.html) | What is new, release by release. |
 
 ## Accounts and licences
 

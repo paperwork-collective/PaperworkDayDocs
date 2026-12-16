@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Publish and share
-parent: Paperwork.Design
-parent_url: /paperwork.design/
-nav_order: 11
+parent: Design and build templates
+parent_url: /paperwork.design/build.html
+grand_parent: Paperwork.Design
+grand_parent_url: /paperwork.design/
+nav_order: 9
 has_children: false
 has_toc: false
 ---

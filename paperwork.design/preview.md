@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Preview
-parent: Paperwork.Design
-parent_url: /paperwork.design/
-nav_order: 9
+parent: Design and build templates
+parent_url: /paperwork.design/build.html
+grand_parent: Paperwork.Design
+grand_parent_url: /paperwork.design/
+nav_order: 7
 has_children: false
 has_toc: false
 description: "Run a Paperwork template in the Designer, read the preview, try different field values, and use the execution log to see where the time goes."

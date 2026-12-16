@@ -1,12 +1,14 @@
 ---
 layout: default
 render_with_liquid: false
-parent: Paperwork.Design
-parent_url: /paperwork.design/
+parent: Design and build templates
+parent_url: /paperwork.design/build.html
+grand_parent: Paperwork.Design
+grand_parent_url: /paperwork.design/
 has_children: false
 has_toc: false
 title: The template designer
-nav_order: 4.5
+nav_order: 3
 description: "The visual designer in the Paperwork Designer: a word processor style editor for refactoring and updating templates, adding fields, and setting the document properties."
 ---
 # The template designer

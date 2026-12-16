@@ -1,0 +1,55 @@
+---
+layout: default
+render_with_liquid: false
+title: Make your first template
+parent: Design and build templates
+parent_url: /paperwork.design/build.html
+grand_parent: Paperwork.Design
+grand_parent_url: /paperwork.design/
+nav_order: 1
+has_children: false
+has_toc: false
+description: "Sign in to Paperwork and make your first template: start a blank one, add a field, run it to see the document, and save a version. About ten minutes."
+---
+# Make your first template
+{: .no_toc }
+
+## What you'll do
+
+Sign in, start a template, add a field that changes each time, and run it to see the finished document. About ten minutes, and you need nothing but an account. Every account can do all of this.
+
+## Before you start
+
+An account with Microsoft, Google or GitHub. You do not need to buy anything. See [Signing in](/signing-in/).
+
+## Steps
+
+**1. Sign in.** Open [paperwork.design](https://paperwork.design/) and choose **Sign-in**. See [Find your way around](/paperwork.design/getting-started.html).
+
+**2. Start a template.** On the home page, choose **Start from scratch**. Give it a **Title**, leave the **Collection** as **My Templates**, and choose **Create**. Your template opens, ready to design.
+
+![The Designer home page, with five ways to start a new template and the templates you worked on most recently](/assets/images/designer/designer-home.png){: .pw-img }
+
+If you would rather change an example than start blank, choose **From a blueprint**, or bring in a Word letter with **Import from Word**. See [Create and import](/paperwork.design/creating.html).
+
+**3. Write the letter.** The editor is a visual designer, like a word processor. Type your text, and use the toolbar to format it. See [The template designer](/paperwork.design/modes.html).
+
+**4. Add a field.** A field is a value that changes each time, such as a name or a date. In the toolbar, open the **Fields** list and choose **Add new field...**. Give it a name and a type, then place it in your text. See [Fields](/paperwork.design/fields.html).
+
+**5. Run it.** Choose **Run** at the bottom right. The document appears in the preview. Open the **Field Values** tab, change the value, and run it again to see the change. See [Preview](/paperwork.design/preview.html).
+
+![The editor after a run: the design on the left and the generated letter in the preview on the right](/assets/images/designer/designer-two-column.png){: .pw-img }
+
+**6. Save a version.** In the menu, under **Version**, choose **Check in**. Your template is saved as a version, and only you can see it. See [Publish and share](/paperwork.design/publishing.html).
+
+## Check it worked
+
+- The preview shows your text with the value from **Field Values**, and changes when you change the value and run again.
+- Your template is in **My templates**, with the version you checked in.
+
+## Next
+
+- [Fields](/paperwork.design/fields.html): the 18 types, from text and dates to tables and maps.
+- [Data sources](/paperwork.design/data.html): bring in a list or data from somewhere else.
+- [Publish and share](/paperwork.design/publishing.html): let other people use it. Publishing publicly needs an Editor licence.
+- Working with a team? See [Licences and permissions](/paperwork.design/permissions.html).
