@@ -74,7 +74,7 @@ A person who makes a document from a template that uses an authenticated feed mu
 | Check in and check out versions | No | Yes | Yes |
 | View individual versions, and undo or delete versions | No | Yes | Yes |
 | Publish public templates | Yes | Yes | Yes |
-| Publish private templates, to a collection | No | No | Yes |
+| Publish personal templates, for your own use only | No | Yes | Yes |
 
 In the data source dialog, the Designer says it too: "Please upgrade your account to Editor to use our authenticated feeds, along with many other features."
 
@@ -88,7 +88,7 @@ In the data source dialog, the Designer says it too: "Please upgrade your accoun
 | Edit templates in the collection | No | Yes | Yes |
 | Import and export templates | No | Yes | Yes |
 | Delete their own unpublished templates | No | Yes | Yes |
-| Publish templates privately | No | No | Yes |
+| Publish templates to the collection's members | No | No | Yes |
 | Delete other people's templates, including published ones | No | No | Yes |
 | Change the collection's permissions and details | No | No | Yes |
 | Create and delete collections | No | No | Yes |
@@ -97,7 +97,7 @@ The collection rows apply only where the person has been given that role in the 
 
 ## What people see in the Designer
 
-The menu has **Create**, **Library**, **Shared**, **Public** and **Admin** groups. The **Admin** group, with the waste basket and the portal configuration, is for portal admins. See [Find your way around](/paperwork.design/getting-started.html).
+The menu has **Create**, **Library**, **Shared**, **Public** and **Admin** groups. The **Admin** group has the waste basket, which everyone has, and the portal configuration, which only portal admins see. See [Find your way around](/paperwork.design/getting-started.html).
 
 What changes with the licence is what the pages let you do:
 
