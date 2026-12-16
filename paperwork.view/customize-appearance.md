@@ -1,15 +1,17 @@
 ---
 layout: default
 render_with_liquid: false
-title: Change how the Viewer looks
-parent: Paperwork.Viewer
-parent_url: /paperwork.view/
-nav_order: 10
+title: Customise the style
+parent: Customise
+parent_url: /paperwork.view/customise.html
+grand_parent: Paperwork.Viewer
+grand_parent_url: /paperwork.view/
+nav_order: 2
 has_children: false
 has_toc: false
 description: "Give your portal's Paperwork Viewer its own colours, fonts and corners with a few lines of CSS in Portal Configuration. Only the frame around the document changes."
 ---
-# Change how the Viewer looks
+# Customise the style
 {: .no_toc }
 
 ## What you'll do

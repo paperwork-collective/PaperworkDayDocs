@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Viewer options
-parent: Paperwork.Viewer
-parent_url: /paperwork.view/
-nav_order: 9
+parent: Getting PDFs on your public site
+parent_url: /paperwork.view/public-site.html
+grand_parent: Paperwork.Viewer
+grand_parent_url: /paperwork.view/
+nav_order: 4
 has_children: false
 has_toc: false
 description: "Every Paperwork Viewer option: toolbar preset, zoom, side panel, actions, theme and library, as attributes, pw.init options or link parameters."
@@ -76,7 +78,7 @@ The **More** menu is hidden when none of its four actions are on. If you do not 
 
 ![The same document with theme=light and theme=dark](/assets/images/viewer/v10-theme.png){: .pw-img }
 
-To change the colours and fonts of the Viewer itself, see [Change how the Viewer looks](/paperwork.view/customize-appearance.html).
+To change the colours and fonts of the Viewer itself, see [Customise the style](/paperwork.view/customize-appearance.html).
 
 ## library
 

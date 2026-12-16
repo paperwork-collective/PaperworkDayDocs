@@ -62,7 +62,7 @@ In the **Review** step you see what was found before you name the new template. 
 
 ![The Review step for a Word letter, with the merge fields listed and the header, main content and footer shown](/assets/images/viewer/v26-import-review.png){: .pw-img }
 
-For a worked example with a Word letter, see [Give your team one place for documents](/paperwork.view/team-documents.html).
+For a worked example with a Word letter, see [Team templates](/paperwork.view/team-documents.html).
 
 ## Blueprints
 

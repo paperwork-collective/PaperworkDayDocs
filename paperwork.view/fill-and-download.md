@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Fill in a document and download it
-parent: Paperwork.Viewer
-parent_url: /paperwork.view/
-nav_order: 3
+parent: Team templates
+parent_url: /paperwork.view/team-documents.html
+grand_parent: Paperwork.Viewer
+grand_parent_url: /paperwork.view/
+nav_order: 2
 has_children: false
 has_toc: false
 description: "For the people who use a Paperwork document: open the link, fill in the fields, check the result and download the PDF."

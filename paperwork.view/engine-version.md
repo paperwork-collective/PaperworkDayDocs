@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Choose the engine version
-parent: Paperwork.Viewer
-parent_url: /paperwork.view/
-nav_order: 8
+parent: Customise
+parent_url: /paperwork.view/customise.html
+grand_parent: Paperwork.Viewer
+grand_parent_url: /paperwork.view/
+nav_order: 3
 has_children: false
 has_toc: false
 description: "A published Paperwork template keeps running on the engine release it was published with. How to see it on another release with the engine parameter."
@@ -25,6 +27,8 @@ The engine is the part of Paperwork that lays out and writes the document. A new
 - Publishing the template again from a newer Designer moves it to the newer engine. The check-in dialog says so: "Publishing moves this template from Paperwork {old} to {new}. Published links use {old} until then."
 - The Designer always runs the latest engine, and tells you in the editor when a template was published on an older one. See [Publish and share](/paperwork.design/publishing.html#when-the-engine-is-newer).
 - The [CLI](/paperwork.cli/) and [Paperwork.Core](/paperwork.core/) are not affected. They use the version you install, and that version number is the engine version. After upgrading either, check your templates; the [engine changelog](/paperwork.core/changelog/scryber_core.html) lists what changed in each release.
+
+When a newer engine is available for a template, the document's details show it, so you can tell when there is a newer release to try.
 
 You do not need to do anything for this to happen. You only need this page to compare a template on another release.
 

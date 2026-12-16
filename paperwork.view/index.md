@@ -14,6 +14,8 @@ description: "The Paperwork Viewer: open, fill in and download a document from a
 
 ## What it is
 
+The Viewer is where you create documents, not templates. A document is the output: a moment in time, the attachment you create for your users, the form you send to a client, or the report you add to your document store. It is a fully featured PDF viewer, and anyone can use it.
+
 The Viewer is a web page that turns a published Paperwork template into a document in the visitor's browser. The visitor sees the pages, can zoom, fill in the template's fields and download the PDF. It is the general access point to Paperwork for the people who use documents. They never use the Designer, which is where templates are made.
 
 Because the document is made in the visitor's browser, each visitor gets their own: the values they type, or the values in the link, are used for that one document.
@@ -28,8 +30,8 @@ The Help here is for the person who sets the Viewer up. Pick the one that sounds
 
 | You are... | You want to... | Start with |
 |---|---|---|
-| **An IT manager** moving Word templates to Paperwork | Give your employees one place to open a document, fill in the fields and download it | [Give your team one place for documents](/paperwork.view/team-documents.html) |
-| **A website or app owner** | Add reports and PDF output to your own site or product | [Embed with HTML](/paperwork.view/embedding.html), or [Embed with JavaScript](/paperwork.view/javascript.html) |
+| **An IT manager** moving Word templates to Paperwork | Give your employees one place to open a document, fill in the fields and download it | [Team templates](/paperwork.view/team-documents.html) |
+| **A website or app owner** | Add reports and PDF output to your own site or product | [Getting PDFs on your public site](/paperwork.view/public-site.html) |
 | **Someone sharing a document** | Send a link that opens a document already filled in | [Link to a document](/paperwork.view/links.html) |
 | **Someone using a document** | Fill it in and save the PDF | [Fill in a document and download it](/paperwork.view/fill-and-download.html) |
 
@@ -57,14 +59,16 @@ The Help here is for the person who sets the Viewer up. Pick the one that sounds
 
 The Viewer also needs a modern web browser, and the first document on a page can take a few seconds to appear while the engine starts.
 
-## Ways to use it
+## In this section
 
-| Way | Use it when |
+| Page | What it covers |
 |---|---|
-| [One address for your team](/paperwork.view/team-documents.html) | Your people open a collection of templates from one place, signed in. |
-| [A link](/paperwork.view/links.html) | You want to share a document with a web address, with nothing to build. |
-| [Embed with HTML](/paperwork.view/embedding.html) | You want a viewer on a page and are happy to describe it with `data-pw-*` attributes. |
-| [Embed with JavaScript](/paperwork.view/javascript.html) | You want to choose the template at run time, send your own data, or get the generated PDF back into your code. |
+| [The Viewer at a glance](/paperwork.view/at-a-glance.html) | What is on the screen, and what each part does. |
+| [Getting started](/paperwork.view/getting-started.html) | Open a template from a link, then put it on a page, in about ten minutes. |
+| [Team templates](/paperwork.view/team-documents.html) | Give your people one place to open Word-style documents, fill in the fields and download them. |
+| [Getting PDFs on your public site](/paperwork.view/public-site.html) | Put documents on your own website or app, with a script and a div or your own JavaScript. |
+| [Customise](/paperwork.view/customise.html) | The display, the style, and the engine version. |
+| [Troubleshooting](/paperwork.view/troubleshooting.html) | When the Viewer does not show what you expect. |
 
 All of these share the same [viewer options](/paperwork.view/options.html): the toolbar preset, the zoom level, the side panel and which actions are available.
 
@@ -79,7 +83,7 @@ Templates are made and published in [Paperwork.Design](/paperwork.design/). The 
 
 ## Start here
 
-[Getting started](/paperwork.view/getting-started.html) takes about ten minutes: open a published template from a link, then put it on a page. If you are moving Word templates, go to [Give your team one place for documents](/paperwork.view/team-documents.html) instead.
+[The Viewer at a glance](/paperwork.view/at-a-glance.html) shows the screen. [Getting started](/paperwork.view/getting-started.html) takes about ten minutes: open a published template from a link, then put it on a page. If you are moving Word templates, go to [Team templates](/paperwork.view/team-documents.html) instead.
 
 ## Related pages
 

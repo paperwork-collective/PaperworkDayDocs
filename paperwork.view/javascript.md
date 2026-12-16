@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Embed with JavaScript
-parent: Paperwork.Viewer
-parent_url: /paperwork.view/
-nav_order: 6
+parent: Getting PDFs on your public site
+parent_url: /paperwork.view/public-site.html
+grand_parent: Paperwork.Viewer
+grand_parent_url: /paperwork.view/
+nav_order: 2
 has_children: false
 has_toc: false
 description: "Drive the Paperwork Viewer from your own JavaScript: place a viewer, choose the template or content at run time, and get the PDF back."

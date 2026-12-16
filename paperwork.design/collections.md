@@ -90,7 +90,7 @@ In the **Add members** box of a group, type one or more email addresses, separat
 
 - The people you added see the collection under **Shared collections** once they have accepted and signed in.
 - The licence cards show the totals you set.
-- The templates you published appear in the Viewer for the people in the collection. See [Give your team one place for documents](/paperwork.view/team-documents.html).
+- The templates you published appear in the Viewer for the people in the collection. See [Team templates](/paperwork.view/team-documents.html).
 
 ## Next
 

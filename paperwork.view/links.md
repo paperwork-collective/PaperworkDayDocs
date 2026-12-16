@@ -2,8 +2,10 @@
 layout: default
 render_with_liquid: false
 title: Link to a document
-parent: Paperwork.Viewer
-parent_url: /paperwork.view/
+parent: Team templates
+parent_url: /paperwork.view/team-documents.html
+grand_parent: Paperwork.Viewer
+grand_parent_url: /paperwork.view/
 nav_order: 4
 has_children: false
 has_toc: false

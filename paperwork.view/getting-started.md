@@ -4,7 +4,7 @@ render_with_liquid: false
 title: Getting started
 parent: Paperwork.Viewer
 parent_url: /paperwork.view/
-nav_order: 1
+nav_order: 2
 has_children: false
 has_toc: false
 description: "Open a published template in the Paperwork Viewer from a link, fill a field from the address, then put the Viewer on your own page."

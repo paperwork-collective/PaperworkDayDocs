@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Show your own content
-parent: Paperwork.Viewer
-parent_url: /paperwork.view/
-nav_order: 7
+parent: Getting PDFs on your public site
+parent_url: /paperwork.view/public-site.html
+grand_parent: Paperwork.Viewer
+grand_parent_url: /paperwork.view/
+nav_order: 3
 has_children: false
 has_toc: false
 description: "Send your own HTML layout, CSS styles, JSON data and field values to the Paperwork Viewer from a web page, without publishing a template."

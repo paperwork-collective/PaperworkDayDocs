@@ -2,9 +2,11 @@
 layout: default
 render_with_liquid: false
 title: Embed with HTML
-parent: Paperwork.Viewer
-parent_url: /paperwork.view/
-nav_order: 5
+parent: Getting PDFs on your public site
+parent_url: /paperwork.view/public-site.html
+grand_parent: Paperwork.Viewer
+grand_parent_url: /paperwork.view/
+nav_order: 1
 has_children: false
 has_toc: false
 description: "Put the Paperwork Viewer on a web page with data-pw attributes and one script, with no JavaScript of your own."
