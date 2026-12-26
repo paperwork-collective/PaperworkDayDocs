@@ -27,6 +27,31 @@ render_with_liquid: false
 ---
 
 
+## Version 10
+
+### 10.0.0-alpha.1 - 26 December 2026
+
+A preview of version 10, for trying out before 10.0 is released. Templates with forms, documents with a password or restrictions, and flex layouts with absolute or fixed children can come out differently: read the changes below before moving a template to it. Scryber.Core.OpenType stays at 9.12.0.
+
+#### Breaking changes
+
+- **AES-256 encryption by default** - a document with a password or restrictions is now encrypted with AES-256, the PDF 2.0 standard security handler (version 5, revision 6), and the file starts `%PDF-1.7`. It needs Acrobat X (2010) or later to open. Current Chrome, Edge, Firefox, Safari and Preview, and Acrobat, all open it. For older readers, set `<meta name="print-encryption" content="128bit" />` (or `40bit`) for RC4, as before.
+- **Html forms are interactive** - the fields of a form are now written as PDF form fields that a reader can fill in (see below), not only drawn on the page.
+
+#### Changes
+
+- **Absolute and fixed flex children** - an absolute or fixed child of a flex container is not a flex item, as in a browser. It takes no space in the row or column. It was given a column of its own in a row, or a line in a column.
+- **Framed forms are an error** - a `<frame>` that shows a PDF with form fields, or with submit or reset actions, is an error, whatever the conformance mode. A form framed this way could otherwise be sent somewhere other than its author meant.
+- **Form names** - an unnamed `<form>` takes its `id`, or `form1`, `form2` and so on. Two forms with the same name are an error in strict conformance, and a warning in the trace log in lax.
+
+#### New
+
+- **Interactive PDF forms** - a `<form>` groups its fields, and `<input>` (text, password, checkbox, radio, submit, reset and button), `<textarea>`, `<button>` and `<select>` (a drop-down, or a list with `multiple`) become PDF form fields (AcroForms). Each field draws its own appearance from its css - border, background, padding, colour and font - and keeps its value, checked or selected state. Radio buttons with the same `name` are one group. A password field shows bullets, and its value is never written to the file. Buttons, checkboxes and radio buttons draw their `:hover` and `:active` styles.
+- **Submit and reset** - a submit button sends the fields of its own form, and only those, as html form data to the form's `action`, with its `method` (post by default, or get). A reset button clears its own form.
+- **Fields sized as in a browser** - a text input with no width is as wide as its `size` (20 by default) in zeros, and a `<textarea>` as its `cols` and `rows`. A width includes the padding, a field in a flex column stretches to its width, buttons have no default margin, and a `<textarea>` keeps its text as written (`white-space: pre-wrap`).
+- **AES-256** - `print-encryption` also takes `256bit`, `aes256` or `aes-256`. An AES-256 password can use any Unicode characters, though macOS Preview refuses ones that are not ASCII. Encryption works the same in the browser (WebAssembly) as on a server.
+- **JPEG and PNG without an image library** - JPEG and PNG images are read by the engine itself. A JPEG (baseline or progressive; greyscale, RGB or CMYK) is embedded as it is, and a PNG that is not interlaced, with up to 8 bits a sample, is embedded from its own compressed data, with its transparency. Other images (GIF, TIFF, WebP, and 16-bit or interlaced PNG) still use SixLabors.ImageSharp in this alpha. A later alpha moves it to a package of its own.
+
 ## Version 9
 
 ### 9.12.2 - 15 December 2026
