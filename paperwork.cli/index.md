@@ -97,7 +97,7 @@ paperwork generate --layout report.html | aws s3 cp - s3://my-bucket/report.pdf
 | [Config file format](/paperwork.cli/config-format.html) | The `schemaVers` / `template` JSON file, including field types |
 | [Examples](/paperwork.cli/examples.html) | Common patterns, ready to copy |
 
-The template language itself (HTML, CSS and expressions) is the same in every product, and is documented in [Paperwork.Reference](/paperwork.core/reference/).
+The template language itself (HTML, CSS and expressions) is the same in every product, and is documented in [Template reference](/paperwork.core/reference/).
 
 The source and issue tracker are on [GitHub](https://github.com/paperwork-collective/Paperwork.CLI).
 

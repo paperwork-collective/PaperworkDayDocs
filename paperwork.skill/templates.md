@@ -65,7 +65,7 @@ paperwork generate --config templates/monthly-report/monthly-report.json \
 
 ## Binding reference
 
-These are the expressions the agent writes into a layout. The full language is in [Paperwork.Reference](/paperwork.core/reference/binding/).
+These are the expressions the agent writes into a layout. The full language is in [Template reference](/paperwork.core/reference/binding/).
 
 ```html
 <!-- a field value -->

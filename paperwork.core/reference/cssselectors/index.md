@@ -1,7 +1,7 @@
 ---
 layout: default
 title: CSS Selectors
-parent: Paperwork.Reference
+parent: Template reference
 parent_url: /paperwork.core/reference/
 has_children: true
 has_toc: false

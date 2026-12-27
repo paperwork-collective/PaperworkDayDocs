@@ -71,7 +71,7 @@ Anyone can open a public template without an account. To build templates you sig
 
 ## The template language
 
-Everything you write in a template uses the same HTML, CSS and expression language as the other products. It is documented in [Paperwork.Reference](/paperwork.core/reference/).
+Everything you write in a template uses the same HTML, CSS and expression language as the other products. It is documented in [Template reference](/paperwork.core/reference/).
 
 ## Related pages
 

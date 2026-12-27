@@ -366,7 +366,7 @@
   // ── product switcher: one drop-down of the top-level sections, and only the current section's pages below it ──
   // the drop-down order, by section address; any other top-level page belongs to Home's own tree
   var PRODUCT_ORDER = ['/paperwork.design/', '/paperwork.view/', '/paperwork.skill/', '/paperwork.core/', '/paperwork.cli/', '/scryber.core/', '/recipes/', '/paperwork.core/reference/'];
-  var PRODUCT_NOTES = { 'Home': 'Start here', 'Paperwork.Design': 'Template designer', 'Paperwork.Viewer': 'Document viewer', 'Paperwork.Skill': 'AI skills', 'Paperwork.Core': 'Core library', 'Paperwork.CLI': 'Command line', 'Scryber.Core': 'PDF engine', 'Recipes': 'Task by task', 'Paperwork.Reference': 'Template reference' };
+  var PRODUCT_NOTES = { 'Home': 'Start here', 'Paperwork.Design': 'Template designer', 'Paperwork.Viewer': 'Document viewer', 'Paperwork.Skill': 'AI skills', 'Paperwork.Core': 'Core library', 'Paperwork.CLI': 'Command line', 'Scryber.Core': 'PDF engine', 'Recipes': 'Task by task', 'Template reference': 'HTML, CSS and expressions' };
   var HOME_LINKS = [{ title: 'Support \u2197', href: 'https://paperwork.support' }];
   function nameOf0(a) { return a.textContent.replace(/\s+/g, ' ').trim(); }
   function buildSwitcher() {

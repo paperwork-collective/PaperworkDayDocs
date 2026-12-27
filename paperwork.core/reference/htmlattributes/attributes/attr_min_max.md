@@ -3,7 +3,7 @@ layout: default
 title: min and max
 parent: HTML Attributes
 parent_url: /paperwork.core/reference/htmlattributes/
-grand_parent: Paperwork.Reference
+grand_parent: Template reference
 grand_parent_url: /paperwork.core/reference/
 has_children: false
 has_toc: false

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: CSS Properties
-parent: Paperwork.Reference
+parent: Template reference
 parent_url: /paperwork.core/reference/
 has_children: true
 has_toc: false

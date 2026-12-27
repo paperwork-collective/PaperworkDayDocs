@@ -3,7 +3,7 @@ layout: default
 title: flex-*
 parent: CSS Properties
 parent_url: /paperwork.core/reference/cssproperties/
-grand_parent: Paperwork.Reference
+grand_parent: Template reference
 grand_parent_url: /paperwork.core/reference/
 has_children: true
 has_toc: false

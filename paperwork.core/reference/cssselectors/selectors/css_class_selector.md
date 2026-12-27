@@ -3,7 +3,7 @@ layout: default
 title: Class Selector
 parent: CSS Selectors
 parent_url: /paperwork.core/reference/cssselectors/
-grand_parent: Paperwork.Reference
+grand_parent: Template reference
 grand_parent_url: /paperwork.core/reference/
 has_children: false
 has_toc: false

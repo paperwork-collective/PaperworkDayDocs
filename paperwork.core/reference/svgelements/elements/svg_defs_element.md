@@ -3,7 +3,7 @@ layout: default
 title: defs
 parent: SVG Elements
 parent_url: /paperwork.core/reference/svgelements/index.html
-grand_parent: Paperwork.Reference
+grand_parent: Template reference
 grand_parent_url: /paperwork.core/reference/
 has_children: false
 has_toc: false

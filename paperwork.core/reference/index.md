@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Paperwork.Reference
+title: Template reference
 has_children: true
 nav_order: 7
 has_toc: false
 ---
 
-# Template content refererence
+# Template content reference
 {: .no_toc }
 
 All the elements, attributes, style selectors along with binding expressions and helpers that the core library supports.
@@ -23,7 +23,7 @@ The HTML tags such as <code>&lt;html&gt;</code>, or <code>&lt;div&gt;</code> wit
 
 
 
-### <a href='htmlattributes/index.html'>HTML attribute refererence</a>
+### <a href='htmlattributes/index.html'>HTML attribute reference</a>
 
 The HTML attributes alter the behaviour of their containing tag such as <code>&lt;div id='idAttrValue' &gt;</code>. This section details all the attributes that the core library supports, along with the supported values for the attribute, and also elements it can be used on (and cannot) - including those that are specific to the library.
 
@@ -47,11 +47,11 @@ Binding content within templates to external or calculated data is key to creati
 
 ## Drawing Vectors
 
-### <a href='svgelements/index.html'>SVG drawing element refererence</a>
+### <a href='svgelements/index.html'>SVG drawing element reference</a>
 
 Drawing within a template is based around inline or databound svg elements in the content, and must be qualified with the svg namespace (e.g. <code>&lt;svg xmlns='http://www.w3.org/2000/svg' &gt;...&lt;svg&gt;</code>) or referenced via the <code>&lt;img src='mydrawing.svg' /&gt;</code> element. This section details all the SVG Drawing elements that the core library supports, along with the available (and unavailable attributes) that the tag supports.
 
 
-### <a href='svgattributes/index.html'>SVG drawing attribute refererence</a>
+### <a href='svgattributes/index.html'>SVG drawing attribute reference</a>
 
 The SVG attributes such as <code>@width</code> or <code>@fill</code> alter the appearance and behaviour of their containing element, e.g. <code>&lt;rect width="{{model.width}}" height="40pt" fill="aqua" /&gt;</code>. This section details all the attributes that the core library supports, along with the supported values for the attribute, and also elements it can be used on (and cannot).

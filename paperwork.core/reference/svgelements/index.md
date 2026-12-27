@@ -1,7 +1,7 @@
 ---
 layout: default
 title: SVG Elements
-parent: Paperwork.Reference
+parent: Template reference
 has_children: true
 has_toc: false
 nav_order: 6

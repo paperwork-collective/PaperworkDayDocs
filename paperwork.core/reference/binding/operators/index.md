@@ -3,7 +3,7 @@ layout: default
 title: Binding Operators
 parent: Data Binding
 parent_url: /paperwork.core/reference/binding/
-grand_parent: Paperwork.Reference
+grand_parent: Template reference
 grand_parent_url: /paperwork.core/reference/
 has_children: true
 has_toc: false

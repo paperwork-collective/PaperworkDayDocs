@@ -51,4 +51,4 @@ The full comparison is in [Licences and permissions](/paperwork.design/permissio
 
 - [Fields](/paperwork.design/fields.html): the values that change each time, with a page for each of the 18 field types.
 - [Data sources](/paperwork.design/data.html): getting data into a template, with a page for each source type.
-- [Paperwork.Reference](/paperwork.core/reference/): the HTML, CSS and expression language a template uses.
+- [Template reference](/paperwork.core/reference/): the HTML, CSS and expression language a template uses.
