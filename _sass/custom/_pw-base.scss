@@ -266,12 +266,12 @@ table {
   width: 100%;
   border-collapse: collapse;
   border-spacing: 0;
-  font-size: 13px;
-  line-height: 1.45;
+  font-size: 16px;
+  line-height: 1.5;
   background: transparent;
   display: table;
   th, td {
-    padding: 7px 10px;
+    padding: 9px 12px;
     text-align: left;
     vertical-align: top;
     border: 0;
@@ -281,8 +281,8 @@ table {
   }
   thead tr:first-child th, thead tr:first-child td { border-top: 0; }
   th {
-    padding: 8px 10px;
-    font-size: 11px !important;
+    padding: 9px 12px;
+    font-size: 12px !important;
     font-weight: 600;
     letter-spacing: 1.2px;
     text-transform: uppercase;
@@ -291,15 +291,14 @@ table {
     background: $pw-header-bg;
     border-top: 0;
   }
-  td { font-size: 13px !important; color: $pw-muted; overflow-wrap: break-word; }
+  td { font-size: 16px !important; color: $pw-muted; overflow-wrap: break-word; }
   td:first-child { color: $pw-text; }
   tbody tr:hover td { background: $pw-hover; }
-  td code, td :not(pre, figure) > code { font-size: 12px; background: none; border: 0; padding: 0; color: $pw-text; }
-  td:first-child code { color: $pw-accent; font-size: 12.5px; white-space: nowrap; }
+  td code, td :not(pre, figure) > code { font-size: 0.86em; background: none; border: 0; padding: 0; color: $pw-text; }
+  td:first-child code { color: $pw-accent; font-size: 0.9em; white-space: nowrap; }
 }
 // simple variant: {: .simple } on the table
 table.simple {
-  td { font-size: 14px !important; }
   border-top: 2px solid $pw-accent-bar;
   th { background: transparent; color: $pw-accent; letter-spacing: 1.3px; padding: 10px 4px; border-bottom: 1px solid $pw-border; }
   td { padding: 10px 4px; color: $pw-text; }
@@ -334,10 +333,10 @@ table.simple {
 
 @media (max-width: 768px) {
   // tables keep a readable size and scroll sideways inside their wrapper, rather than shrinking to fit
-  table td { font-size: 14px !important; }
-  table th { font-size: 11px !important; }
+  table td { font-size: 16px !important; }
+  table th { font-size: 12px !important; }
   .table-wrapper table { min-width: 620px; }
-  table td code, table td :not(pre, figure) > code { font-size: 13px; }
+  table td code, table td :not(pre, figure) > code { font-size: 0.86em; }
   .main-content {
     h1 { font-size: 38px !important; }
     h2 { font-size: 26px; margin-top: 2.2rem; }
